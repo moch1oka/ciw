@@ -895,7 +895,18 @@ def step3_update_html_readers():
             html_str = html_str.replace("document.querySelectorAll('[data-zh][data-zh-hant][data-en]')", "document.querySelectorAll('[data-zh]')")
             html_str = html_str.replace("document.querySelectorAll('[data-zh][data-zh-hant]')", "document.querySelectorAll('[data-zh]')")
             
-        # Replace applyLanguage
+        # Replace applyLanguage + applyFontScale idempotently
+        apply_font_scale_js = """
+  function applyFontScale(nextIndex, preserveAnchor) {
+    const anchor = preserveAnchor ? captureReadingAnchor() : null;
+    fontIndex = Math.min(fontScales.length - 1, Math.max(0, nextIndex));
+    document.documentElement.style.setProperty('--reader-scale', fontScales[fontIndex]);
+    fontButtons.forEach((button) => {
+      const step = Number(button.dataset.fontStep);
+      button.disabled = (step < 0 && fontIndex === 0) || (step > 0 && fontIndex === fontScales.length - 1);
+    });
+    restoreReadingAnchor(anchor);
+  }"""
         if cfg['arch'] == 'A':
             new_apply = """function applyLanguage(nextLang) {
     const anchor = captureReadingAnchor();
@@ -921,8 +932,8 @@ def step3_update_html_readers():
     writeStoredValue('cloudinsect-lang', lang);
     restoreReadingAnchor(anchor);
     window.dispatchEvent(new Event('resize'));
-  }"""
-            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?restoreReadingAnchor\(anchor\);[\s\S]*?\}', new_apply, html_str, count=1)
+  }""" + apply_font_scale_js
+            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?(?=\s*controls\.forEach)', new_apply, html_str, count=1)
         else:
             new_apply = """function applyLanguage(nextLang) {
     const anchor = captureReadingAnchor();
@@ -948,8 +959,8 @@ def step3_update_html_readers():
     writeStoredValue('cloudinsect-lang', lang);
     restoreReadingAnchor(anchor);
     window.dispatchEvent(new Event('resize'));
-  }"""
-            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?restoreReadingAnchor\(anchor\);[\s\S]*?\}', new_apply, html_str, count=1)
+  }""" + apply_font_scale_js
+            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?(?=\s*controls\.forEach)', new_apply, html_str, count=1)
 
         # Default language: vi
         html_str = re.sub(r"let lang = readStoredValue\('cloudinsect-lang'\) \|\| 'zh';", "let lang = readStoredValue('cloudinsect-lang') || 'vi';", html_str)
