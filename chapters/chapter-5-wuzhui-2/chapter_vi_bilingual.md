@@ -10,7 +10,7 @@
 
 
 
-**VI**: Con chiến mã đen nhánh chẳng biết tự khi nào đã tiến lại gần. Nó áp đầu vào lưng Hạng Vũ, khẽ cọ xát, trong tiếng hí ngân vang ẩn chứa một nỗi lưu luyến khôn cùng chẳng thốt nên lời. Giữa làn sương mờ mịt, lớp lông trên mình nó ánh lên từng đốm sáng li ti, lúc tỏ lúc mờ, tựa hồ cả một dải ngân hà rực rỡ.
+**VI**: Con chiến mã đen nhánh chẳng biết tự khi nào đã tiến lại gần. Nó áp đầu vào lưng Hạng Vũ, khẽ cọ xát, trong tiếng hí ngân vang ẩn chứa một nỗi lưu luyến khôn cùng chẳng thốt nên lời. Giữa làn sương mờ mịt, lớp lông trên mình nó ánh lên từng đốm sáng li ti, lúc tỏ lúc mờ, tựa hồ cả một bầu trời sao.
 
 **ZH**: 那匹黑马不知何时已靠了上来，头抵着项羽的后背，轻轻摩挲，声音里有种说不出的不舍。雾里，它的皮毛间泛起一层细碎的光，明明灭灭，宛若星空。
 
@@ -18,7 +18,7 @@
 
 ![Panel 2](./media/37.jpg)
 
-**VI**: Hạng Vũ ngoảnh đầu lại, dịu dàng vuốt ve con chiến mã của mình. Chàng áp trán vào trán nó, tựa như đang vỗ về ủi an, lại dường như đang nói lời vĩnh biệt. Lặng đi một thoáng, chàng mới quay về phía mũi thuyền, cất tiếng: “Con ngựa này tên là Ô Chuy, theo ta chinh chiến sa trường đã bấy nhiêu năm. Ta không nỡ để nó cùng vùi thây nơi đây. Nếu các ngươi còn niệm tình muốn vì ta làm một việc sau cuối, xin hãy đối đãi tử tế với nó.”
+**VI**: Hạng Vũ ngoảnh đầu lại, dịu dàng vuốt ve con chiến mã của mình. Ông áp trán vào trán nó, tựa như đang vỗ về ủi an, lại dường như đang nói lời từ biệt. Lặng đi một thoáng, ông mới quay về phía mũi thuyền, cất tiếng: “Con ngựa này tên là Ô Chuy, theo ta chinh chiến sa trường đã bấy nhiêu năm. Ta không nỡ để nó cùng vùi thây nơi đây. Nếu các ngươi còn niệm tình muốn vì ta làm một việc sau cuối, xin hãy đối đãi tử tế với nó.”
 
 **ZH**: 项羽回过头，轻轻抚摸着自己的战马，与它额头相抵，像是在安抚，也似是在告别。过了片刻，他才转向船头，说道： “此马名乌骓，随我征战多年。我不忍它同死于此。若尔等还愿替我做一件事，便善待它。”
 
@@ -26,7 +26,7 @@
 
 ![Panel 3](./media/36.jpg)
 
-**VI**: Dứt lời, chàng quay người đối diện với những tướng sĩ còn lại của mình.
+**VI**: Dứt lời, ông quay người đối diện với những tướng sĩ còn lại của mình.
 
 **ZH**: 说罢，他转身面向自己的将士。
 
@@ -38,7 +38,7 @@
 
 
 
-**VI**: Vừa dứt lời, chàng sải bước xuyên qua hàng quân phía sau lưng, một mình tiến thẳng về phía tiếng hò reo chém giết đang rền vang trong sương mù.
+**VI**: Vừa dứt lời, ông sải bước xuyên qua hàng quân phía sau lưng, một mình tiến thẳng về phía tiếng hò reo chém giết đang rền vang trong sương mù.
 
 **ZH**: 他说着，便穿过身后的队伍，独自迎着雾中传来的喊杀声走去。
 
@@ -64,7 +64,7 @@
 
 
 
-**VI**: “Thề chết đi theo Hạng Vương——!”
+**VI**: “Thề chết đi theo Hạng Vương —!”
 
 **ZH**: “誓死追随项王——！”
 
@@ -92,7 +92,7 @@
 
 ![Panel 6](./media/40.jpg)
 
-**VI**: Hạng Vũ chậm rãi nâng thanh cự đao gãy nát trong tay lên, cất từng bước chân vững chãi như núi thái sơn, nghênh đón đại quân Hán đang cuồn cuộn ùa tới. Từng bước, từng bước một, chàng ung dung bước vào chương cuối cùng của thiên anh hùng ca đời mình.
+**VI**: Hạng Vũ chậm rãi nâng thanh cự đao gãy nát trong tay lên, cất từng bước chân vững chãi, nghênh đón đại quân Hán đang cuồn cuộn ùa tới. Từng bước, từng bước một, ông bước vào chương cuối trong câu chuyện đời mình.
 
 **ZH**: 项羽缓缓提起手中那柄折断的巨刃，迈着沉稳的步子，迎向奔涌而来的汉军。一步一步，走进了自己故事的终章。
 
@@ -114,7 +114,7 @@
 
 
 
-**VI**: “Ở đây! Mảnh này là của tao——!”
+**VI**: “Ở đây! Mảnh này là của tao —!”
 
 **ZH**: “在这儿！这块是我的——！”
 
@@ -126,7 +126,7 @@
 
 
 
-**VI**: Nguyệt Nha Nhi quay mặt đi nơi khác, không nỡ và cũng không thể đành lòng nhìn tiếp.
+**VI**: Nguyệt Nha Nhi quay mặt đi, không nỡ nhìn tiếp.
 
 **ZH**: 月牙儿别过头去,不忍再看。
 
@@ -134,7 +134,7 @@
 
 ![Panel 9](./media/25.jpg)
 
-**VI**: Chàng thanh niên lái đò vẫn đứng yên nơi mũi thuyền, sắc mặt phẳng lặng như tờ, đăm đăm nhìn về phía bờ bên kia mà chẳng hề lay động.
+**VI**: Chàng thanh niên vẫn đứng yên nơi mũi thuyền, sắc mặt bình thản, bất động nhìn lên bờ.
 
 **ZH**: 青年依旧立在那里,神色平静,一动不动地望着岸上。
 
@@ -156,13 +156,13 @@
 
 
 
-**VI**: Nó không hề bước lên thuyền, cũng chẳng chịu rời đi, chỉ ngẩng cao hai vó trước hướng về nơi chủ nhân vừa ngã xuống, cất lên từng hồi hí dài thảm thiết, quẩn quanh mãi chẳng dứt. Nơi tận cùng của làn sương, bóng đen khổng lồ nơi chân trời bỗng nhiên phát ra một tiếng trùng minh trầm đục, tựa như một tiếng thở dài trầm lắng miên man, rơi trúng vào khoảng lặng giữa những tiếng ngựa hí.
+**VI**: Nó không hề bước lên thuyền, cũng chẳng chịu rời đi, chỉ tung cao hai vó trước hướng về nơi chủ nhân vừa ngã xuống, cất lên từng hồi hí dài thảm thiết, quẩn quanh mãi chẳng dứt. Nơi tận cùng của làn sương, bóng đen khổng lồ nơi chân trời bỗng nhiên phát ra một tiếng trùng minh trầm đục, tựa như một tiếng thở dài trầm lắng miên man, rơi trúng vào khoảng lặng giữa những tiếng ngựa hí.
 
 **ZH**: 它没有上船，也不肯走，只是朝着主人消失的方向扬起前蹄，一声又一声地长嘶，久久不去。雾的尽头，天边那个巨大的影子突然发出一声沉闷的虫鸣，像一声绵长的叹息，正正落在马嘶的间隙里。
 
 
 
-**VI**: Một tiếng ngựa hí, một tiếng trùng minh. Một tiếng thảng thốt, một lời đáp hồi.
+**VI**: Một tiếng ngựa hí, một tiếng trùng minh. Một tiếng gọi, một tiếng đáp.
 
 **ZH**: 一声马嘶，一声虫鸣。一应，一答。
 
@@ -176,7 +176,7 @@
 
 
 
-**VI**: “……Anh tên là gì thế?” Nguyệt Nha Nhi khẽ hỏi, dường như chỉ cốt để phá tan bầu không khí tĩnh mịch ngột ngạt trên con thuyền.
+**VI**: “...Anh tên là gì thế?” Nguyệt Nha Nhi khẽ hỏi, dường như chỉ cốt để phá tan bầu không khí tĩnh mịch ngột ngạt trên con thuyền.
 
 **ZH**: “……你叫什么名字？” 月牙儿轻声问，似乎只是想打破船上的沉默。
 
@@ -228,7 +228,7 @@
 
 ![Panel 14](./media/29.jpg)
 
-**VI**: “Lưu Tú?!” Nguyệt Nha Nhi kinh hãi thốt lên, “Hán Quang Vũ——!”
+**VI**: “Lưu Tú?!” Nguyệt Nha Nhi kinh hãi thốt lên, “Hán Quang Vũ —!”
 
 **ZH**: “刘秀？！” 月牙儿大惊， “汉光武——！”
 
@@ -242,7 +242,7 @@
 
 ![Panel 15](./media/31.jpg)
 
-**VI**: “——Rồi sau đó, tất cả tối sầm lại.”
+**VI**: “— Rồi sau đó, tất cả tối sầm lại.”
 
 **ZH**: “——然后，就全黑了。”
 
@@ -266,7 +266,7 @@
 
 
 
-**VI**: “Khi đó tôi chẳng nhớ được gì, chỉ nghĩ là mình vừa thất thần một thoáng. Mãi sau này nhớ lại được đôi chút, tôi cũng chỉ ngỡ đó là ảo giác do thiếu dưỡng khí trên cao nguyên mà thôi. Cho đến tận hôm nay, nghe anh giảng giải về nón ánh sáng, về 'thông tin có trật tự', tôi mới xâu chuỗi được toàn bộ những manh mối này lại với nhau.”
+**VI**: “Khi đó tôi chẳng nhớ được gì, chỉ nghĩ là mình vừa thất thần một thoáng. Mãi sau này nhớ lại được đôi chút, tôi cũng chỉ ngỡ đó là ảo giác do thiếu dưỡng khí trên cao nguyên mà thôi. Cho đến tận hôm nay, nghe cậu giảng giải về nón ánh sáng, về ‘thông tin có trật tự’, tôi mới xâu chuỗi được toàn bộ những manh mối này lại với nhau.”
 
 **ZH**: “那时候我什么都不记得，只觉得自己失了一阵神。后来想起来一点，也一直当它是缺氧时的幻觉。直到今天你讲光锥，讲有序信息，我才把这些事全拼上了。”
 
@@ -278,7 +278,7 @@
 
 
 
-**VI**: “Nói vậy là, em đã đứng ngay trước mặt Lưu Tú mà hô to thụy hiệu của ông ấy.”
+**VI**: “Nói vậy là, cậu đã đứng ngay trước mặt Lưu Tú mà hô to thụy hiệu của ông ấy.”
 
 **ZH**: “所以，你当着刘秀的面，喊出了他的谥号。”
 
@@ -292,25 +292,25 @@
 
 
 
-**VI**: “Trời đất, lúc đó sao tôi biết được chứ!” Nguyệt Nha Nhi cúi đầu, khóe môi vẫn không kìm nổi nụ cười, “Vừa nghe đến cái tên Lưu Tú là tôi…… xúc động quá nên buột miệng kêu lên thôi.”
+**VI**: “Trời đất, lúc đó sao tôi biết được chứ!” Nguyệt Nha Nhi cúi đầu, khóe môi vẫn không kìm nổi nụ cười, “Vừa nghe đến cái tên Lưu Tú là tôi... xúc động quá nên buột miệng kêu lên thôi.”
 
 **ZH**: “哎呀，我那时候哪知道嘛。” 月牙儿低下头，嘴角却还没收住， “一听是刘秀，我就……一激动，喊出来了。”
 
 
 
-**VI**: “Lúc đó người ta vẫn còn là một anh nông dân áo vải cày ruộng, đến bản thân sau này sẽ làm hoàng đế cũng chẳng hề hay biết. Em thì hay rồi, định sẵn luôn cả thụy hiệu sau khi mất cho người ta.”
+**VI**: “Lúc đó người ta vẫn còn là một anh nông dân áo vải cày ruộng, đến bản thân sau này sẽ làm hoàng đế cũng chẳng hề hay biết. Cậu thì hay rồi, định sẵn luôn cả thụy hiệu sau khi mất cho người ta.”
 
 **ZH**: “他那时候还只是个种地的，连自己以后会当皇帝都不知道。你倒好，连谥号都替他安排上了。”
 
 
 
-**VI**: “Anh đừng có cười tôi nữa mà!” Nguyệt Nha Nhi khẽ hờn dỗi than trách, nhưng tay vẫn che miệng, đuôi mắt cong cong ý cười.
+**VI**: “Cậu đừng có cười tôi nữa mà!” Nguyệt Nha Nhi khẽ hờn dỗi than trách, nhưng tay vẫn che miệng, đuôi mắt cong cong ý cười.
 
 **ZH**: “你就别笑我了。” 月牙儿轻声埋怨着，却还捂着嘴，眉眼弯弯。
 
 
 
-**VI**: Hi Dương nhìn cô, đợi cho cô dịu bớt cơn cười mới tiếp tục nói: “Cho nên, tiếng gọi ‘Hán Quang Vũ Đế’ ấy……”
+**VI**: Hi Dương nhìn cô, đợi cho cô dịu bớt cơn cười mới tiếp tục nói: “Cho nên, tiếng gọi ‘Hán Quang Vũ Đế’ ấy...”
 
 **ZH**: 希扬望着她，等她稍稍收住了笑，才接着说： “所以，那声‘汉光武帝’……”
 
@@ -324,13 +324,13 @@
 
 
 
-**VI**: “—— Thông tin có trật tự!”
+**VI**: “— Thông tin có trật tự!”
 
 **ZH**: “——有序信息！”
 
 
 
-**VI**: “—— Thông tin có trật tự!”
+**VI**: “— Thông tin có trật tự!”
 
 **ZH**: “——有序信息！”
 
@@ -362,13 +362,13 @@
 
 
 
-**VI**: “Thế nhưng gặp gỡ, không đồng nghĩa với việc có thể nói toạc ra vận mệnh của nhau. Bản thân Lưu Tú dẫu sao cũng nằm bên ngoài nón ánh sáng của em. ‘Hán Quang Vũ Đế’ là cái tên do hậu thế ghi vào sử sách, còn Lưu Tú trên con thuyền thuở ấy vẫn chưa lật tới trang sách đó. Tiếng thốt kinh ngạc của em sẽ khiến ông ấy biết trước tương lai của chính mình. Thế là, chuyến hành tẩu giữa mây ngàn lần đó của hai người đành phải đứt đoạn ngay tại giây phút ấy.”
+**VI**: “Thế nhưng gặp gỡ, không đồng nghĩa với việc có thể nói toạc ra vận mệnh của nhau. Bản thân Lưu Tú dẫu sao cũng nằm bên ngoài nón ánh sáng của cậu. ‘Hán Quang Vũ Đế’ là cái tên do hậu thế ghi vào sử sách, còn Lưu Tú trên con thuyền thuở ấy vẫn chưa lật tới trang sách đó. Tiếng thốt kinh ngạc của cậu sẽ khiến ông ấy biết trước tương lai của chính mình. Thế là, chuyến hành tẩu giữa mây ngàn lần đó của hai người đành phải đứt đoạn ngay tại giây phút ấy.”
 
 **ZH**: “但相逢，并不意味着可以说破彼此的命运。刘秀本身毕竟也在你的光锥之外。‘汉光武帝’，是后人写进史书的名字，船上的刘秀却还没有走到那一页。你的那一声惊呼，会让他提前知道自己的未来。于是，你们两个人那次的云中行走，就在那里中断了。”
 
 
 
-**VI**: Nguyệt Nha Nhi ôm lấy đầu gối, lặng lẽ ngắm nhìn anh. Hi Dương gạch bỏ một câu vừa viết, nắn nót viết lại bên cạnh. Dưới ánh đèn đêm, đoạn dĩ vãng ly kỳ chấn động ấy đang được anh cẩn trọng ghi lại trên trang giấy, từng câu từng chữ một.
+**VI**: Nguyệt Nha Nhi ôm lấy đầu gối, lặng lẽ ngắm nhìn cậu. Hi Dương gạch bỏ một câu vừa viết, nắn nót viết lại bên cạnh. Dưới ánh đèn đêm, đoạn dĩ vãng ly kỳ chấn động ấy đang được cậu cẩn trọng ghi lại trên trang giấy, từng câu từng chữ một.
 
 **ZH**: 月牙儿抱着膝，安静地望着他。他把刚写下的一句话划去，在旁边重新补写。灯下，那段离奇的往事正被他一字一句，郑重地记在纸上。
 
@@ -388,19 +388,19 @@
 
 
 
-**VI**: “Chuyện hoang đường không tưởng đến mức này, tôi nói thế nào là anh tin ngay thế đó à?”
+**VI**: “Chuyện hoang đường không tưởng đến mức này, tôi nói thế nào là cậu tin ngay thế đó à?”
 
 **ZH**: “这么离谱的事，我说，你就信啊？”
 
 
 
-**VI**: Nguyệt Nha Nhi chống tay lặng lẽ nhích lại gần, nghiêng đầu ngước gương mặt thanh tú lên tìm kiếm ánh mắt anh lấp lánh sau tròng kính.
+**VI**: Nguyệt Nha Nhi chống tay lặng lẽ nhích lại gần, nghiêng đầu ngước gương mặt thanh tú lên tìm kiếm ánh mắt cậu lấp lánh sau tròng kính.
 
 **ZH**: 月牙儿撑着手悄悄凑近，歪着头，仰起脸去寻他镜片后的目光。
 
 
 
-**VI**: “Anh không sợ là tôi tự bịa ra để trêu chọc anh à?”
+**VI**: “Cậu không sợ là tôi tự bịa ra để trêu chọc cậu à?”
 
 **ZH**: “不怕是我瞎编出来逗你的？”
 
@@ -426,37 +426,37 @@
 
 
 
-**VI**: Những trận cãi vã triền miên bất tận của cha mẹ trong ký ức, những lời chế giễu và ánh mắt lạnh lùng khó hiểu của bạn bè đồng trang lứa, những ánh nhìn cợt nhả suồng sã nơi quán bar tối đèn——tất cả những huyên náo hỗn tạp từng bủa vây lấy đời cô, ngay vào thời khắc này bỗng trở nên xa xăm diệu vợi, ngỡ như câu chuyện từ tiền kiếp.
+**VI**: Những trận cãi vã triền miên bất tận của cha mẹ trong ký ức, những lời chế giễu và ánh mắt lạnh lùng khó hiểu của bạn bè đồng trang lứa, những ánh nhìn cợt nhả suồng sã nơi quán bar tối đèn — tất cả những huyên náo hỗn tạp từng bủa vây lấy đời cô, ngay vào thời khắc này bỗng trở nên xa xăm diệu vợi, ngỡ như câu chuyện từ tiền kiếp.
 
 **ZH**: 记忆里父母无休止的争吵、同龄人的嘲讽与不解、酒吧里轻佻暧昧的目光——那些曾经与她有关的喧闹，在这一刻都遥远得像发生在前世。
 
 
 
-**VI**: Bên cạnh cô lúc này, chỉ còn lại tiếng ngòi bút sột soạt lướt nhẹ trên mặt giấy. Nguyệt Nha Nhi chống cằm, lặng lẽ ngắm nhìn cây bút trong tay Hi Dương, hơi thở từ từ lắng lại chậm rãi. Cô chỉ ước ao sao khoảnh khắc này có thể ngừng đọng lại thêm một chút nữa, mong sao trang giấy trước mặt anh vĩnh viễn chẳng thể viết hết.
+**VI**: Bên cạnh cô lúc này, chỉ còn lại tiếng ngòi bút sột soạt lướt nhẹ trên mặt giấy. Nguyệt Nha Nhi chống cằm, lặng lẽ ngắm nhìn cây bút trong tay Hi Dương, hơi thở từ từ lắng lại chậm rãi. Cô chỉ ước ao sao khoảnh khắc này có thể ngừng đọng lại thêm một chút nữa, mong sao trang giấy trước mặt cậu vĩnh viễn chẳng thể viết hết.
 
 **ZH**: 身旁只有笔尖划过纸面的沙沙声。月牙托着腮，安静地看着希扬手中的那支笔，一点一点放缓自己的呼吸。她只希望这一刻能停留得再久一点，盼着他面前的那一页纸，永远也写不完。
 
 
 
-**VI**: Đêm mỗi lúc một thâm u. Đằng xa, tiếng trùng minh của Vân Trùng Số 9 văng vẳng vọng lại, trầm đục và miên man, chầm chậm hòa quyện vào làm một với tiếng rền vang bên bờ Ô Giang hai ngàn năm trước.
+**VI**: Đêm mỗi lúc một thâm u. Đằng xa, tiếng trùng minh của Vân Trùng số 9 văng vẳng vọng lại, trầm đục và miên man, chầm chậm hòa quyện vào làm một với tiếng rền vang bên bờ Ô Giang hai ngàn năm trước.
 
 **ZH**: 夜更深了。远处九号云虫的虫鸣隐隐传来，低沉而又绵长，和两千年前乌江边的那一声慢慢地叠在了一起。
 
 
 
-**VI**: 《Sử Ký · Hạng Vũ Bản Kỷ》 — Tư Mã Thiên
+**VI**: 《Sử ký · Hạng Vũ bản kỷ》 — Tư Mã Thiên
 
 **ZH**: 《史记·项羽本纪》 — 司马迁
 
 
 
-**VI**: Thế rồi Hạng Vương muốn sang đông qua bến Ô Giang. Đình trưởng Ô Giang đã neo thuyền chờ sẵn, nói với Hạng Vương rằng: “Đất Giang Đông tuy nhỏ, nhưng đất đai ngàn dặm, dân số mấy mươi vạn, cũng đủ để xưng vương. Cầu xin Đại vương mau mau qua sông. Nay chỉ một mình thần có thuyền, quân Hán có đuổi tới cũng chẳng lấy gì mà qua.” Hạng Vương cười đáp: “Trời muốn diệt ta, ta qua sông làm chi nữa! Huống hồ năm xưa Tịch này cùng tám ngàn đệ tử Giang Đông vượt sông sang tây, nay chẳng một ai còn sống trở về. Dẫu cho các bậc phụ huynh chốn Giang Đông có xót thương mà tôn ta làm vương, ta còn mặt mũi nào để nhìn họ nữa? Dẫu miệng họ chẳng nói ra, lòng Hạng Tịch này há chẳng thấy hổ thẹn với lương tâm hay sao?” Đoạn quay sang bảo người đình trưởng: “Ta biết ngài là bậc trưởng giả trung hậu. Ta cưỡi con ngựa này đã năm năm, xông pha trận mạc không ai địch nổi, từng một ngày đi được ngàn dặm, nay chẳng nỡ giết nó, xin tặng lại cho ngài.”
+**VI**: Thế rồi Hạng Vương muốn sang đông qua bến Ô Giang. Đình trưởng Ô Giang đã neo thuyền chờ sẵn, nói với Hạng Vương rằng: “Đất Giang Đông tuy nhỏ, nhưng đất đai ngàn dặm, dân số mấy mươi vạn, cũng đủ để xưng vương. Cầu xin Đại Vương mau mau qua sông. Nay chỉ một mình thần có thuyền, quân Hán có đuổi tới cũng chẳng lấy gì mà qua.” Hạng Vương cười đáp: “Trời muốn diệt ta, ta qua sông làm chi nữa! Huống hồ năm xưa Tịch này cùng tám ngàn con em Giang Đông vượt sông sang tây, nay chẳng một ai còn sống trở về. Dẫu cho các bậc cha anh đất Giang Đông có xót thương mà tôn ta làm vương, ta còn mặt mũi nào để nhìn họ nữa? Dẫu miệng họ chẳng nói ra, lòng Hạng Tịch này há chẳng thấy hổ thẹn với lương tâm hay sao?” Đoạn quay sang bảo người đình trưởng: “Ta biết ngài là bậc trưởng giả trung hậu. Ta cưỡi con ngựa này đã năm năm, xông pha trận mạc không ai địch nổi, từng một ngày đi được ngàn dặm, nay chẳng nỡ giết nó, xin tặng lại cho ngài.”
 
 **ZH**: 于是项王乃欲东渡乌江。乌江亭长檥船待，谓项王曰：“江东虽小，地方千里，众数十万人，亦足王也。愿大王急渡。今独臣有船，汉军至，无以渡。”项王笑曰：“天之亡我，我何渡为！且籍与江东子弟八千人渡江而西，今无一人还，纵江东父兄怜而王我，我何面目见之？纵彼不言，籍独不愧于心乎？”乃谓亭长曰：“吾知公长者。吾骑此马五岁，所当无敌，尝一日行千里，不忍杀之，以赐公。”
 
 
 
-**VI**: ……Nói rồi chàng tự vẫn mà chết. Vương Ế đoạt lấy đầu chàng, tàn quân kỵ binh giẫm đạp lên nhau mà tranh cướp thi thể Hạng Vương, chém giết lẫn nhau đến mấy mươi người. Sau rốt, Lang trung kỵ Dương Hỷ, Kỵ tư mã Lữ Mã Đồng, Lang trung Lữ Thắng và Dương Vũ mỗi người đoạt được một phần thi thể. Năm người gom các phần lại với nhau, đều được Hán vương phong tước Liệt hầu.
+**VI**: ...Đoạn tự vẫn mà chết. Vương Ế lấy được đầu ông, các kỵ binh còn lại giẫm đạp lên nhau tranh cướp thi thể Hạng Vương, chém giết lẫn nhau đến mấy mươi người. Sau rốt, Lang trung kỵ Dương Hỷ, Kỵ tư mã Lữ Mã Đồng, Lang trung Lữ Thắng và Dương Vũ mỗi người đoạt được một phần thi thể. Năm người gom các phần lại với nhau, đều được Hán Vương phong tước Liệt hầu.
 
 **ZH**: ……乃自刎而死。王翳取其头，余骑相蹂践争项王，相杀者数十人。最其后，郎中骑杨喜、骑司马吕马童、郎中吕胜、杨武各得其一体。五人共会其体，皆赐爵列侯。
 
@@ -468,7 +468,7 @@
 
 
 
-**VI**: Tên là Tịch, tự là Vũ, người Hạ Tương. Cuối thời nhà Tần theo chú là Hạng Lương dấy binh khởi nghĩa; trong trận Cự Lộc đã đập nồi dìm thuyền (phá phủ trầm chu), tiêu diệt toàn bộ quân chủ lực nhà Tần, phân chia chư hầu thiên hạ, tự xưng là Tây Sở Bá Vương. Tranh hùng Sở - Hán suốt năm năm; đến khi bị bao vây ở Cai Hạ, bốn bề vang vọng khúc ca nước Sở (tứ diện Sở ca), bèn dẫn tàn kỵ phá vòng vây chạy đến Ô Giang. Không chịu qua sông, tự vẫn mà chết khi mới ba mươi tuổi. Thái Sử Công bàn rằng: “Ngôi vị tuy không trọn vẹn, nhưng từ cổ chí kim chưa từng có người thứ hai.”
+**VI**: Tên là Tịch, tự là Vũ, người Hạ Tương. Cuối thời nhà Tần theo chú là Hạng Lương dấy binh khởi nghĩa; trong trận Cự Lộc đã đập nồi dìm thuyền (phá phủ trầm chu), tiêu diệt toàn bộ quân chủ lực nhà Tần, phân chia chư hầu thiên hạ, tự xưng là Tây Sở Bá Vương. Tranh hùng Sở - Hán suốt năm năm; đến khi bị bao vây ở Cai Hạ, bốn bề vang vọng khúc ca nước Sở (tứ diện Sở ca), bèn dẫn tàn kỵ phá vòng vây chạy đến Ô Giang. Không chịu qua sông, tự vẫn mà chết khi mới ba mươi tuổi. Thái Sử Công bàn rằng: “Ngôi vị tuy không trọn vẹn, nhưng từ thời cận cổ đến nay chưa từng có ai như vậy.”
 
 **ZH**: 名籍，字羽，下相人。秦末随叔父项梁起兵，巨鹿一战破釜沉舟，歼灭秦军主力，分封天下，自号西楚霸王。楚汉相争五年，垓下被围，四面楚歌，率残骑突围至乌江，不肯过江，自刎而死，年三十。太史公论曰：“位虽不终，近古以来未尝有也。”
 
@@ -480,6 +480,6 @@
 
 
 
-**VI**: Tự Văn Thúc, người Thái Dương quận Nam Dương, là cháu đời thứ chín của Hán Cao Tổ. Vương Mãng soán ngôi nhà Hán khiến gia cảnh sa sút, thuở hàn vi từng tự mình cày cấy ruộng đồng, sử chép “tính tình siêng năng việc cày cấy canh tác”. Về sau dấy binh giữa thời loạn lạc; trong trận Côn Dương đã thống lĩnh vài ngàn nghĩa sĩ cảm tử đập tan bốn mươi hai vạn đại quân Tân Mãng, quét sạch quần hùng, tái lập cơ nghiệp Hán thất, định đô ở Lạc Dương, sử xưng là Đông Hán. Tại vị ba mươi ba năm, giảm trừ sưu thuế, đình chỉ can qua, bồi dưỡng sức dân, hậu thế ngợi ca là thời kỳ “Quang Vũ trung hưng”. Thụy hiệu là Quang Vũ Hoàng Đế, miếu hiệu Thế Tổ.
+**VI**: Tự Văn Thúc, người Sái Dương quận Nam Dương, là cháu đời thứ chín của Hán Cao Tổ. Vương Mãng soán ngôi nhà Hán khiến gia cảnh sa sút, thuở hàn vi từng tự mình cày cấy ruộng đồng, sử chép “tính tình siêng năng việc cày cấy canh tác”. Về sau dấy binh giữa thời loạn lạc; trong trận Côn Dương đã thống lĩnh vài ngàn nghĩa sĩ cảm tử đập tan bốn mươi hai vạn đại quân Tân Mãng, quét sạch quần hùng, tái lập cơ nghiệp Hán thất, định đô ở Lạc Dương, sử xưng là Đông Hán. Tại vị ba mươi ba năm, giảm nhẹ sưu thuế, đình chỉ can qua, bồi dưỡng sức dân, hậu thế ngợi ca là thời kỳ “Quang Vũ trung hưng”. Thụy hiệu là Quang Vũ Hoàng Đế, miếu hiệu Thế Tổ.
 
 **ZH**: 字文叔，南阳蔡阳人，汉高祖九世孙。王莽篡汉，家道中落，微时躬耕于田亩，史称“性勤于稼穑”。后于乱世起兵，昆阳之战以数千敢死之士破新莽四十二万大军，扫平群雄，重建汉室，定都洛阳，史称东汉。在位三十三年，轻徭薄赋，息兵养民，后世谓之“光武中兴”。谥光武皇帝，庙号世祖。

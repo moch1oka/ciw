@@ -154,7 +154,7 @@
 
 ![Panel 7](./media/image5.jpg)
 
-**VI**: “Cách thứ nhất,” Cậu xoay xoay cây bút trong tay trên mặt bàn, chậm rãi nói,
+**VI**: “Cách thứ nhất,” cậu xoay cây bút một vòng trên mặt bàn, chậm rãi nói:
 
 **ZH**: “第一种，” 他把手里的笔在桌上转了一圈，慢慢说道，
 
@@ -264,7 +264,7 @@
 
 
 
-**VI**: Khoảnh khắc ấy, Nguyệt Nha Nhi cảm thấy dường như cậu muốn nói điều gì đó, nhưng cuối cùng vẫn không nói ra miệng. Cô cũng không gặng hỏi tiếp, chỉ đưa mắt nhìn lại vầng trăng. Gió đêm len qua khe cửa sổ thổi vào chầm chậm, lay động tấm rèm vải màu xanh nhạt khẽ lay.
+**VI**: Khoảnh khắc ấy, Nguyệt Nha Nhi cảm thấy dường như cậu muốn nói điều gì đó, nhưng cuối cùng vẫn không nói ra miệng. Cô cũng không gặng hỏi tiếp, chỉ đưa mắt nhìn lại vầng trăng. Gió đêm len qua khe cửa sổ thổi vào chầm chậm, thổi tấm rèm vải màu lam nhạt khẽ lay động.
 
 **ZH**: 那一瞬间，月牙儿觉得他像是想说什么，却最终还是没有说出口。她也没有追问，只把目光重新落回月亮上。夜风从窗缝里慢慢漏进来，吹得那道淡蓝色的布帘轻轻动了一下。
 
@@ -282,7 +282,7 @@
 
 
 
-**VI**: “Bởi vì tốc độ ánh sáng là quy luật tầng sâu nhất của vũ trụ này.” Cậu nói, “Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần cậu còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”
+**VI**: “Bởi vì tốc độ ánh sáng là quy luật tầng sâu nhất của vũ trụ này.” cậu nói, “Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần cậu còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”
 
 **ZH**: “因为光速，是这个宇宙最底层的法则。” 他说， “一切有序信息的极限速度，都是光速。只要你还在这个法则之内，就没有任何东西能真正越过它，到达光锥之外。”
 
@@ -294,7 +294,7 @@
 
 
 
-**VI**: Nguyệt Nha Nhi vừa nghe thấy ba chữ “ngoài nón ánh sáng”, cả người liền lập tức cảnh giác lên.
+**VI**: Nguyệt Nha Nhi vừa nghe thấy cụm từ “ngoài nón ánh sáng”, cả người liền lập tức cảnh giác.
 
 **ZH**: 月牙儿听到“光锥之外”这个词，整个人都警觉起来。
 
@@ -340,7 +340,7 @@
 
 
 
-**VI**: “Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ——chính là hiện tại.”
+**VI**: “Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ — chính là hiện tại.”
 
 **ZH**: “这条横轴，代表时间。往右是未来，往左是过去。原点——就是现在。”
 
@@ -360,13 +360,13 @@
 
 
 
-**VI**: “Trục tung cùng một trục khác mà hiện tại cậu chưa nhìn thấy, cùng nhau tạo thành không gian, tức là khoảng cách. Hệ trục tọa độ này, chính là tọa độ thời - không.”
+**VI**: “Trục tung cùng một trục khác mà hiện tại cậu chưa nhìn thấy, cùng nhau tạo thành không gian, tức là khoảng cách. Hệ trục tọa độ này, chính là tọa độ không-thời gian.”
 
 **ZH**: “竖轴和另一个你现在看不见的轴，一起构成空间，也就是距离。这个坐标系，就是时空坐标。”
 
 
 
-**VI**: “Được.” Nguyệt Nha Nhi nói, “Tọa độ thời - không.”
+**VI**: “Được.” Nguyệt Nha Nhi nói, “Tọa độ không-thời gian.”
 
 **ZH**: “好。” 月牙儿说， “时空坐标。”
 
@@ -374,7 +374,7 @@
 
 ![Panel 12](./media/image24.jpg)
 
-**VI**: “Giả sử vị trí thời - không lúc cậu sinh ra là gốc tọa độ.” Hi Dương tiếp tục dịch sang bên phải, chấm một điểm trên trục thời gian, “Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà cậu có thể chạm tới sau một trăm năm.”
+**VI**: “Giả sử vị trí không-thời gian lúc cậu sinh ra là gốc tọa độ.” Hi Dương tiếp tục dịch sang bên phải, chấm một điểm trên trục thời gian, “Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà cậu có thể chạm tới sau một trăm năm.”
 
 **ZH**: “假设你出生的时空位置是原点。” 希扬继续往右，在横轴上取了一个点， “而这里，是时间轴上的一百年后，我们把它叫作A点。然后以这个A点为圆心，在空间平面上画一个半径为一百光年的圆。这个圆，就是你在一百年后理论上能抵达的边界。”
 
@@ -414,7 +414,7 @@
 
 
 
-**VI**: “Đúng vậy.” Hi Dương nói, “Đây chính là nón ánh sáng thuộc về cậu. Mọi thông tin liên quan đến cậu đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá vận tốc ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của cậu, ảnh hưởng của cậu, những nơi cậu có thể đặt chân tới, những điều cậu có thể cho người khác biết——đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về cậu đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, cậu hoàn toàn không tồn tại.”
+**VI**: “Đúng vậy.” Hi Dương nói, “Đây chính là nón ánh sáng thuộc về cậu. Mọi thông tin liên quan đến cậu đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá tốc độ ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của cậu, ảnh hưởng của cậu, những nơi cậu có thể đặt chân tới, những điều cậu có thể cho người khác biết — đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về cậu đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, cậu hoàn toàn không tồn tại.”
 
 **ZH**: “对。” 希扬说， “这就是属于你的光锥。关于你的一切信息，都只能存在在这个范围之内。因为一切有序信息都不可能超过光速，所以它们永远不可能突破这个光锥之壁。你的存在、你的影响，你能到达的地方，你能让别人知道的事——都被关在这个范围里。对光锥之外的任何一个点来说，关于你的信息都到不了那里，所以从它的角度看，你是不存在的。”
 
@@ -468,7 +468,7 @@
 
 
 
-**VI**: “Nhưng vừa rồi cậu nói, giới hạn tốc độ của thông tin có trật tự là tốc độ ánh sáng. Vậy điều đó có nghĩa là, vẫn còn một thứ gọi là thông tin vô trật tự, có thể bứt phá khỏi vận tốc ánh sáng sao?”
+**VI**: “Nhưng vừa rồi cậu nói, giới hạn tốc độ của thông tin có trật tự là tốc độ ánh sáng. Vậy điều đó có nghĩa là, vẫn còn một thứ gọi là thông tin vô trật tự, có thể bứt phá khỏi tốc độ ánh sáng sao?”
 
 **ZH**: “可你刚才说的是，有序信息的极限速度是光速。那是不是意味着，还有一种叫无序信息的东西，可以突破光速？”
 
@@ -494,7 +494,7 @@
 
 ![Panel 16](./media/image22.jpg)
 
-**VI**: “Trước tiên cậu có thể hiểu đơn giản thế này. Giả sử trong tay tôi có hai hạt cơ bản, chúng đều đang tự quay (spin), hơn nữa là xoay thuận và xoay nghịch hoàn toàn ngẫu nhiên, không có quy luật cố định nào. Sau đó thông qua một sự liên kết vật lý đặc biệt nào đó, chúng sẽ bước vào một trạng thái vô cùng kỳ lạ——bất kể cách nhau bao xa, biến đổi của chúng đều duy trì đồng bộ tức thời, một hạt xoay thế nào thì hạt kia cũng xoay y như vậy.”
+**VI**: “Trước tiên cậu có thể hiểu đơn giản thế này. Giả sử trong tay tôi có hai hạt cơ bản, chúng đều đang tự quay (spin), hơn nữa là xoay thuận và xoay nghịch hoàn toàn ngẫu nhiên, không có quy luật cố định nào. Sau đó thông qua một sự liên kết vật lý đặc biệt nào đó, chúng sẽ bước vào một trạng thái vô cùng kỳ lạ — bất kể cách nhau bao xa, biến đổi của chúng đều duy trì đồng bộ tức thời, một hạt xoay thế nào thì hạt kia cũng xoay y như vậy.”
 
 **ZH**: “你可以先简单理解成这样。假设我手里有两个基本粒子，它们都在做自旋，而且是随机地正旋、反旋，没有固定规律。之后经过某种物理上的绑定，它们会进入一种很特殊的状态——无论相隔多远，它们的变化都会保持瞬时同步，一个怎样旋转，另一个也怎样。”
 
@@ -526,7 +526,7 @@
 
 
 
-**VI**: “Bây giờ, tôi đưa một trong hai hạt đó tới một nơi rất xa, rất xa. Đưa tới nơi cách xa một trăm triệu năm ánh sáng, hoặc là——”
+**VI**: “Bây giờ, tôi đưa một trong hai hạt đó tới một nơi rất xa, rất xa. Đưa tới nơi cách xa một trăm triệu năm ánh sáng, hoặc là —”
 
 **ZH**: “现在，我把其中一个粒子送到很远很远的地方。送到一亿光年之外，或者——”
 
@@ -552,7 +552,7 @@
 
 
 
-**VI**: “Hai vị trí này, bất kể là trên phương diện không gian hay thời gian, đối với chúng ta hiện tại, đều là ngoài nón ánh sáng.
+**VI**: “Hai vị trí này, bất kể là trên phương diện không gian hay thời gian, đối với chúng ta hiện tại, đều là ngoài nón ánh sáng.”
 
 **ZH**: “这两个位置，无论是空间上还是时间上，对现在的我们来说，都是光锥之外。
 
@@ -560,7 +560,7 @@
 
 ![Panel 19](./media/image4.jpg)
 
-**VI**: Thế nhưng nếu hai hạt này vẫn duy trì trạng thái vướng víu, khi Trương Lương nhìn thấy hạt trong tay mình xuất hiện chuỗi xoay thuận, xoay nghịch, xoay thuận, thì ông ấy sẽ biết hạt trong tay tôi, ngay vào khoảnh khắc này cũng xuất hiện một chuỗi y hệt như thế.”
+**VI**: “Thế nhưng nếu hai hạt này vẫn duy trì trạng thái vướng víu, khi Trương Lương nhìn thấy hạt trong tay mình xuất hiện chuỗi xoay thuận, xoay nghịch, xoay thuận, thì ông ấy sẽ biết hạt trong tay tôi, ngay vào khoảnh khắc này cũng xuất hiện một chuỗi y hệt như thế.”
 
 **ZH**: 可如果这两个粒子仍旧保持纠缠，当张良看到他手里的粒子出现正、反、正这样的自旋序列时，他就知道我手里的这一颗，在这一刻也出现了同样的序列。”
 
@@ -600,7 +600,7 @@
 
 
 
-**VI**: “Vậy chẳng phải có nghĩa là, trên lý thuyết dựa vào vướng víu lượng tử, chúng ta có thể liên lạc thời gian thực với nơi cách xa mấy năm ánh sáng, thậm chí truyền tải thông tin xuyên việt thời không?”
+**VI**: “Vậy chẳng phải có nghĩa là, trên lý thuyết dựa vào vướng víu lượng tử, chúng ta có thể liên lạc thời gian thực với nơi cách xa mấy năm ánh sáng, thậm chí truyền tải thông tin vượt qua không-thời gian?”
 
 **ZH**: “那是不是说，理论上靠量子纠缠，我们能和几光年外的地方进行实时通信，甚至超越时空传递信息？”
 
@@ -652,7 +652,7 @@
 
 
 
-**VI**: “Nếu như bây giờ cậu vươn tay tóm lấy hạt này, cưỡng ép nó xoay theo cách cậu mong muốn. Nghịch, thuận, nghịch, nghịch——khắc một chuỗi có ý nghĩa vào bên trong, mượn nó để nói với Trương Lương: Tần Vương ngồi ở xe sau.”
+**VI**: “Nếu như bây giờ cậu vươn tay tóm lấy hạt này, cưỡng ép nó xoay theo cách cậu mong muốn. Nghịch, thuận, nghịch, nghịch — khắc một chuỗi có ý nghĩa vào bên trong, mượn nó để nói với Trương Lương: Tần Vương ngồi ở xe sau.”
 
 **ZH**: “如果你现在伸手去抓住这颗粒子，强行让它按你想要的方式旋转。反、正、反、反——把一个有意义的序列刻进去，借它告诉张良：秦王在后车。”
 
@@ -718,7 +718,7 @@
 
 
 
-**VI**: “Đúng vậy.” Hi Dương nói, “Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong đất ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của cậu, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”
+**VI**: “Đúng vậy.” Hi Dương nói, “Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong ấp ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của cậu, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”
 
 **ZH**: “对。” 希扬说， “因为那个时候，他还不是商鞅，只是公孙鞅。是在后来变法成功、被封到商地之后，他才有了‘商鞅’这个名字。你那一句话，对他来说就是一条来自后世的有序信息。那已经不是普通的交谈了，而是在改动他对自己命运的认知。这样的信息一旦出口，通道就会立刻中断。”
 
@@ -732,7 +732,7 @@
 
 
 
-**VI**: “Hèn chi lúc đó tôi muốn nói cho Trương Lương biết Tần Vương ngồi ở xe nào, cậu liền lập tức ngắt lời tôi. Cậu không phải sợ tôi làm thay đổi lịch sử, mà là——”
+**VI**: “Hèn chi lúc đó tôi muốn nói cho Trương Lương biết Tần Vương ngồi ở xe nào, cậu liền lập tức ngắt lời tôi. Cậu không phải sợ tôi làm thay đổi lịch sử, mà là —”
 
 **ZH**: “怪不得那时候我想告诉张良秦王在哪一辆车上，你一下就把我打断了。你不是怕我改变历史，而是——”
 
@@ -744,7 +744,7 @@
 
 
 
-**VI**: “Hèn chi……”
+**VI**: “Hèn chi...”
 
 **ZH**: “怪不得……”
 
@@ -768,7 +768,7 @@
 
 
 
-**VI**: “Hèn chi…… Hán Quang Vũ Đế——”
+**VI**: “Hèn chi... Hán Quang Vũ Đế —”
 
 **ZH**: “怪不得……汉光武帝——”
 
@@ -794,7 +794,7 @@
 
 
 
-**VI**: “Trước đây…… dường như tôi cũng từng gặp một lần.”
+**VI**: “Trước đây... dường như tôi cũng từng gặp một lần.”
 
 **ZH**: “我以前……似乎也遇见过一次。”
 

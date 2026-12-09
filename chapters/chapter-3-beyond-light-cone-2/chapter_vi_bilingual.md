@@ -4,7 +4,7 @@
 
 ![Panel 1](./media/image1.jpg)
 
-**VI**: “Khoan đã——Nguyệt Nha Nhi! Đừng chạm vào!”
+**VI**: “Khoan đã — Nguyệt Nha Nhi! Đừng chạm vào!”
 
 **ZH**: “等等——月牙儿！别碰！”
 
@@ -12,7 +12,7 @@
 
 ![Panel 2](./media/image2.jpg)
 
-**VI**: ——Xì——
+**VI**: — Xì —
 
 **ZH**: ——嘶——
 
@@ -24,7 +24,7 @@
 
 
 
-**VI**: Thời gian bắt đầu đông kết——từng giây từng khắc bị kéo dài vô tận, rồi lại sụp đổ trong nháy mắt. Nguyệt Nha Nhi cảm thấy ý thức của mình bị xé toạc thành vô số mảnh vụn, cuồn cuộn, tan vỡ rồi tái tổ hợp nơi sâu thẳm không một tia sáng. Mà thế giới, dường như đang được sắp đặt lại ở một bờ bên kia.
+**VI**: Thời gian bắt đầu đông kết — từng giây từng khắc bị kéo dài vô tận, rồi lại sụp đổ trong nháy mắt. Nguyệt Nha Nhi cảm thấy ý thức của mình bị xé toạc thành vô số mảnh vụn, cuồn cuộn, tan vỡ rồi tái tổ hợp nơi sâu thẳm không một tia sáng. Mà thế giới, dường như đang được sắp đặt lại ở một bờ bên kia.
 
 **ZH**: 时间开始凝聚——每一秒都被无限拉长，又在瞬息之间崩塌。月牙儿感觉自己的意识被撕扯成无数碎片，在无光的深处翻涌、撕裂、再度重组。而世界，似乎正在另一端重新排列。
 
@@ -32,7 +32,7 @@
 
 ![Panel 3](./media/image3.jpg)
 
-**VI**: Gió lại tìm lại được trọng lượng. Những chiếc lá rụng chao nghiêng trong ánh ngược sáng, không khí tràn ngập một mùi hương xa lạ——nồng đậm, ẩm ướt, xen lẫn mùi bùn đất, tro tàn và vị tanh lạnh của sắt thép, khiến lòng người bản năng dâng lên nỗi bất an.
+**VI**: Gió lại tìm lại được trọng lượng. Những chiếc lá rụng chao nghiêng trong ánh ngược sáng, không khí tràn ngập một mùi hương xa lạ — nồng đậm, ẩm ướt, xen lẫn mùi bùn đất, tro tàn và vị tanh lạnh của sắt thép, khiến lòng người bản năng dâng lên nỗi bất an.
 
 **ZH**: 风重新有了重量。落叶从逆光中飘下，空气里弥漫着一种陌生的气味——厚重、潮湿，夹着泥土、烟灰与铁的腥意，让人本能地感到不安。
 
@@ -46,7 +46,7 @@
 
 ![Panel 4](./media/image4.jpg)
 
-**VI**: “……Đây là đâu?”
+**VI**: “...Đây là đâu?”
 
 **ZH**: “……这是哪里？”
 
@@ -54,7 +54,7 @@
 
 ![Panel 5](./media/image5.jpg)
 
-**VI**: “Không biết…… Màn hình tinh thể lỏng đã bật rồi? Trường Vân Trùng ở đây…… cường độ cực thấp. Rõ ràng chúng ta vẫn đang ở ngay bên dưới nó, nhưng nhiễu loạn gần như biến mất hoàn toàn?”
+**VI**: “Không biết... Màn hình tinh thể lỏng đã bật rồi? Trường Vân Trùng ở đây... cường độ cực thấp. Rõ ràng chúng ta vẫn đang ở ngay bên dưới nó, nhưng nhiễu loạn gần như biến mất hoàn toàn?”
 
 **ZH**: “不知道……液晶屏启动了？这里的云虫场……强度极低。明明我们还在它的正下方，可干扰几乎消失了？”
 
@@ -82,7 +82,7 @@
 
 
 
-**VI**: Người nọ dắt một con lừa, đang đứng ở tận cùng của ánh hoàng hôn. Tà dương kéo chiếc bóng của ông ta dài thật dài, vạt áo dài khẽ lay động trong gió. Đó là một bộ trường bào màu đen sẫm, đường nét gọn gàng dứt khoát, chất vải trầm ổn. Dáng người ông thẳng tắp, cử chỉ ung dung tự tại. Xương mày góc cạnh sắc sảo, ánh mắt sắc như lưỡi đao nhưng không hề mang vẻ lấn át, chỉ là khi ánh mắt ấy dừng lại, người ta sẽ bất giác thẳng sống lưng lên. Thần thái toát ra một sự tự tin kiên định——như một kẻ từ lâu đã nhìn thấu con đường phía trước. Ông dừng lại giữa đường, khẽ ghì dây cương, chắp tay hành lễ với hai người.
+**VI**: Người nọ dắt một con lừa, đang đứng ở tận cùng của ánh hoàng hôn. Tà dương kéo chiếc bóng của ông dài thật dài, vạt áo dài khẽ lay động trong gió. Đó là một bộ trường bào màu đen sẫm, đường nét gọn gàng dứt khoát, chất vải trầm ổn. Dáng người ông thẳng tắp, cử chỉ ung dung tự tại. Xương mày góc cạnh sắc sảo, ánh mắt sắc như lưỡi đao nhưng không hề mang vẻ lấn át, chỉ là khi ánh mắt ấy dừng lại, người ta sẽ bất giác thẳng sống lưng lên. Thần thái toát ra một sự tự tin kiên định — như một kẻ từ lâu đã nhìn thấu con đường phía trước. Ông dừng lại giữa đường, khẽ ghì dây cương, chắp tay hành lễ với hai người.
 
 **ZH**: 那人牵着一头驴，正立在暮色的尽头。夕阳将他的身影拉得很长，长袍的下摆在风中微微摆动。那是一袭深黑的衣袍，线条利落，质地沉稳。他身形笔直，举止从容。眉骨锋挺，目光锐利如刃，却不显侵人，只是那种目光一落，便让人本能地挺直了背脊。神态透着一种笃定的自信——像是早已看清前路的人。他停在路中央，轻轻收缰，朝他们拱手致礼。
 
@@ -108,7 +108,7 @@
 
 
 
-**VI**: “Tại hạ họ kép Công Tôn, tên Ưởng, là người nước Vệ. Chuyến đi này là theo Chiếu chiêu hiền của Tần công, muốn tới Lịch Dương thử sức một phen. Y phục của hai vị khác xa chốn này, hẳn cũng không phải người bản xứ nơi đây?”
+**VI**: “Tại hạ họ kép Công Tôn, tên Ưởng, là người nước Vệ. Chuyến đi này là theo Chiếu chiêu hiền của Tần công, muốn tới Nhạc Dương thử sức một phen. Y phục của hai vị khác xa chốn này, hẳn cũng không phải người bản xứ nơi đây?”
 
 **ZH**: “在下复姓公孙，名鞅，卫人也。此行乃应秦公昭贤之令，欲往栎阳一试。二位衣着颇异于此地，想必亦非本乡之人？”
 
@@ -116,7 +116,7 @@
 
 ![Panel 9](./media/image9.jpg)
 
-**VI**: “Công Tôn…… Ưởng? Người nước Vệ? Khoan đã, ông là——Thương——”
+**VI**: “Công Tôn... Ưởng? Người nước Vệ? Khoan đã, ông là — Thương —”
 
 **ZH**: “公孙……鞅？卫国人？等等，你是——商——”
 
@@ -124,7 +124,7 @@
 
 ![Panel 10](./media/image10.jpg)
 
-**VI**: Nguyệt Nha Nhi vừa thốt ra chữ “Thương”, âm tiết cuối cùng còn chưa kịp thành tiếng. Không khí bỗng chốc ngưng đọng. Gió ngừng thổi, mặt nước chẳng còn gợn sóng. Âm thanh ấy bị kéo dài vô tận trong không gian, chậm đến mức tưởng chừng như có thể nhìn thấy từng đợt sóng âm, từng tấc từng tấc đông cứng lại trong thời gian. Rồi sau đó——mọi thứ tĩnh lặng hoàn toàn.
+**VI**: Nguyệt Nha Nhi vừa thốt ra chữ “Thương”, âm tiết cuối cùng còn chưa kịp thành tiếng. Không khí bỗng chốc ngưng đọng. Gió ngừng thổi, mặt nước chẳng còn gợn sóng. Âm thanh ấy bị kéo dài vô tận trong không gian, chậm đến mức tưởng chừng như có thể nhìn thấy từng đợt sóng âm, từng tấc từng tấc đông cứng lại trong thời gian. Rồi sau đó — mọi thứ tĩnh lặng hoàn toàn.
 
 **ZH**: 月牙儿刚吐出“商”字，最后一个音节尚未成形。空气忽然凝固了。风停了，水面也不再起波。那声音在空气中被无限拉长，慢到仿佛能看见声波本身，一寸一寸冻结在时间里。然后——一切静止。
 
@@ -140,13 +140,13 @@
 
 ![Panel 12](./media/image12.jpg)
 
-**VI**: Ánh sáng một lần nữa tràn về thế giới. Một luồng hào quang chói lòa chiếu vào từ bốn phương tám hướng, đất trời đảo lộn, không khí tràn ngập những hạt bụi sáng li ti. Bên tai vang lên giọng nói quen thuộc——vừa lo lắng, đè nén, nhưng lại ngập tràn gấp gáp:
+**VI**: Ánh sáng một lần nữa tràn về thế giới. Một luồng hào quang chói lòa chiếu vào từ bốn phương tám hướng, đất trời đảo lộn, không khí tràn ngập những hạt bụi sáng li ti. Bên tai vang lên giọng nói quen thuộc — vừa lo lắng, đè nén, nhưng lại ngập tràn gấp gáp:
 
 **ZH**: 光重新涌回世界。一阵刺目的炫光从四面透入，天地翻转，空气中满是细碎的尘光。耳边传来熟悉的声音——焦急、压低，却带着急切：
 
 
 
-**VI**: “Nguyệt Nha Nhi, Nguyệt Nha Nhi! Em không sao chứ?”
+**VI**: “Nguyệt Nha Nhi, Nguyệt Nha Nhi! Cậu không sao chứ?”
 
 **ZH**: “月牙儿，月牙儿！你没事吧？”
 
@@ -154,7 +154,7 @@
 
 ![Panel 13](./media/image13.jpg)
 
-**VI**: “……Chuyện này lại là sao nữa? Hi Dương…… đây…… lại là đâu nữa rồi?”
+**VI**: “...Chuyện này lại là sao nữa? Hi Dương... đây... lại là đâu nữa rồi?”
 
 **ZH**: “……这又是怎么了？希扬……这……又是哪儿？”
 
@@ -162,7 +162,7 @@
 
 ![Panel 14](./media/image14.jpg)
 
-**VI**: “Chúng ta…… đáng lẽ vẫn ở nguyên chỗ cũ.”
+**VI**: “Chúng ta... đáng lẽ vẫn ở nguyên chỗ cũ.”
 
 **ZH**: “我们……应该还在原来的地方。”
 
@@ -170,7 +170,7 @@
 
 ![Panel 15](./media/image15.jpg)
 
-**VI**: “Nhưng——hình như không cùng một thời điểm.”
+**VI**: “Nhưng — hình như không cùng một thời điểm.”
 
 **ZH**: “但——似乎不在同一个时间点。”
 
@@ -196,7 +196,7 @@
 
 
 
-**VI**: Người đi trước là một thanh niên dáng vóc hiên ngang, trường bào viền chỉ vàng huyền mặc khẽ phấp phới trong gió, bên hông đeo thanh trường kiếm, vỏ kiếm tỏa ra ánh sáng lạnh lẽo. Chàng đeo một chiếc mặt nạ nanh vuốt che kín cả khuôn mặt, chỉ để lộ đôi mắt thâm trầm tĩnh lặng, ánh nhìn sắc bén, nhuệ khí lộ rõ ra ngoài. Phía sau chàng là một đại hán vai vác chiếc búa khổng lồ, vai khoác tàn giáp, trên cánh tay trần lộ rõ những vết sẹo cũ, nước da ngăm đen, ánh mắt cứng như sắt đá. Bước chân của họ vững vàng mà thanh thoát, tựa như từng bước bước ra từ trong màn sương. Chàng thanh niên dừng lại trước mặt hai người, khẽ gật đầu chào.
+**VI**: Người đi trước là một thanh niên dáng vóc hiên ngang, trường bào đen viền chỉ vàng khẽ phấp phới trong gió, bên hông đeo thanh trường kiếm, vỏ kiếm tỏa ra ánh sáng lạnh lẽo. Chàng đeo một chiếc mặt nạ răng nanh che kín cả khuôn mặt, chỉ để lộ đôi mắt thâm trầm tĩnh lặng, ánh nhìn sắc bén, nhuệ khí lộ rõ ra ngoài. Phía sau chàng là một đại hán vai vác chiếc búa khổng lồ, vai khoác tàn giáp, trên cánh tay trần lộ rõ những vết sẹo cũ, nước da ngăm đen, ánh mắt cứng như sắt đá. Bước chân của họ vững vàng mà thanh thoát, tựa như từng bước bước ra từ trong màn sương. Chàng thanh niên dừng lại trước mặt hai người, khẽ gật đầu chào.
 
 **ZH**: 前者是一名身姿挺拔的青年，玄金镶边的长袍在风中微微拂动，腰间佩剑，剑鞘泛着冷光。他戴着一副遮住全脸的獠牙面具，只露出一双沉静的眼，目光锐利，锋芒外泄。在他身后，是一名肩扛巨锤的壮汉，肩披残甲，裸露的臂膀上隐见旧伤的痕迹，肤色黝黑，眼神如铁。他们脚步稳而轻，仿佛是从雾中一步步走出。青年在两人面前停下，向他们微微点头示意。
 
@@ -210,19 +210,19 @@
 
 
 
-**VI**: “Tại hạ Trương Lương, tự Tử Phòng, đã đợi hai vị người trong mây ở đây từ rất lâu rồi.”
+**VI**: “Tại hạ Trương Lương, tự Tử Phòng, đã đợi hai vị Người Trong Mây ở đây từ rất lâu rồi.”
 
 **ZH**: “在下张良，字子房，已在此等候二位云中之人多时。”
 
 
 
-**VI**: Nguyệt Nha Nhi và Hi Dương bàng hoàng nhìn nhau. Khoảnh khắc ấy, cả hai đều đọc được sóng to gió lớn trong mắt đối phương. Giữa thời không xa lạ đến nhường này, bọn họ lại nghe thấy một cái tên quen thuộc đến thế——Trương Lương. Và điều khiến lồng ngực họ thắt lại, chính là ba chữ thốt ra từ miệng chàng——‘Người trong mây’.
+**VI**: Nguyệt Nha Nhi và Hi Dương bàng hoàng nhìn nhau. Khoảnh khắc ấy, cả hai đều đọc được sóng to gió lớn trong mắt đối phương. Giữa thời không xa lạ đến nhường này, bọn họ lại nghe thấy một cái tên quen thuộc đến thế — Trương Lương. Và điều khiến lồng ngực họ thắt lại, chính là cụm từ thốt ra từ miệng chàng — ‘Người Trong Mây’.
 
 **ZH**: 月牙儿与希扬猛然对视。那一瞬，两人都在对方的眼中读到了惊涛骇浪。在这片如此陌生的时空里，他们竟听到了一个如此熟悉的名字——张良。而让人心口发紧的，是他口中的那三个字——云中人。
 
 
 
-**VI**: Mọi manh mối rời rạc vào lúc này đã quấn chặt thành một nút thắt chết, tựa như bị số phận buộc chặt vào một chỗ. Lần đầu tiên họ nhận ra rằng——danh xưng ‘Người trong mây’ này, không chỉ tồn tại trong miệng của chính mình.
+**VI**: Mọi manh mối rời rạc vào lúc này đã quấn chặt thành một nút thắt chết, tựa như bị số phận buộc chặt vào một chỗ. Lần đầu tiên họ nhận ra rằng — danh xưng ‘Người Trong Mây’ này, không chỉ tồn tại trong miệng của chính mình.
 
 **ZH**: 所有散乱的线索在这一刻纠缠成一个死结，像是被命运拧在了一处。他们第一次意识到——“云中人”这个称呼，不只存在于自己口中。
 
@@ -236,7 +236,7 @@
 
 
 
-**VI**: “Tần Hoàng đế bạo ngược, thiên hạ khổ vì Tần đã lâu. Hai vị người trong mây, xin hãy giúp ta cứu vớt thiên hạ thoát khỏi cảnh dầu sôi lửa bỏng.”
+**VI**: “Tần Hoàng đế bạo ngược, thiên hạ khổ vì Tần đã lâu. Hai vị Người Trong Mây, xin hãy giúp ta cứu vớt thiên hạ thoát khỏi cảnh dầu sôi lửa bỏng.”
 
 **ZH**: “秦皇帝暴虐，天下苦秦久矣。二位云中之人，请助我救天下于水火。”
 
@@ -258,7 +258,7 @@
 
 ![Panel 20](./media/image20.jpg)
 
-**VI**: “……Vậy…… chúng tôi phải giúp ngài thế nào?”
+**VI**: “...Vậy... chúng tôi phải giúp ngài thế nào?”
 
 **ZH**: “……那……我们要怎么帮你？”
 
@@ -272,7 +272,7 @@
 
 
 
-**VI**: “Rất đơn giản. Hai người chỉ cần nói cho ta biết——lần này Tần Hoàng đế tuần du phía đông, khi đi qua Bác Lãng Sa, ngài ấy ngồi ở xe trước…… hay là xe sau?”
+**VI**: “Rất đơn giản. Hai người chỉ cần nói cho ta biết — lần này Tần Hoàng đế tuần du phía đông, khi đi qua Bác Lãng Sa, là ngồi ở xe trước... hay xe sau?”
 
 **ZH**: “很简单。你们只需告诉我——秦皇帝这次东游，过博浪沙时，是坐于前车……还是后车？”
 
@@ -280,7 +280,7 @@
 
 ![Panel 22](./media/image22.jpg)
 
-**VI**: Ba chữ “Bác Lãng Sa” vừa dứt, trái tim Nguyệt Nha Nhi bỗng thắt mạnh lại. Cái tên đó quá đỗi quen thuộc——như được rút ra từ lớp bụi thời gian trong sách giáo khoa, từ nơi sâu thẳm nhất của ký ức.
+**VI**: Ba chữ “Bác Lãng Sa” vừa dứt, trái tim Nguyệt Nha Nhi bỗng thắt mạnh lại. Cái tên đó quá đỗi quen thuộc — như được rút ra từ lớp bụi thời gian trong sách giáo khoa, từ nơi sâu thẳm nhất của ký ức.
 
 **ZH**: “博浪沙”三个字落下的瞬间，月牙儿的心猛地一紧。那名字太熟悉了——像是从课本的尘封里、从记忆的深处被抽出。
 
@@ -292,7 +292,7 @@
 
 
 
-**VI**: “Người đó…… người đó đang——”
+**VI**: “Người đó... người đó đang —”
 
 **ZH**: “他……他在——”
 
@@ -308,7 +308,7 @@
 
 ![Panel 24](./media/image24.jpg)
 
-**VI**: “Ngài thực sự nghĩ rằng——giết Tần Thủy Hoàng là có thể cứu được thiên hạ sao?”
+**VI**: “Ngài thực sự nghĩ rằng — giết Tần Thủy Hoàng là có thể cứu được thiên hạ sao?”
 
 **ZH**: “你真以为——杀了秦始皇，就能救天下？”
 
@@ -340,7 +340,7 @@
 
 
 
-**VI**: “Quả nhiên là vậy, không thể nói, phải không? Cho nên, đúng như lời đồn đại——người trong mây, không phải người của cõi đời này. Có thể thấy được dòng chảy của thiên đạo, biết được hướng đi của mệnh số, nhưng lại không thể tiết lộ thiên cơ.”
+**VI**: “Quả nhiên là vậy, không thể nói, phải không? Cho nên, đúng như lời đồn đại — Người Trong Mây không phải người của cõi đời này. Có thể thấy được dòng chảy của thiên đạo, biết được hướng đi của mệnh số, nhưng lại không thể tiết lộ thiên cơ.”
 
 **ZH**: “果然如此，不能说，是吗？所以，真如传闻所言——云中之人，非此世之人。能见天道之流，知命数之所向，而不言天机。”
 
@@ -366,7 +366,7 @@
 
 
 
-**VI**: “Nhưng hôm nay được diện kiến hai vị người trong mây, Trương Lương này đời này chẳng còn điều gì hối tiếc. Những gì trời cao hiển lộ, cuối cùng rồi cũng có lúc tỏ tường. Xin cáo từ tại đây!”
+**VI**: “Nhưng hôm nay được diện kiến hai vị Người Trong Mây, Trương Lương này đời này chẳng còn điều gì hối tiếc. Những gì trời cao hiển lộ, cuối cùng rồi cũng có lúc tỏ tường. Xin cáo từ tại đây!”
 
 **ZH**: “但今日得见二位云中人，张良此生已无憾。天之所示，终有启明之时。就此别过！”
 
@@ -386,7 +386,7 @@
 
 
 
-**VI**: “Khoan đã——tôi có thể hỏi một câu không…… Rốt cuộc hiện tại chúng tôi đang ở đâu?”
+**VI**: “Khoan đã — tôi có thể hỏi một câu không... Rốt cuộc hiện tại chúng tôi đang ở đâu?”
 
 **ZH**: “等等——我能问一下……我们现在，究竟在哪里？”
 
@@ -400,7 +400,7 @@
 
 
 
-**VI**: “——Ngoài nón ánh sáng.”
+**VI**: “— Ngoài nón ánh sáng.”
 
 **ZH**: “——光锥之外。”
 
@@ -420,7 +420,7 @@
 
 
 
-**VI**: Sau khi Công Thúc Thoa chết, Công Tôn Ưởng nghe tin Tần Hiếu Công hạ lệnh cầu hiền trong nước, muốn nối lại nghiệp của Tần Mục Công, thu phục đất đai phía đông, bèn sang phía tây vào đất Tần, nhờ sủng thần của Hiếu Công là Cảnh Giám để xin yết kiến Hiếu Công.
+**VI**: Sau khi Công Thúc Tọa chết, Công Tôn Ưởng nghe tin Tần Hiếu Công hạ lệnh cầu hiền trong nước, muốn nối lại nghiệp của Tần Mục Công, thu phục lại đất đai bị xâm chiếm ở phía đông, bèn sang phía tây vào đất Tần, nhờ sủng thần của Hiếu Công là Cảnh Giám để xin yết kiến Hiếu Công.
 
 **ZH**: 公叔既死，公孙鞅闻秦孝公下令国中求贤者，将修缪公之业，东复侵地，乃遂西入秦，因孝公宠臣景监以求见孝公。
 
@@ -450,7 +450,7 @@
 
 
 
-**VI**: Tên là Công Tôn Ưởng, người nước Vệ. Vì hưởng ứng “Cầu hiền lệnh” của Tần Hiếu Công mà vào đất Tần, chủ trì biến pháp. Cuộc cải cách của ông giúp quốc phú binh cường, khiến nước Tần trỗi dậy nhanh chóng, đặt nền móng vững chắc cho Tần Thủy Hoàng thống nhất sáu nước. Sau khi biến pháp thành công, ông được phong đất ở đất Thương, hậu thế gọi là “Thương Ưởng”. Tư tưởng pháp trị của ông ảnh hưởng sâu sắc đến hệ thống chính trị và tiến trình văn minh Hoa Hạ đời sau, kéo dài cho đến ngày nay vẫn mang ý nghĩa sâu xa.
+**VI**: Tên là Công Tôn Ưởng, người nước Vệ. Vì hưởng ứng “Cầu hiền lệnh” của Tần Hiếu Công mà vào đất Tần, chủ trì biến pháp. Cuộc cải cách của ông giúp quốc phú binh cường, khiến nước Tần trỗi dậy nhanh chóng, đặt nền móng vững chắc cho Tần Thủy Hoàng thống nhất sáu nước. Sau khi biến pháp thành công, ông được phong ấp ở đất Thương, hậu thế gọi là “Thương Ưởng”. Tư tưởng pháp trị của ông ảnh hưởng sâu sắc đến hệ thống chính trị và tiến trình văn minh Hoa Hạ đời sau, kéo dài cho đến ngày nay vẫn mang ý nghĩa sâu xa.
 
 **ZH**: 名公孙鞅，卫国人。因应秦孝公“求贤令”入秦，主持变法。其改革富国强兵，使秦国迅速崛起，为秦始皇统一六国奠定坚实基础。变法成功后，受封于商地，后世称“商鞅”。其法制思想深刻影响后世政治体系与华夏文明进程，延续至今仍具深远意义。
 
@@ -468,7 +468,7 @@
 
 
 
-**VI**: Tự Tử Phòng, người Dĩnh Xuyên (thuộc nước Hàn thời Chiến Quốc). Trong các cuộc khởi nghĩa cuối thời Tần, ông từng mưu toan thích sát Tần Thủy Hoàng nhưng không thành, sau quy phục Lưu Bang, trở thành một trong những mưu thần quan trọng nhất của ông. Lưu Bang ca ngợi ông “Bày mưu nơi trướng rủ, quyết thắng ngoài nghìn dặm”, cùng Tiêu Hà, Hàn Tín được tôn xưng là “Hán sơ tam kiệt”, là một trong những người sáng lập nên đế chế Đại Hán.
+**VI**: Tự Tử Phòng, người Dĩnh Xuyên (thuộc nước Hàn thời Chiến Quốc). Trong các cuộc khởi nghĩa cuối thời Tần, ông từng mưu toan thích sát Tần Thủy Hoàng nhưng không thành, sau quy phục Lưu Bang, trở thành một trong những mưu thần quan trọng nhất dưới trướng Lưu Bang. Lưu Bang ca ngợi ông “Bày mưu nơi trướng rủ, quyết thắng ngoài nghìn dặm”, cùng Tiêu Hà, Hàn Tín được tôn xưng là “Hán Sơ Tam Kiệt”, là một trong những người sáng lập nên đế chế Đại Hán.
 
 **ZH**: 字子房，颍川（战国韩国境内）人。秦末起义时曾谋刺秦始皇未果，后归附刘邦，成为其最重要的谋臣之一。刘邦赞其“运筹帷幄之中，决胜千里之外”，与萧何、韩信并称“汉初三杰”，是大汉帝国的缔造者之一。
 

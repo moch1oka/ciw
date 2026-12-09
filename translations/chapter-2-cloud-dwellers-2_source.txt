@@ -2,18 +2,18 @@
 
 --- Panel 1 (1 texts) ---
 ZH: “深呼吸，把心放空，放下一切杂念，试着去感受最纯粹的当下。感受地面对你的支撑力，感受吸入的空气的微凉。感受呼出的空气的温热……”
-VI: “Hít sâu vào... Thả lỏng tâm trí, trút bỏ mọi tạp niệm, thử cảm nhận khoảnh khắc hiện tại một cách thuần khiết nhất. Cảm nhận mặt đất nâng đỡ cơ thể bạn, cảm nhận làn khí mát lạnh khẽ lướt qua khi hít vào. Và cảm nhận hơi thở ấm áp nhẹ nhàng tỏa ra khi thở ra...”
+VI: “Hít sâu vào... Thả lỏng tâm trí, trút bỏ mọi tạp niệm, thử cảm nhận khoảnh khắc hiện tại một cách thuần khiết nhất. Cảm nhận mặt đất nâng đỡ cơ thể cậu, cảm nhận làn khí mát lạnh khẽ lướt qua khi hít vào. Và cảm nhận hơi thở ấm áp nhẹ nhàng tỏa ra khi thở ra...”
 
 --- Panel 2 (2 texts) ---
 ZH: “你这心法是自创的？”
-VI: “Cái 'tâm pháp' này là do cậu tự sáng tạo ra đấy à?”
+VI: “Cái ‘tâm pháp’ này là do cậu tự sáng tạo ra đấy à?”
 
 ZH: “是冥想，现在挺流行的，对缓解你的心情有帮助。 闭上眼，跟我念：”
 VI: “Là thiền định đấy, dạo này đang khá phổ biến, có thể giúp xoa dịu tâm trạng của cậu rất tốt. Nhắm mắt lại nào, đọc theo tôi nhé:”
 
 --- Panel 3 (2 texts) ---
 ZH: “想象一道温柔的光，缓缓流过你的身体。”
-VI: “Hãy tưởng tượng một luồng ánh sáng dịu dàng, chầm chậm chảy qua khắp cơ thể bạn.”
+VI: “Hãy tưởng tượng một luồng ánh sáng dịu dàng, chầm chậm chảy qua khắp cơ thể cậu.”
 
 ZH: “……温柔的光，流过我的身体。”
 VI: “... Một luồng sáng dịu dàng... chảy qua khắp cơ thể tôi...”
@@ -30,7 +30,7 @@ ZH: “感受空气轻柔流动，让自己融入空间。”
 VI: “Cảm nhận không khí nhẹ nhàng lưu chuyển, để bản thân hòa vào khoảng không gian.”
 
 ZH: “……”
-VI: “......”
+VI: “...”
 
 --- Panel 6 (5 texts) ---
 ZH: [嘈杂]“你爸给了你生日礼物和不少钱了，你还想怎么样？他要带全家去国外旅游，没时间陪你。 ”
@@ -68,7 +68,7 @@ ZH: “你们为什么觉得我有钱？”
 VI: “Tại sao các cậu lại nghĩ là tôi có tiền?”
 
 ZH: “装什么啊？你不是在酒吧唱一晚上就有好几千么，我听说那些老板都是把钱直接塞你内衣里的。”
-VI: “Thôi đừng có giả vờ giả vịt nữa đi! Chẳng phải cậu đi hát quán bar một đêm kiếm được mấy ngàn tệ sao, tớ nghe người ta đồn mấy ông chủ toàn nhét tiền thẳng vào trong áo lót của cậu đấy thôi.”
+VI: “Thôi đừng có giả vờ giả vịt nữa đi! Chẳng phải cậu đi hát quán bar một đêm kiếm được mấy ngàn tệ sao, tôi nghe người ta đồn mấy ông chủ toàn nhét tiền thẳng vào trong áo lót của cậu đấy thôi.”
 
 ZH: “真的么，哈哈哈……”
 VI: “Thế cơ đấy à... ha ha ha...”
@@ -79,7 +79,7 @@ VI: “Nguyệt Nha Nhi? Cậu sao thế, sắc mặt sao lại tái mét thế 
 
 --- Panel 9 (1 texts) ---
 ZH: “……没事，就是头晕。你的这个心法——不，冥想，可能不适合我。但还是谢谢你，至少你是真的想帮我。唉……”
-VI: “... Tôi không sao, chỉ là thấy hơi chóng mặt thôi. Cái 'tâm pháp' này của cậu — à không, thiền định — có lẽ không hợp với tôi rồi. Nhưng vẫn cảm ơn cậu nhé, ít nhất thì cậu cũng thực lòng muốn giúp tôi. Haizz...”
+VI: “... Tôi không sao, chỉ là thấy hơi chóng mặt thôi. Cái ‘tâm pháp’ này của cậu — à không, thiền định — có lẽ không hợp với tôi rồi. Nhưng vẫn cảm ơn cậu nhé, ít nhất thì cậu cũng thực lòng muốn giúp tôi. Haizz...”
 
 --- Panel 10 (1 texts) ---
 ZH: “作为答谢，我给你唱支歌吧。”
@@ -99,13 +99,13 @@ ZH: 去看去感觉
 VI: Để ngắm nhìn, để cảm nhận,
 
 ZH: 你并不是我
-VI: Bạn đâu phải là tôi,
+VI: Người đâu phải là tôi,
 
 ZH: 又怎能了解
 VI: Thì làm sao có thể thấu hiểu được...
 
 ZH: ……”
-VI: ......”
+VI: ...”
 
 --- Panel 12 (2 texts) ---
 ZH: [轻唱]“我不是你们想的如此完美
@@ -151,15 +151,15 @@ ZH: 也是属于我的伤悲”
 VI: Thì đó cũng là nỗi đau thương thuộc về riêng tôi.”
 
 ZH: ——王菲《执迷不悔》（1993）
-VI: —— Vương Phi, ca khúc "Chấp Mê Bất Hối" (1993)
+VI: — Vương Phi, ca khúc “Chấp Mê Bất Hối” (1993)
 
 --- Panel 16 (3 texts) ---
 ZH: 她的声音空灵又带着微微沙哑，像飘荡在阳光里的细碎尘埃。
 VI: Giọng hát của cô thanh thoát, vang vọng mà lại vương chút khàn nhẹ, tựa như những hạt bụi li ti lững lờ trôi giữa vạt nắng mai.
 
 ZH: 窗外，远处的虫鸣与嘈杂的市声相互交织，整座城市在云虫将至的预感中隐隐不安。他凝视着逆光中的月牙儿，阳光在她肩头形成淡淡的光晕，轮廓柔和而迷蒙。
-VI: Bên ngoài khung cửa sổ, tiếng trùng ngâm nơi xa cùng thanh âm huyên náo của phố thị đan xen vào nhau, cả thành phố chìm trong nỗi bất an mơ hồ trước điềm báo Vân Trùng sắp giáng lâm.
+VI: Bên ngoài khung cửa sổ, tiếng trùng kêu nơi xa cùng thanh âm huyên náo của phố thị đan xen vào nhau, cả thành phố chìm trong nỗi bất an mơ hồ trước điềm báo Vân Trùng sắp giáng lâm. Cậu lặng lẽ ngắm nhìn Nguyệt Nha Nhi đứng ngược sáng, ánh nắng hắt lên vai cô tạo thành một vầng sáng mờ ảo, đường nét dịu dàng mà mông lung.
 
 ZH: 他的目光定定地落在她身上，四周的一切逐渐模糊淡去，只剩下她那道温柔却孤绝的轮廓。
-VI: Ánh mắt cậu chăm chú dõi theo Nguyệt Nha Nhi đứng ngược sáng, ánh dương hắt lên vai cô tạo thành một vầng hào quang mờ ảo, phác họa nên một bóng hình dịu dàng mà cô tịch khôn cùng.
+VI: Ánh mắt cậu chăm chú dừng lại trên bóng hình cô, mọi thứ xung quanh dần mờ nhòe rồi tan biến, chỉ còn lại dáng vẻ dịu dàng mà cô tịch khôn cùng ấy.
 

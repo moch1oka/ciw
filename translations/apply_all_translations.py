@@ -33,10 +33,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 0: Mở đầu · v5.2.55',
         'title_zh': '云虫 第零章 楔子 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 0: Prologue · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 0: Mở đầu',
         'menu_label': 'Chương 0: Mở đầu',
         'menu_label_zh': '第零章 楔子',
+        'menu_label_en': 'Chapter 0: Prologue',
         'trans_panels': CHAPTER_0_VI
     },
     {
@@ -45,10 +47,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 1: Hi Dương · v5.2.55',
         'title_zh': '云虫 第一章 希扬 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 1: Suvan · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 1: Hi Dương',
         'menu_label': 'Chương 1: Hi Dương',
         'menu_label_zh': '第一章 希扬',
+        'menu_label_en': 'Chapter 1: Suvan',
         'trans_panels': CHAPTER_1_VI
     },
     {
@@ -57,10 +61,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 2: Người Trong Mây · I · v5.2.55',
         'title_zh': '云虫 第二章 云中人 · 一 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 2: Cloud Dwellers · I · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 2: Người Trong Mây · I',
         'menu_label': 'Chương 2: Người Trong Mây · I',
         'menu_label_zh': '第二章 云中人 · 一',
+        'menu_label_en': 'Chapter 2: Cloud Dwellers · I',
         'trans_panels': CHAPTER_2_1_VI
     },
     {
@@ -69,10 +75,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 2: Người Trong Mây · II · v5.2.55',
         'title_zh': '云虫 第二章 云中人 · 二 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 2: Cloud Dwellers · II · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 2: Người Trong Mây · II',
         'menu_label': 'Chương 2: Người Trong Mây · II',
         'menu_label_zh': '第二章 云中人 · 二',
+        'menu_label_en': 'Chapter 2: Cloud Dwellers · II',
         'trans_panels': CHAPTER_2_2_VI
     },
     {
@@ -81,10 +89,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 2: Người Trong Mây · III · v5.2.55',
         'title_zh': '云虫 第二章 云中人 · 三 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 2: Cloud Dwellers · III · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 2: Người Trong Mây · III',
         'menu_label': 'Chương 2: Người Trong Mây · III',
         'menu_label_zh': '第二章 云中人 · 三',
+        'menu_label_en': 'Chapter 2: Cloud Dwellers · III',
         'trans_panels': CHAPTER_2_3_VI
     },
     {
@@ -93,10 +103,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 3: Ngoài Nón Ánh Sáng · I · v5.2.55',
         'title_zh': '云虫 第三章 光锥之外 · 一 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 3: Beyond the Light Cone · I · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 3: Ngoài Nón Ánh Sáng · I',
         'menu_label': 'Chương 3: Ngoài Nón Ánh Sáng · I',
         'menu_label_zh': '第三章 光锥之外 · 一',
+        'menu_label_en': 'Chapter 3: Beyond the Light Cone · I',
         'trans_panels': CHAPTER_3_1_VI
     },
     {
@@ -105,10 +117,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 3: Ngoài Nón Ánh Sáng · II · v5.2.55',
         'title_zh': '云虫 第三章 光锥之外 · 二 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 3: Beyond the Light Cone · II · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 3: Ngoài Nón Ánh Sáng · II',
         'menu_label': 'Chương 3: Ngoài Nón Ánh Sáng · II',
         'menu_label_zh': '第三章 光锥之外 · 二',
+        'menu_label_en': 'Chapter 3: Beyond the Light Cone · II',
         'flat_trans': TRANSLATIONS_CH3_2
     },
     {
@@ -117,10 +131,12 @@ CHAPTER_CONFIGS = [
         'arch': 'A',
         'title_vi': 'Vân Trùng · Chương 4: Nón Định Mệnh · I · v5.2.55',
         'title_zh': '云虫 第四章 命运之锥 · 一 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 4: The Cone of Fate · I · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 4: Nón Định Mệnh · I',
         'menu_label': 'Chương 4: Nón Định Mệnh · I',
         'menu_label_zh': '第四章 命运之锥 · 一',
+        'menu_label_en': 'Chapter 4: The Cone of Fate · I',
         'flat_trans': TRANSLATIONS_CH4_1
     },
     {
@@ -129,10 +145,12 @@ CHAPTER_CONFIGS = [
         'arch': 'B',
         'title_vi': 'Vân Trùng · Chương 4: Nón Định Mệnh · II · v5.2.55',
         'title_zh': '云虫 第四章 命运之锥 · 二 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 4: The Cone of Fate · II · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 4: Nón Định Mệnh · II',
         'menu_label': 'Chương 4: Nón Định Mệnh · II',
         'menu_label_zh': '第四章 命运之锥 · 二',
+        'menu_label_en': 'Chapter 4: The Cone of Fate · II',
         'flat_trans': TRANSLATIONS_CH4_2
     },
     {
@@ -141,10 +159,12 @@ CHAPTER_CONFIGS = [
         'arch': 'B',
         'title_vi': 'Vân Trùng · Chương 5: Ô Chuy · I · v5.2.55',
         'title_zh': '云虫 第五章 乌骓 · 一 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 5: Wuzhui · I · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 5: Ô Chuy · I',
         'menu_label': 'Chương 5: Ô Chuy · I',
         'menu_label_zh': '第五章 乌骓 · 一',
+        'menu_label_en': 'Chapter 5: Wuzhui · I',
         'flat_trans': TRANSLATIONS_CH5_1
     },
     {
@@ -153,10 +173,12 @@ CHAPTER_CONFIGS = [
         'arch': 'B',
         'title_vi': 'Vân Trùng · Chương 5: Ô Chuy · II · v5.2.55',
         'title_zh': '云虫 第五章 乌骓 · 二 · v5.2.55',
+        'title_en': 'CloudInsect · Chapter 5: Wuzhui · II · v5.2.55',
         'opening_brand': 'Vân Trùng',
         'opening_title': 'Chương 5: Ô Chuy · II',
         'menu_label': 'Chương 5: Ô Chuy · II',
         'menu_label_zh': '第五章 乌骓 · 二',
+        'menu_label_en': 'Chapter 5: Wuzhui · II',
         'flat_trans': TRANSLATIONS_CH5_2
     }
 ]
@@ -164,37 +186,37 @@ CHAPTER_CONFIGS = [
 SPAN_MAPPINGS_CH4_2 = {
     '“也不能算巧合。”': '“Cũng không hẳn là trùng hợp.”',
     '希扬说，': 'Hi Dương nói,',
-    '“关于这件事，有两种解释，看你更喜欢哪一种。”': '“Về chuyện này có hai cách giải thích, xem em thích cách nào hơn.”',
+    '“关于这件事，有两种解释，看你更喜欢哪一种。”': '“Về chuyện này có hai cách giải thích, xem cậu thích cách nào hơn.”',
     '“第一种，”': '“Cách thứ nhất,”',
-    '他把手里的笔在桌上转了一圈，慢慢说道，': 'Cậu xoay xoay cây bút trong tay trên mặt bàn, chậm rãi nói,',
+    '他把手里的笔在桌上转了一圈，慢慢说道，': 'cậu xoay cây bút một vòng trên mặt bàn, chậm rãi nói:',
     '“第二种就简单多了。”': '“Cách thứ hai thì đơn giản hơn nhiều.”',
     '希扬的目光落到了她那把白色的贝斯上，': 'Ánh mắt Hi Dương dừng lại trên cây đàn bass màu trắng của cô,',
     '“因为月亮不想让别人看见她的另一面。”': '“Bởi vì mặt trăng không muốn để người khác nhìn thấy mặt còn lại của mình.”',
     '“那太阳和月亮之间，隔了多远？”': '“Vậy giữa mặt trời và mặt trăng, cách nhau bao xa?”',
     '月牙儿像是在想着什么，忽然又问。': 'Nguyệt Nha Nhi dường như đang suy nghĩ điều gì, đột nhiên lại hỏi.',
     '“因为光速，是这个宇宙最底层的法则。”': '“Bởi vì tốc độ ánh sáng là quy luật tầng sâu nhất của vũ trụ này.”',
-    '他说，': 'Cậu nói,',
-    '“一切有序信息的极限速度，都是光速。只要你还在这个法则之内，就没有任何东西能真正越过它，到达光锥之外。”': '“Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần em còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”',
-    '“这条横轴，代表时间。往右是未来，往左是过去。原点——': '“Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ——',
+    '他说，': 'cậu nói,',
+    '“一切有序信息的极限速度，都是光速。只要你还在这个法则之内，就没有任何东西能真正越过它，到达光锥之外。”': '“Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần cậu còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”',
+    '“这条横轴，代表时间。往右是未来，往左是过去。原点——': '“Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ —',
     '就是现在。”': 'chính là hiện tại.”',
-    '“假设你出生的时空位置是原点。”': '“Giả sử vị trí thời - không lúc em sinh ra là gốc tọa độ.”',
+    '“假设你出生的时空位置是原点。”': '“Giả sử vị trí không-thời gian lúc cậu sinh ra là gốc tọa độ.”',
     '希扬继续往右，在横轴上取了一个点，': 'Hi Dương tiếp tục dịch sang bên phải, chấm một điểm trên trục thời gian,',
-    '“而这里，是时间轴上的一百年后，我们把它叫作A点。然后以这个A点为圆心，在空间平面上画一个半径为一百光年的圆。这个圆，就是你在一百年后理论上能抵达的边界。”': '“Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà em có thể chạm tới sau một trăm năm.”',
+    '“而这里，是时间轴上的一百年后，我们把它叫作A点。然后以这个A点为圆心，在空间平面上画一个半径为一百光年的圆。这个圆，就是你在一百年后理论上能抵达的边界。”': '“Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà cậu có thể chạm tới sau một trăm năm.”',
     '“对。”': '“Đúng vậy.”',
-    '“再把这个圆和原点连起来，你看它像什么？”': '“Nối hình tròn này lại với gốc tọa độ, em xem nó giống hình gì?”',
-    '“这就是属于你的光锥。关于你的一切信息，都只能存在在这个范围之内。因为一切有序信息都不可能超过光速，所以它们永远不可能突破这个光锥之壁。你的存在、你的影响，你能到达的地方，你能让别人知道的事——都被关在这个范围里。对光锥之外的任何一个点来说，关于你的信息都到不了那里，所以从它的角度看，你是不存在的。”': '“Đây chính là nón ánh sáng thuộc về em. Mọi thông tin liên quan đến em đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá vận tốc ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của em, ảnh hưởng của em, những nơi em có thể đặt chân tới, những điều em có thể cho người khác biết——đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về em đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, em hoàn toàn không tồn tại.”',
+    '“再把这个圆和原点连起来，你看它像什么？”': '“Nối hình tròn này lại với gốc tọa độ, cậu xem nó giống hình gì?”',
+    '“这就是属于你的光锥。关于你的一切信息，都只能存在在这个范围之内。因为一切有序信息都不可能超过光速，所以它们永远不可能突破这个光锥之壁。你的存在、你的影响，你能到达的地方，你能让别人知道的事——都被关在这个范围里。对光锥之外的任何一个点来说，关于你的信息都到不了那里，所以从它的角度看，你是不存在的。”': '“Đây chính là nón ánh sáng thuộc về cậu. Mọi thông tin liên quan đến cậu đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá tốc độ ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của cậu, ảnh hưởng của cậu, những nơi cậu có thể đặt chân tới, những điều cậu có thể cho người khác biết — đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về cậu đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, cậu hoàn toàn không tồn tại.”',
     '“一个囚笼。”': '“Một chiếc lồng giam.”',
     '她轻声道。': 'Cô khẽ lẩm bẩm.',
     '“无序信息。”': '“Thông tin vô trật tự.”',
     '希扬点头，': 'Hi Dương gật đầu,',
-    '“你可以先把它理解成一个最简单的量子纠缠模型。”': '“Em có thể hiểu nó như một mô hình vướng víu lượng tử đơn giản nhất.”',
+    '“你可以先把它理解成一个最简单的量子纠缠模型。”': '“Cậu có thể hiểu nó như một mô hình vướng víu lượng tử đơn giản nhất.”',
     '“也就是说，”': '“Nói cách khác,”',
     '月牙儿轻声接道，': 'Nguyệt Nha Nhi khẽ tiếp lời,',
     '“这条信息传到了两千年前。”': '“thông tin này đã truyền tới hai nghìn năm trước.”',
     '“这条信息已经越过了光速，到达了光锥之外。”': '“Thông tin này đã vượt qua tốc độ ánh sáng, chạm tới ngoài nón ánh sáng.”',
     '“魔鬼就在这里。因为那是一条无序信息。”': '“Ác quỷ nằm ở chính chỗ này. Bởi vì đó là một thông tin vô trật tự.”',
-    '“它虽然同步，但本身是随机的。你和张良谁都不能决定下一次它是正旋还是反旋。我们只能看见它发生了什么，却无法控制它发生什么。”': '“Tuy rằng nó đồng bộ, nhưng bản thân nó lại là ngẫu nhiên. Cả em lẫn Trương Lương đều không thể quyết định lần tiếp theo nó sẽ xoay thuận hay xoay nghịch. Chúng ta chỉ có thể nhìn thấy điều gì đã xảy ra, chứ không thể kiểm soát được điều gì sẽ xảy ra.”',
-    '“因为那个时候，他还不是商鞅，只是公孙鞅。是在后来变法成功、被封到商地之后，他才有了‘商鞅’这个名字。你那一句话，对他来说就是一条来自后世的有序信息。那已经不是普通的交谈了，而是在改动他对自己命运的认知。这样的信息一旦出口，通道就会立刻中断。”': '“Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong đất ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của em, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”',
+    '“它虽然同步，但本身是随机的。你和张良谁都不能决定下一次它是正旋还是反旋。我们只能看见它发生了什么，却无法控制它发生什么。”': '“Tuy rằng nó đồng bộ, nhưng bản thân nó lại là ngẫu nhiên. Cả cậu lẫn Trương Lương đều không thể quyết định lần tiếp theo nó sẽ xoay thuận hay xoay nghịch. Chúng ta chỉ có thể nhìn thấy điều gì đã xảy ra, chứ không thể kiểm soát được điều gì sẽ xảy ra.”',
+    '“因为那个时候，他还不是商鞅，只是公孙鞅。是在后来变法成功、被封到商地之后，他才有了‘商鞅’这个名字。你那一句话，对他来说就是一条来自后世的有序信息。那已经不是普通的交谈了，而是在改动他对自己命运的认知。这样的信息一旦出口，通道就会立刻中断。”': '“Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong ấp ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của cậu, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”',
     '“在西藏。”': '“Ở Tây Tạng.”',
     '月牙儿低声说，': 'Nguyệt Nha Nhi trầm giọng nói,',
     '“那次我去追盘古云虫的时候。”': '“Lần đó tôi đi đuổi theo Vân Trùng Bàn Cổ.”',
@@ -203,23 +225,23 @@ SPAN_MAPPINGS_CH4_2 = {
     '“这到底是什么意思？什么叫光锥？光锥之外又是什么地方？”': '“Rốt cuộc câu đó có ý nghĩa gì? Thế nào gọi là nón ánh sáng? Ngoài nón ánh sáng lại là nơi chốn thế nào?”',
     '“好。”': '“Được.”',
     '月牙儿说，': 'Nguyệt Nha Nhi nói,',
-    '“时空坐标。”': '“Tọa độ thời - không.”',
+    '“时空坐标。”': '“Tọa độ không-thời gian.”',
     '云虫': 'Vân Trùng',
     '第四章 命运之锥': 'Chương 4: Nón Định Mệnh'
 }
 
 SPAN_MAPPINGS_CH5_1 = {
     '[云虫]': '[Vân Trùng]',
-    '7115恒星系7号文明第6次审判记事': 'Biên niên sử phán xét lần thứ 6 của nền văn minh số 7 thuộc hệ sao 7115',
+    '7115恒星系7号文明第6次审判记事': 'Ký sự phán xét lần thứ 6 của nền văn minh số 7 thuộc hệ sao 7115',
     '仅记录与审判相关内容': 'Chỉ ghi chép các nội dung liên quan đến cuộc phán xét',
     '“乌江。”': '“Ô Giang.”',
     '他说，': 'Chàng nói,',
     '“我们在这儿接一个人。”': '“Chúng ta ở đây để đón một người.”',
-    '“那……他不会上船的。”': '“Thế nhưng…… ông ấy sẽ không lên thuyền đâu.”',
+    '“那……他不会上船的。”': '“Vậy thì... ông ấy sẽ không lên thuyền đâu.”',
     '月牙儿不假思索地接了一句。': 'Nguyệt Nha Nhi buột miệng nói theo bản năng.',
     '“你怎么知道？”': '“Sao anh lại biết?”',
     '月牙儿问。': 'Nguyệt Nha Nhi hỏi.',
-    '“……云中人？”': '“……Người trong mây?”',
+    '“……云中人？”': '“...Người Trong Mây?”',
     '月牙儿皱起眉头。': 'Nguyệt Nha Nhi nhíu mày.',
     '“当年，籍与八千江东子弟渡江而西。”': '“Năm xưa, Tịch này cùng tám ngàn con em Giang Đông vượt sông sang phía tây.”',
     '他望着江水，声音不高，': 'Ông nhìn dòng nước cuộn chảy, giọng trầm buồn,',
@@ -229,12 +251,12 @@ SPAN_MAPPINGS_CH5_1 = {
     '“项王，恕臣直言。”': '“Hạng Vương, thứ cho thần nói thẳng.”',
     '“大王自万军之中冒死杀至此处，求的，不就是一线生机么？如今船在眼前，江东在对岸。为何偏偏不肯上船？”': '“Đại Vương từ trong muôn trùng vây hãm liều chết xông tới tận đây, cầu mong chẳng phải là một tia hy vọng sống sót sao? Nay thuyền ở ngay trước mắt, Giang Đông ở bờ bên kia. Vì cớ gì lại nhất quyết không chịu lên thuyền?”',
     '“吾自阴陵迷道，”': '“Ta từ Âm Lăng lạc bước lầm đường,”',
-    '他缓缓道，': 'Ông chậm rãi nói,',
+    '他缓缓道，': 'ông chậm rãi nói,',
     '“田父绐我，陷于大泽。大雾锁江，芦苇没人，断断续续，不辨南北，连走到了乌江哪一段，亦不自知。”': '“bị lão nông lừa gạt, sa vào chốn đầm lầy lớn. Sương mù dày đặc vây kín sông, lau sậy cao ngập đầu người, quanh co đứt đoạn, chẳng phân biệt nổi bắc nam, đến mức đi tới khúc nào của Ô Giang này, bản thân ta cũng chẳng hề hay biết.”',
-    '“籍，亦非愚钝之人。”': '“Tịch này, há phải là kẻ ngu đần mông muội.”',
+    '“籍，亦非愚钝之人。”': '“Tịch này cũng chẳng phải kẻ ngu đần.”',
     '他道，': 'Ông nói,',
     '“这乌江之上，何来的亭长？又何来的渡船？”': '“Khúc Ô Giang hoang vu này, làm gì có đình trưởng nào? Lại làm gì có thuyền đò nào?”',
-    '西楚霸王': 'TÂY SỞ BÁ VƯƠNG',
+    '西楚霸王': 'Tây Sở Bá Vương',
     '项羽': 'Hạng Vũ',
     '名籍 · 字羽': 'Tên Tịch · Tự Vũ',
     '秦末名将，巨鹿之战击破秦军主力。秦亡后号西楚霸王，与刘邦争夺天下，最终兵败垓下，自刎乌江。': 'Danh tướng cuối thời Tần, trong trận Cự Lộc đã đánh tan đại quân chủ lực nhà Tần. Sau khi nhà Tần diệt vong, tự xưng Tây Sở Bá Vương, tranh đoạt thiên hạ cùng Lưu Bang, cuối cùng bại trận tại Cai Hạ, tự vẫn bên bờ Ô Giang.',
@@ -242,8 +264,8 @@ SPAN_MAPPINGS_CH5_1 = {
     '第五章 乌骓': 'Chương 5: Ô Chuy'
 }
 
-FOREIGN_LANG_SUFFIXES = ['-en', '-ar', '-es', '-fr', '-ja', '-ko', '-pt-br', '-ru', '-zh-hant']
-FOREIGN_ATTR_EXACT = ['data-en', 'data-ar', 'data-es', 'data-fr', 'data-ja', 'data-ko', 'data-pt-br', 'data-ru', 'data-zh-hant', 'data-ptbr']
+FOREIGN_LANG_SUFFIXES = ['-ar', '-es', '-fr', '-ja', '-ko', '-pt-br', '-ru', '-zh-hant']
+FOREIGN_ATTR_EXACT = ['data-ar', 'data-es', 'data-fr', 'data-ja', 'data-ko', 'data-pt-br', 'data-ru', 'data-zh-hant', 'data-ptbr']
 
 def strip_foreign_attributes(soup):
     for el in soup.find_all(True):
@@ -275,15 +297,17 @@ def step1_update_json(all_chapters_data):
         data = json.load(open(json_path, encoding='utf-8'))
         vi_panels = resolve_chapter_vi_panels(cfg, data)
         
-        # Strictly keep only zh and vi
-        data['available_languages'] = ['zh', 'vi']
+        # Keep zh, vi, and en
+        data['available_languages'] = ['zh', 'vi', 'en']
         data['title_vi'] = cfg['title_vi']
         
         for p, vi_list in zip(data['panels'], vi_panels):
             zh_texts = p.get('texts', {}).get('zh', [])
+            en_texts = p.get('texts', {}).get('en', [])
             p['texts'] = {
                 'zh': zh_texts,
-                'vi': vi_list
+                'vi': vi_list,
+                'en': en_texts
             }
             
         with open(json_path, 'w', encoding='utf-8') as f:
@@ -602,8 +626,11 @@ def step3_update_html_readers():
             opt_vi.string = 'Tiếng Việt'
             opt_zh = soup.new_tag('option', value='zh')
             opt_zh.string = '简体中文'
+            opt_en = soup.new_tag('option', value='en')
+            opt_en.string = 'English'
             sel.append(opt_vi)
             sel.append(opt_zh)
+            sel.append(opt_en)
             
         # 3. Clean chapter-select options
         for sel in soup.find_all('select', class_='chapter-select'):
@@ -614,7 +641,8 @@ def step3_update_html_readers():
                 opt = soup.new_tag('option', **{
                     'value': val,
                     'data-vi': ch_cfg['menu_label'],
-                    'data-zh': ch_cfg['menu_label_zh']
+                    'data-zh': ch_cfg['menu_label_zh'],
+                    'data-en': ch_cfg['menu_label_en']
                 })
                 if ch_cfg['id'] == cfg['id']:
                     opt['selected'] = ''
@@ -644,11 +672,13 @@ def step3_update_html_readers():
 
         # 5. Architecture specific handling
         if cfg['arch'] == 'A':
-            # Remove all mains other than zh and vi
+            # Keep zh, vi, and en mains
             for m in soup.find_all('main', class_='comic'):
                 lp = m.get('data-lang-page')
-                if lp not in ['zh', 'vi']:
+                if lp not in ['zh', 'vi', 'en']:
                     m.decompose()
+                elif lp == 'en':
+                    m['hidden'] = ''
                     
             # Recreate vi_main from zh_main
             old_vi_main = soup.find('main', attrs={'data-lang-page': 'vi'})
@@ -677,13 +707,13 @@ def step3_update_html_readers():
                 for body in vi_main.find_all(class_='tag-body'):
                     t = body.get_text()
                     if '7115恒星系7号文明第6次审判记事' in t:
-                        body.string = 'Biên niên sử phán xét lần thứ 6 của nền văn minh số 7 thuộc hệ sao 7115'
+                        body.string = 'Ký sự phán xét lần thứ 6 của nền văn minh số 7 thuộc hệ sao 7115'
                     elif '仅记录与审判相关内容' in t:
                         body.string = 'Chỉ ghi chép các nội dung liên quan đến cuộc phán xét'
                 for op_time in vi_main.find_all(class_='opening-time'):
                     for child in list(op_time.children):
                         if isinstance(child, str) and '距第一次云中行走' in child:
-                            child.replace_with(' Ba ngày sau chuyến đi dạo đầu tiên giữa những tầng mây')
+                            child.replace_with(' Ba ngày sau lần hành tẩu đầu tiên giữa những tầng mây')
 
                 for card in vi_main.find_all('details', class_='history-card'):
                     person = card.get('data-history-person')
@@ -699,7 +729,7 @@ def step3_update_html_readers():
                         if courtesy: courtesy.string = 'Tên gốc là Công Tôn Ưởng'
                         detail_p = card.find(class_='history-card-detail')
                         if detail_p and detail_p.find('p'):
-                            detail_p.find('p').string = 'Nhà chính trị, cải cách thời Chiến Quốc. Sang Tần phò tá Tần Hiếu Công thực hiện biến pháp, giúp nước Tần lớn mạnh vượt bậc; sau được phong đất ở đất Thương, người đời gọi là Thương Ưởng.'
+                            detail_p.find('p').string = 'Nhà chính trị, cải cách thời Chiến Quốc. Sang Tần phò tá Tần Hiếu Công thực hiện biến pháp, giúp nước Tần lớn mạnh vượt bậc; sau được phong ấp ở đất Thương, người đời gọi là Thương Ưởng.'
                     elif person == 'zhang-liang':
                         kicker = card.find(class_='history-card-kicker')
                         if kicker: kicker.string = 'Thời Hán · Lưu Hầu'
@@ -709,7 +739,7 @@ def step3_update_html_readers():
                         if courtesy: courtesy.string = 'Tự Tử Phòng'
                         detail_p = card.find(class_='history-card-detail')
                         if detail_p and detail_p.find('p'):
-                            detail_p.find('p').string = 'Mưu thần cuối thời Tần đầu thời Hán, từng mưu sát vua Tần ở Bác Lãng Sa. Sau phò tá Lưu Bang bình định thiên hạ, cùng Tiêu Hà, Hàn Tín được xưng là "Hán Sơ Tam Kiệt", được phong Lưu Hầu.'
+                            detail_p.find('p').string = 'Mưu thần cuối thời Tần đầu thời Hán, từng mưu sát vua Tần ở Bác Lãng Sa. Sau phò tá Lưu Bang bình định thiên hạ, cùng Tiêu Hà, Hàn Tín được mệnh danh là “Hán Sơ Tam Kiệt”, được phong Lưu Hầu.'
 
                 for pager_btn in vi_main.find_all(class_='chapter-pager-button'):
                     if pager_btn.get('title') == '上一节':
@@ -732,7 +762,7 @@ def step3_update_html_readers():
                     tag_span = soup.new_tag('span', **{'class': 'tag'})
                     tag_span.string = '[Vân Trùng]'
                     p_nodes[0].append(tag_span)
-                    p_nodes[0].append(' 7115 hệ sao - Ký sự phán quyết lần thứ 6 của nền văn minh số 7')
+                    p_nodes[0].append(' Ký sự phán xét lần thứ 6 của nền văn minh số 7 thuộc hệ sao 7115')
                     target_nodes = p_nodes[1:]
                 else:
                     target_nodes = p_nodes
@@ -850,33 +880,39 @@ def step3_update_html_readers():
         # 6. Update scripts: languageMeta and applyLanguage
         t_vi = cfg['title_vi']
         t_zh = cfg['title_zh']
+        t_en = cfg['title_en']
         
         # Replace languageMeta completely using DOTALL
-        new_meta = f'const languageMeta = {{"vi": {{"htmlLang": "vi", "title": "{t_vi}"}}, "zh": {{"htmlLang": "zh-CN", "title": "{t_zh}"}}}};'
+        new_meta = f'const languageMeta = {{"vi": {{"htmlLang": "vi", "title": "{t_vi}"}}, "zh": {{"htmlLang": "zh-CN", "title": "{t_zh}"}}, "en": {{"htmlLang": "en", "title": "{t_en}"}}}};'
         html_str = re.sub(r'const languageMeta = \{[\s\S]*?\};', new_meta, html_str, count=1)
         
-        # Replace targets query selector in Arch B
+        # Clean up dead foreign selectors in JS
+        html_str = html_str.replace(
+            "document.querySelectorAll('.toc-link[data-zh][data-zh-hant][data-en], .chapter-select option[data-zh][data-zh-hant][data-en]')",
+            "document.querySelectorAll('.toc-link[data-zh], .chapter-select option[data-zh]')"
+        )
         if cfg['arch'] == 'B':
+            html_str = html_str.replace("document.querySelectorAll('[data-zh][data-zh-hant][data-en]')", "document.querySelectorAll('[data-zh]')")
             html_str = html_str.replace("document.querySelectorAll('[data-zh][data-zh-hant]')", "document.querySelectorAll('[data-zh]')")
             
         # Replace applyLanguage
         if cfg['arch'] == 'A':
             new_apply = """function applyLanguage(nextLang) {
     const anchor = captureReadingAnchor();
-    lang = languageMeta[nextLang] ? nextLang : 'zh';
+    lang = languageMeta[nextLang] ? nextLang : 'vi';
     document.documentElement.lang = languageMeta[lang].htmlLang;
     document.title = languageMeta[lang].title;
     document.querySelectorAll('main[data-lang-page]').forEach((m) => {
       m.hidden = m.getAttribute('data-lang-page') !== lang;
     });
     document.querySelectorAll('.chapter-select option').forEach((opt) => {
-      opt.textContent = (lang === 'vi' ? opt.dataset.vi : opt.dataset.zh) || opt.dataset.zh || '';
+      opt.textContent = opt.dataset[lang] || opt.dataset.zh || '';
     });
     document.querySelectorAll('.chapter-select').forEach((sel) => {
-      sel.setAttribute('aria-label', lang === 'vi' ? 'Chọn chương' : '选择章节');
+      sel.setAttribute('aria-label', lang === 'vi' ? 'Chọn chương' : (lang === 'en' ? 'Select chapter' : '选择章节'));
     });
     document.querySelectorAll('.toc-link').forEach((link) => {
-      const t = lang === 'vi' ? 'Quay lại mục lục chính' : '返回主目录';
+      const t = lang === 'vi' ? 'Quay lại mục lục chính' : (lang === 'en' ? 'Back to contents' : '返回主目录');
       link.setAttribute('aria-label', t);
       link.setAttribute('title', t);
     });
@@ -886,24 +922,24 @@ def step3_update_html_readers():
     restoreReadingAnchor(anchor);
     window.dispatchEvent(new Event('resize'));
   }"""
-            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?restoreReadingAnchor\(anchor\);\s*\}', new_apply, html_str, count=1)
+            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?restoreReadingAnchor\(anchor\);[\s\S]*?\}', new_apply, html_str, count=1)
         else:
             new_apply = """function applyLanguage(nextLang) {
     const anchor = captureReadingAnchor();
-    lang = languageMeta[nextLang] ? nextLang : 'zh';
+    lang = languageMeta[nextLang] ? nextLang : 'vi';
     document.documentElement.lang = languageMeta[lang].htmlLang;
     document.title = languageMeta[lang].title;
     targets.forEach((el) => {
-      el.textContent = (lang === 'vi' ? el.dataset.vi : el.dataset.zh) || el.dataset.zh || '';
+      el.textContent = el.dataset[lang] || el.dataset.zh || '';
     });
     document.querySelectorAll('.chapter-select option').forEach((opt) => {
-      opt.textContent = (lang === 'vi' ? opt.dataset.vi : opt.dataset.zh) || opt.dataset.zh || '';
+      opt.textContent = opt.dataset[lang] || opt.dataset.zh || '';
     });
     document.querySelectorAll('.chapter-select').forEach((sel) => {
-      sel.setAttribute('aria-label', lang === 'vi' ? 'Chọn chương' : '选择章节');
+      sel.setAttribute('aria-label', lang === 'vi' ? 'Chọn chương' : (lang === 'en' ? 'Select chapter' : '选择章节'));
     });
     document.querySelectorAll('.toc-link').forEach((link) => {
-      const t = lang === 'vi' ? 'Quay lại mục lục chính' : '返回主目录';
+      const t = lang === 'vi' ? 'Quay lại mục lục chính' : (lang === 'en' ? 'Back to contents' : '返回主目录');
       link.setAttribute('aria-label', t);
       link.setAttribute('title', t);
     });
@@ -913,7 +949,7 @@ def step3_update_html_readers():
     restoreReadingAnchor(anchor);
     window.dispatchEvent(new Event('resize'));
   }"""
-            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?restoreReadingAnchor\(anchor\);\s*\}', new_apply, html_str, count=1)
+            html_str = re.sub(r'function applyLanguage\(nextLang\) \{[\s\S]*?restoreReadingAnchor\(anchor\);[\s\S]*?\}', new_apply, html_str, count=1)
 
         # Default language: vi
         html_str = re.sub(r"let lang = readStoredValue\('cloudinsect-lang'\) \|\| 'zh';", "let lang = readStoredValue('cloudinsect-lang') || 'vi';", html_str)
@@ -931,19 +967,13 @@ def step3_update_html_readers():
 def step4_update_root_files():
     print("=== Step 4: Updating root index.html and README.md (v5.2.55, VI and ZH only) ===")
     
-    # 1. Update cover image filename if needed
-    mahina_cover = os.path.join('assets', 'chapter-banners', 'cover-mahina-profile.jpg')
-    ch52_cover = os.path.join('assets', 'chapter-banners', 'chapter-5-wuzhui-2.jpg')
-    if os.path.exists(mahina_cover) and not os.path.exists(ch52_cover):
-        shutil.copy(mahina_cover, ch52_cover)
-        print(f"  Created {ch52_cover}")
-        
     root_html_path = 'index.html'
     content = open(root_html_path, encoding='utf-8').read()
     
     # Replace any legacy version strings in attributes or tags
     content = re.sub(r'v5\.(?:1\.39|2\.54)', 'v5.2.55', content)
     content = content.replace('cover-mahina-profile.jpg', 'chapter-5-wuzhui-2.jpg')
+    content = content.replace('href="chapter-5-wuzhui-2.html"', 'href="chapters/chapter-5-wuzhui-2/index.html"')
     
     soup = BeautifulSoup(content, 'html.parser')
     
@@ -967,15 +997,18 @@ def step4_update_root_files():
         if 'site-footer.js' in src:
             sc['src'] = 'assets/site-footer.js?v=5.2.55'
             
-    # Clean language-select
+    # Clean language-select (vi, zh, en)
     for sel in soup.find_all('select', class_='language-select'):
         sel.clear()
         opt_vi = soup.new_tag('option', value='vi')
         opt_vi.string = 'Tiếng Việt'
         opt_zh = soup.new_tag('option', value='zh')
         opt_zh.string = '简体中文'
+        opt_en = soup.new_tag('option', value='en')
+        opt_en.string = 'English'
         sel.append(opt_vi)
         sel.append(opt_zh)
+        sel.append(opt_en)
 
     # Remove foreign surface scripts
     for sc in soup.find_all('script'):
@@ -994,18 +1027,21 @@ def step4_update_root_files():
         if 'fonts.googleapis.com' in href or 'fonts.gstatic.com' in href:
             lk.decompose()
 
-    # Update data-vi and default static text on root elements
+    # Update data-vi, data-en, and default static text on root elements
     st = soup.find(id='site-title')
     if st:
         st['data-vi'] = 'Vân Trùng'
+        st['data-en'] = 'CloudInsect'
         st.string = 'Vân Trùng'
     sub = soup.find(class_='subtitle')
     if sub:
         sub['data-vi'] = 'Chúng ta nhỏ bé tựa kiến cỏ, nhưng lại rực rỡ tựa ngàn sao.'
+        sub['data-en'] = 'We are like ants, yet we shine like stars.'
         sub.string = 'Chúng ta nhỏ bé tựa kiến cỏ, nhưng lại rực rỡ tựa ngàn sao.'
     cat_t = soup.find(class_='catalog-title')
     if cat_t:
         cat_t['data-vi'] = 'Mục lục'
+        cat_t['data-en'] = 'Chapters'
         cat_t.string = 'Mục lục'
 
     ch_vi_map = {
@@ -1021,16 +1057,33 @@ def step4_update_root_files():
         '第五章 乌骓 · 一': 'Chương 5: Ô Chuy · I',
         '第五章 乌骓 · 二': 'Chương 5: Ô Chuy · II'
     }
+    ch_en_map = {
+        '第零章 楔子': 'Chapter 0: Prologue',
+        '第一章 希扬': 'Chapter 1: Suvan',
+        '第二章 云中人 · 一': 'Chapter 2: Cloud Dwellers · I',
+        '第二章 云中人 · 二': 'Chapter 2: Cloud Dwellers · II',
+        '第二章 云中人 · 三': 'Chapter 2: Cloud Dwellers · III',
+        '第三章 光锥之外 · 一': 'Chapter 3: Beyond the Light Cone · I',
+        '第三章 光锥之外 · 二': 'Chapter 3: Beyond the Light Cone · II',
+        '第四章 命运之锥 · 一': 'Chapter 4: The Cone of Fate · I',
+        '第四章 命运之锥 · 二': 'Chapter 4: The Cone of Fate · II',
+        '第五章 乌骓 · 一': 'Chapter 5: Wuzhui · I',
+        '第五章 乌骓 · 二': 'Chapter 5: Wuzhui · II'
+    }
     for cn in soup.find_all(class_='chapter-name'):
         zh_val = cn.get('data-zh', '').strip()
         if zh_val in ch_vi_map:
             cn['data-vi'] = ch_vi_map[zh_val]
             cn.string = ch_vi_map[zh_val]
+        if zh_val in ch_en_map:
+            cn['data-en'] = ch_en_map[zh_val]
     for cm in soup.find_all(class_='chapter-meta'):
         cm['data-vi'] = 'Đã phát hành'
+        cm['data-en'] = 'Available now'
         cm.string = 'Đã phát hành'
     for ca in soup.find_all(class_='chapter-action'):
         ca['data-vi'] = 'Bắt đầu đọc'
+        ca['data-en'] = 'Read'
         ca.string = 'Bắt đầu đọc'
 
     if soup.title:
@@ -1051,16 +1104,16 @@ def step4_update_root_files():
     html_str = str(soup)
 
     # Update languageMeta in root JS
-    new_meta = 'const languageMeta = {"vi": {"htmlLang": "vi", "title": "Vân Trùng · Mục lục đọc truyện · v5.2.55"}, "zh": {"htmlLang": "zh-CN", "title": "云虫 阅读目录 · v5.2.55"}};'
+    new_meta = 'const languageMeta = {"vi": {"htmlLang": "vi", "title": "Vân Trùng · Mục lục đọc truyện · v5.2.55"}, "zh": {"htmlLang": "zh-CN", "title": "云虫 阅读目录 · v5.2.55"}, "en": {"htmlLang": "en", "title": "CloudInsect · Chapters · v5.2.55"}};'
     html_str = re.sub(r'const languageMeta = \{[\s\S]*?\};', new_meta, html_str, count=1)
 
-    # Update root applyLanguage to only handle vi and zh
+    # Update root applyLanguage to handle vi, zh, and en
     root_apply = """function applyLanguage(nextLang) {
-        const lang = languageMeta[nextLang] ? nextLang : 'zh';
+        const lang = languageMeta[nextLang] ? nextLang : 'vi';
         document.documentElement.lang = languageMeta[lang].htmlLang;
         document.title = languageMeta[lang].title;
         document.querySelectorAll('[data-zh]').forEach((el) => {
-          el.textContent = (lang === 'vi' ? el.dataset.vi : el.dataset.zh) || el.dataset.zh || '';
+          el.textContent = el.dataset[lang] || el.dataset.zh || '';
         });
         const langSelect = document.querySelector('.language-select');
         if (langSelect && langSelect.value !== lang) { langSelect.value = lang; }

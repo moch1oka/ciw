@@ -5,7 +5,8 @@
   "title_en": "Chapter 5: Wuzhui · Part 1",
   "available_languages": [
     "zh",
-    "vi"
+    "vi",
+    "en"
   ],
   "panel_count": 23,
   "panels": [
@@ -21,6 +22,9 @@
         ],
         "vi": [
           "Nguyệt Nha Nhi bị đánh thức bởi tiếng nước chảy."
+        ],
+        "en": [
+          "The sound of water woke Mahina."
         ]
       }
     },
@@ -36,6 +40,9 @@
         ],
         "vi": [
           "Khi mở mắt ra, phía trên đỉnh đầu là một vòm mui thuyền bằng tre hun khói đen sì. Thân thuyền khẽ lắc lư theo từng con sóng, trong không khí phảng phất hơi nước ẩm ướt và mùi ẩm mốc của gỗ cũ. Cô cúi đầu nhìn lại mình, trên người là một bộ y phục vải thô cổ chéo, cổ tay áo sờn xơ cả lông. Đây không phải quần áo của cô."
+        ],
+        "en": [
+          "When she opened her eyes, a smoke-blackened bamboo canopy arched above her. The boat rocked gently with the current; the damp, close smell of old timber hung in the air. She looked down. She was dressed in a coarse, cross-collared robe, its cuffs worn fuzzy. The clothes were not hers."
         ]
       }
     },
@@ -51,6 +58,9 @@
         ],
         "vi": [
           "Cô cảm thấy mình vừa trải qua một giấc mộng rất dài, dường như đã đi qua rất nhiều nơi, gặp gỡ rất nhiều người, nhưng hễ cứ cố nhớ lại thì chẳng thể nắm bắt được điều gì, chỉ còn lại nỗi mệt mỏi trĩu nặng đè lên thân thể mê man."
+        ],
+        "en": [
+          "She felt as though she had dreamed a very long dream—traveled to many places, met many people. Yet whenever she reached for a memory, there was nothing to grasp. Only a leaden weariness remained, pressing down on her body."
         ]
       }
     },
@@ -67,7 +77,11 @@
         ],
         "vi": [
           "Mặt sông phủ đầy sương sớm, bóng núi bờ bên kia mờ nhạt tựa như vệt mực chưa ráo nước. Không có cầu, không có dây điện, không có bất cứ thứ gì thuộc về thế giới của cô.",
-          "Nơi mũi thuyền có một thanh niên đang đứng, quay lưng về phía cô, tay nắm một cây sào tre dài. Chàng mặc áo vải thô ngắn tay, trên vai đơm miếng vá, ống quần xắn cao đến đầu gối, bắp chân dính đầy bùn khô, làn da rám nắng sạm đen. Những khớp ngón tay nắm chặt cây sào to bè, đóng lớp chai dày cộm, đó là đôi bàn tay quanh năm gắn liền với đất đai và sức lực lao động. Chàng đứng thẳng nơi đầu thuyền đăm đăm nhìn lên bờ, bất động như tượng, cây sào tre cắm nghiêng vào lòng sông, con thuyền ghé sát mép bãi bồi, sẵn sàng rời bến bất cứ lúc nào."
+          "Nơi mũi thuyền có một thanh niên đang đứng, quay lưng về phía cô, tay nắm một cây sào tre dài. Chàng mặc áo ngắn vải thô, trên vai có miếng vá, ống quần xắn cao đến đầu gối, bắp chân dính đầy bùn khô, làn da rám nắng sạm đen. Những khớp ngón tay nắm chặt cây sào to bè, đóng lớp chai dày cộm, đó là đôi bàn tay quanh năm gắn liền với đất đai và sức lực lao động. Chàng đứng thẳng nơi đầu thuyền đăm đăm nhìn lên bờ, bất động như tượng, cây sào tre cắm nghiêng vào lòng sông, con thuyền ghé sát mép bãi bồi, sẵn sàng rời bến bất cứ lúc nào."
+        ],
+        "en": [
+          "Morning mist drifted over the river. The mountains on the opposite bank were pale as ink not yet dry. No bridge. No power lines. Nothing that belonged to her world.",
+          "A young man stood at the bow with his back to her, a long bamboo pole in his hands. His coarse jacket was patched at the shoulder; his trousers were rolled to the knees, his shins caked with dry mud, his skin darkened by the sun. The knuckles around the pole were broad and thick with calluses—the hands of someone long accustomed to earth and hard labor. He stood motionless, watching the shore. The pole slanted into the riverbed, the boat moored against the shoal, ready to cast off at any moment."
         ]
       }
     },
@@ -85,6 +99,10 @@
         "vi": [
           "Sương mù mỗi lúc một dày đặc, từng cụm từng cụm cuồn cuộn tràn qua từ mặt sông, sắc trời xám xịt chẳng rõ giờ khắc nào. Gió từ bờ bên kia thổi tới, mang theo mùi máu tanh nồng nặc, lẫn vào khói lửa và mùi mồ hôi ngựa ngai ngái. Nơi sâu thẳm trong màn sương mơ hồ vọng lại âm thanh, xa xôi mà trầm đục, tựa như tiếng vó ngựa của vạn quân và tiếng hò reo chém giết bị khoảng cách nghiền nát thành một tràng ầm ì rền rĩ.",
           "Chàng thanh niên vẫn đang kiên nhẫn đợi, ánh mắt chăm chú bất động, tựa hồ đã đứng đợi từ rất lâu, và cũng chẳng màng việc phải đợi thêm bao lâu nữa."
+        ],
+        "en": [
+          "The mist thickened, mass upon mass rolling in from the river. The light was ashen; there was no telling the hour. Wind came off the bank, heavy with blood, smoke, and horse sweat. Somewhere deep in the fog, a sound gathered—distant and dull, as though tens of thousands of hooves and battle cries had been ground by distance into a single low thunder.",
+          "The young man kept waiting, his gaze fixed. He looked as if he had already waited a very long time, and would not mind waiting longer."
         ]
       }
     },
@@ -104,6 +122,11 @@
           "Nguyệt Nha Nhi nhìn ra mặt sông bên ngoài mui thuyền, thoạt đầu chỉ thấy một màn sương mịt mù. Đến khi gió xé toạc sương mù ra một khe hở, cô mới nhìn thấy ở nơi rất xa có một bóng hình khổng lồ sừng sững, tựa như một ngọn núi, nhưng lại không phải núi. Dáng hình xám đen ấy gần như hòa làm một với làn sương khói, đồ sộ, lặng câm, đứng sừng sững bất động giữa đất trời, nhìn xuống dải bờ sông này tựa như một vị thần minh.",
           "Vân Trùng.",
           "Ở một nơi chốn đến cả niên đại cũng chẳng hề hay biết này, thứ duy nhất cô nhận ra, chỉ có nó. Nó không tiến lại gần, cũng chẳng phát ra tiếng động, chỉ đứng yên nơi đó, tựa như đang đợi để ghi chép lại toàn bộ những gì sắp sửa xảy ra."
+        ],
+        "en": [
+          "Mahina looked past the black canopy toward the river. At first there was only fog. Then the wind tore a rent in it, and far away she saw an immense shadow standing there—like a mountain, yet not a mountain. The gray-black form had nearly merged with the mist: vast, silent, unmoving between heaven and earth, looking down upon the riverbank like a god.",
+          "CloudInsect.",
+          "In a place where she did not even know the century, it was the only thing she recognized. It neither approached nor made a sound. It simply stood there, as though waiting to record everything about to happen."
         ]
       }
     },
@@ -123,10 +146,17 @@
         ],
         "vi": [
           "Không biết đã trôi qua bao lâu, Nguyệt Nha Nhi mới tìm lại được giọng nói của mình.",
-          "“Xin hỏi…… đây là đâu?”",
+          "“Xin hỏi... đây là đâu?”",
           "Hai bên thái dương đau giật từng cơn. Cô rõ ràng cảm thấy mình đã trải qua rất nhiều chuyện, gặp gỡ rất nhiều người, nhưng một chuyện cũng chẳng nhớ nổi, câu duy nhất có thể thốt ra thành lời lúc này chỉ có câu đó.",
           "Chàng thanh niên liếc nhìn cô một cái, rồi ánh mắt lại quay về phía bờ sông. Đối với việc trong thuyền bỗng dưng xuất hiện thêm một người, chàng dường như chẳng hề ngạc nhiên.",
           "“Ô Giang.” Chàng nói, “Chúng ta ở đây để đón một người.”"
+        ],
+        "en": [
+          "A long time passed before Mahina found her voice.",
+          "“Excuse me… where are we?”",
+          "Pain pulsed at her temples. She knew she had lived through many things and met many people, yet she could recall none of them. This was the only question she could manage.",
+          "The young man glanced at her, then turned his eyes back to the shore. He did not seem surprised that someone else had appeared in his boat.",
+          "“Wujiang.”he said.“We’re here to pick someone up.”"
         ]
       }
     },
@@ -150,12 +180,22 @@
         "vi": [
           "“Ô Giang? Đón người?”",
           "Nguyệt Nha Nhi bật cười một tiếng. Thật quá mức hoang đường.",
-          "“……Chẳng lẽ lại là…… Hạng Vũ?”",
+          "“...Chẳng lẽ lại là... Hạng Vũ?”",
           "“Đúng vậy.”",
-          "“Thế nhưng…… ông ấy sẽ không lên thuyền đâu.” Nguyệt Nha Nhi buột miệng nói theo bản năng.",
+          "“Vậy thì... ông ấy sẽ không lên thuyền đâu.” Nguyệt Nha Nhi buột miệng nói theo bản năng.",
           "“Ta biết.”",
           "Chàng đáp lại còn nhanh hơn, bình thản như thể đang nói về chuyện hôm nay trời có sương mù.",
           "“Sao anh lại biết?” Nguyệt Nha Nhi hỏi."
+        ],
+        "en": [
+          "“Wujiang? Picking someone up?”",
+          "Mahina gave a short, incredulous laugh. It was absurd.",
+          "“…Don’t tell me it’s Xiang Yu.”",
+          "“Yes.”",
+          "“Then… he won’t get on the boat.”The answer escaped Mahina before she had time to think.",
+          "“I know.”",
+          "His reply came even faster, as calmly as if he were remarking on the fog.",
+          "“How do you know?”Mahina asked."
         ]
       }
     },
@@ -173,8 +213,13 @@
         ],
         "vi": [
           "Lúc này chàng thanh niên mới quay đầu lại, nhìn cô, khẽ mỉm cười. Nụ cười ấy không hề mang vẻ khinh khi, mà như thể đã sớm liệu trước được cô sẽ hỏi câu này.",
-          "“Cô nương, thế gian này đâu phải chỉ có mình cô là người trong mây.”",
-          "“……Người trong mây?” Nguyệt Nha Nhi nhíu mày."
+          "“Cô nương, thế gian này đâu phải chỉ có mình cô là Người Trong Mây.”",
+          "“...Người Trong Mây?” Nguyệt Nha Nhi nhíu mày."
+        ],
+        "en": [
+          "Only then did the young man turn. He looked at her and smiled faintly—not with contempt, but as if he had known all along that she would ask.",
+          "“Young lady, you are not the only Cloud Dweller in this world.”",
+          "“…Cloud Dweller?”Mahina frowned."
         ]
       }
     },
@@ -192,8 +237,13 @@
         ],
         "vi": [
           "Đúng lúc ấy, trên bờ bắt đầu có động tĩnh.",
-          "Sắc mặt chàng thanh niên lập tức trở nên nghiêm nghị, ra hiệu suỵt tay lên môi với cô, hạ giọng thật thấp:",
+          "Sắc mặt chàng thanh niên lập tức trở nên nghiêm nghị, đưa ngón tay lên môi ra hiệu cho cô im lặng, hạ giọng thật thấp:",
           "“Đừng lên tiếng. Ông ấy tới rồi.”"
+        ],
+        "en": [
+          "At that moment, something stirred on the shore.",
+          "The young man’s expression sharpened. He raised a finger to his lips and dropped his voice to a whisper:",
+          "“Not a sound. He’s here.”"
         ]
       }
     },
@@ -209,6 +259,9 @@
         ],
         "vi": [
           "Đầm lau sậy trong màn sương rào rào xao động trước, kế đó, vài bóng người cưỡi ngựa từ trong bụi rậm dần dần hiện ra."
+        ],
+        "en": [
+          "The reeds rustled first. Then riders began to emerge from the fog, one shadow after another pushing through the marsh."
         ]
       }
     },
@@ -220,7 +273,8 @@
       "poster_src": null,
       "texts": {
         "zh": [],
-        "vi": []
+        "vi": [],
+        "en": []
       }
     },
     {
@@ -235,8 +289,12 @@
           "她瞬间屏住了呼吸。不用任何人告诉她，她已经知道了这个人是谁。"
         ],
         "vi": [
-          "Hơn hai mươi kỵ binh, người nào người nấy đều mang đầy thương tích, giáp trụ bê bết máu me dơ bẩn, máu của vài người vẫn còn đang nhỏ tong tỏng xuống đất, nhìn qua là biết vừa từ giữa muôn trùng vòng vây quân thù liều mạng chém giết xông ra. Đi đầu là một thân hình cao lớn vạm vỡ dị thường. Tấm chiến bào giáp trụ rách nát khoác hờ trên thân thể, mặt mũi đầy vết máu, tóc búi xõa tung rối bời. Cách một lớp sương mù, Nguyệt Nha Nhi không thể nhìn rõ dung mạo của ông, chỉ có thể thấy được đường nét cao lớn mà mệt mỏi rã rời kia. Thế nhưng khí thế áp bức tôi luyện qua muôn vàn trận mạc chém giết vẫn thuận theo lưỡi chiến đao trong tay ông đâm xuyên qua màn sương, khiến lòng người không khỏi run rẩy kinh hoàng.",
+          "Hơn hai mươi kỵ binh, người nào người nấy đều mang đầy thương tích, giáp trụ bê bết máu me dơ bẩn, máu của vài người vẫn còn đang nhỏ tong tỏng xuống đất, nhìn qua là biết vừa từ giữa muôn trùng vòng vây quân thù liều mạng chém giết xông ra. Đi đầu là một thân hình cao lớn vạm vỡ dị thường. Bộ giáp trụ vỡ nát vắt trên thân thể, mặt mũi đầy vết máu, tóc búi xõa tung rối bời. Cách một lớp sương mù, Nguyệt Nha Nhi không thể nhìn rõ dung mạo của ông, chỉ có thể thấy được đường nét cao lớn mà mệt mỏi rã rời kia. Thế nhưng khí thế áp bức tôi luyện qua muôn vàn trận mạc chém giết vẫn thuận theo lưỡi chiến đao trong tay ông đâm xuyên qua màn sương, khiến lòng người không khỏi run rẩy kinh hoàng.",
           "Cô nín bặt hơi thở ngay tức khắc. Không cần bất cứ ai nói cho cô biết, cô cũng đã tự hiểu người này là ai."
+        ],
+        "en": [
+          "There were more than twenty soldiers, every one of them wounded. Their armor was black with blood; some were still bleeding. They looked as though they had just carved their way out of an army. At their head stood an extraordinarily tall, powerfully built man. Broken armor hung from his body. His face was streaked with blood, his bound hair torn loose. Through the fog, Mahina could not make out his features, only the huge, exhausted outline. Yet that oppressive presence, honed through years of bloodshed, still traveled along the blade in his hand, pierced the fog, and made the heart quail.",
+          "Her breath stopped. No one had to tell her who he was. She already knew."
         ]
       }
     },
@@ -255,7 +313,12 @@
         "vi": [
           "Lúc này, chàng thanh niên ở đầu thuyền cất cao giọng hô to:",
           "“Hạng Vương! Thần là đình trưởng Ô Giang, nguyện chở Đại Vương sang sông! Giang Đông tuy nhỏ, nhưng cũng có dải đất ngàn dặm, mấy chục vạn bách tính, đủ để Đại Vương gây dựng lại cơ đồ!”",
-          "“Nay trên sông duy chỉ có một chiếc thuyền này của thần. Xin Đại Vương mau mau lên thuyền——nếu quân Hán đuổi tới nơi, e rằng khó lòng vượt sông được nữa!”"
+          "“Nay trên sông duy chỉ có một chiếc thuyền này của thần. Xin Đại Vương mau mau lên thuyền — nếu quân Hán đuổi tới nơi, e rằng khó lòng vượt sông được nữa!”"
+        ],
+        "en": [
+          "The young man at the bow called out:",
+          "“King Xiang! I am the Chief of Wujiang Pavilion. Allow me to ferry Your Majesty across the river. Jiangdong may be small, yet it holds a thousand li of land and hundreds of thousands of people—enough for Your Majesty to raise your banners again!”",
+          "“Mine is the only boat upon the river. Your Majesty must board at once—if the Han army catches up, there will be no crossing!”"
         ]
       }
     },
@@ -275,6 +338,11 @@
           "Hạng Vũ đứng lặng bên mép sông, tựa hồ không dám tin trên khúc sông này lại vẫn còn một chiếc thuyền đò. Ông im lặng hồi lâu, rồi mới trầm giọng mở lời.",
           "“Năm xưa, Tịch này cùng tám ngàn con em Giang Đông vượt sông sang phía tây.” Ông nhìn dòng nước cuộn chảy, giọng trầm buồn, “Ngày nay, chẳng một ai trở về.”",
           "“Dẫu cho các bậc cha anh đất Giang Đông còn thương xót ta, tôn ta làm vương, ta còn mặt mũi nào để nhìn lại họ nữa đây?”"
+        ],
+        "en": [
+          "Xiang Yu stood at the water’s edge as if he could scarcely believe there was still a ferry on the river. He was silent for a long while before his deep voice came through the mist.",
+          "“In years past, I, Ji, crossed westward with eight thousand sons of Jiangdong.”He looked at the river, his voice low.“Today, not one returns.”",
+          "“Even if the fathers and elders of Jiangdong still pity me and would make me their king, with what face could I ever meet them again?”"
         ]
       }
     },
@@ -292,6 +360,10 @@
         "vi": [
           "Nguyệt Nha Nhi nhoài nửa người ra khỏi mui thuyền tre, đăm đăm nhìn lên bờ. Chẳng biết dũng khí từ đâu ập tới, cô bỗng cất tiếng hét lớn về phía bờ sông:",
           "“Hạng Vương! Bọn họ đều lấy việc được đi theo ngài làm niềm vinh dự, cho dù da ngựa bọc thây nơi sa trường cũng lấy làm hãnh diện! Cha mẹ của họ, sao có thể trách tội ngài được chứ?”"
+        ],
+        "en": [
+          "Mahina leaned halfway out from beneath the canopy, watching the shore. She did not know where the courage came from, but suddenly she shouted:",
+          "“King Xiang! They were proud to follow you. They were proud even to die beside you in battle. How could their parents blame you?”"
         ]
       }
     },
@@ -310,9 +382,15 @@
         ],
         "vi": [
           "Hạng Vũ men theo tiếng gọi nhìn về phía thuyền đò. Nhận ra người vừa lên tiếng lại là một thiếu nữ trẻ tuổi, trong đáy mắt ông thoáng qua một tia ngạc nhiên. Nhưng nỗi kinh ngạc ấy chỉ đọng lại trong tích tắc, rồi hóa thành một sự thanh thản khi đối diện với số phận.",
-          "“Dẫu cho họ không trách cứ,” Ông nói, “nhưng lòng ta há có thể không thẹn với lương tâm?”",
+          "“Dẫu cho họ không trách cứ,” ông nói, “nhưng lòng ta há có thể không thẹn với lương tâm?”",
           "Mọi chuyện đều diễn ra đúng như dự liệu. Thế nhưng chàng thanh niên ở mũi thuyền rõ ràng không cam lòng với câu trả lời này.",
           "“Hạng Vương, thứ cho thần nói thẳng.” Chàng nói, “Đại Vương từ trong muôn trùng vây hãm liều chết xông tới tận đây, cầu mong chẳng phải là một tia hy vọng sống sót sao? Nay thuyền ở ngay trước mắt, Giang Đông ở bờ bên kia. Vì cớ gì lại nhất quyết không chịu lên thuyền?”"
+        ],
+        "en": [
+          "Xiang Yu turned toward the ferry. Surprise flickered in his eyes when he saw that the voice belonged to a young woman. It lasted only an instant, then gave way to the serenity of a man who had accepted his fate.",
+          "“Even if they do not blame me,”he said,“how could I be without shame before my own heart?”",
+          "Everything had unfolded as expected. But the young man at the bow was plainly dissatisfied with the answer.",
+          "“King Xiang, forgive my bluntness.”he said.“Your Majesty fought through an entire army to reach this place. Was it not for one last chance to live? The boat is before you; Jiangdong lies across the river. Why refuse to board now?”"
         ]
       }
     },
@@ -329,7 +407,11 @@
         ],
         "vi": [
           "Hạng Vũ không trả lời ngay.",
-          "Ông ngước nhìn về phía bóng hình khổng lồ trong làn sương mù dày đặc, một lát sau mới thu hồi ánh mắt, tầm nhìn lướt qua chàng thanh niên ở mũi thuyền, cuối cùng dừng lại trên người Nguyệt Nha Nhi đang nhoài nửa thân mình ra khỏi mui thuyền. Trong đôi con ngươi kép (trùng đồng) của ông không hề có chút giận dữ, chỉ có một sự sáng suốt tỉnh táo đến mức gần như lạnh buốt."
+          "Ông ngước nhìn về phía bóng hình khổng lồ trong làn sương mù dày đặc, một lát sau mới thu hồi ánh mắt, tầm nhìn lướt qua chàng thanh niên ở mũi thuyền, cuối cùng dừng lại trên người Nguyệt Nha Nhi đang nhoài nửa thân mình ra khỏi mui thuyền. Trong đôi mắt trùng đồng của ông không hề có chút giận dữ, chỉ có một sự sáng suốt tỉnh táo đến mức gần như lạnh buốt."
+        ],
+        "en": [
+          "Xiang Yu did not answer at once.",
+          "He looked toward the immense shape in the fog. Only after a moment did he turn away. His gaze passed over the young man at the bow and came to rest on Mahina, half-emerged from beneath the canopy. There was no anger in his double pupils, only an almost glacial clarity."
         ]
       }
     },
@@ -347,10 +429,16 @@
           "青年语塞了。他张了张口，一个字也答不出来。"
         ],
         "vi": [
-          "“Ta từ Âm Lăng lạc bước lầm đường,” Ông chậm rãi nói, “bị lão nông lừa gạt, sa vào chốn đầm lầy lớn. Sương mù dày đặc vây kín sông, lau sậy cao ngập đầu người, quanh co đứt đoạn, chẳng phân biệt nổi bắc nam, đến mức đi tới khúc nào của Ô Giang này, bản thân ta cũng chẳng hề hay biết.”",
+          "“Ta từ Âm Lăng lạc bước lầm đường,” ông chậm rãi nói, “bị lão nông lừa gạt, sa vào chốn đầm lầy lớn. Sương mù dày đặc vây kín sông, lau sậy cao ngập đầu người, quanh co đứt đoạn, chẳng phân biệt nổi bắc nam, đến mức đi tới khúc nào của Ô Giang này, bản thân ta cũng chẳng hề hay biết.”",
           "“Thế nhưng ngươi, lại như thể từ sớm đã biết hôm nay ta tất sẽ đến đây, chèo con thuyền duy nhất trên khúc sông này, đợi sẵn ngay đúng bãi bồi dưới chân ta.”",
           "“Ngươi hãy nói cho ta hay, rốt cuộc là vì cớ làm sao?”",
           "Chàng thanh niên nghẹn lời. Chàng hé môi, nhưng không thể thốt ra nổi một chữ."
+        ],
+        "en": [
+          "“I lost my way at Yinling,”he said slowly.“A farmer deceived me and led me into the great marsh. Fog sealed the river; reeds rose over a man’s head. I wandered on, unable to tell north from south. I do not even know upon which reach of the Wujiang I now stand.”",
+          "“Yet you appear to have known that I would come today. You brought the only ferry on this river and waited upon the very shoal at my feet.”",
+          "“Tell me—why?”",
+          "The young man was struck speechless. His mouth opened, but not a word came out."
         ]
       }
     },
@@ -368,8 +456,13 @@
         ],
         "vi": [
           "Hạng Vũ nhìn chàng, bỗng nhiên cất tiếng cười vang dội.",
-          "“Tịch này, há phải là kẻ ngu đần mông muội.” Ông nói, “Khúc Ô Giang hoang vu này, làm gì có đình trưởng nào? Lại làm gì có thuyền đò nào?”",
-          "“Ý trời muốn diệt ta. Đám người trong mây các ngươi, hà cớ gì lại đến để độ ta?”"
+          "“Tịch này cũng chẳng phải kẻ ngu đần.” Ông nói, “Khúc Ô Giang hoang vu này, làm gì có đình trưởng nào? Lại làm gì có thuyền đò nào?”",
+          "“Ý trời muốn diệt ta. Đám Người Trong Mây các ngươi, có dụng ý gì mà đến đưa ta qua sông?”"
+        ],
+        "en": [
+          "Xiang Yu looked at him and suddenly burst into laughter.",
+          "“I, Ji, am no fool.”he said.“What pavilion chief could there be upon the Wujiang? What ferry could there be?”",
+          "“Heaven wills my death. And you Cloud Dwellers—what purpose brings you here to ferry me across?”"
         ]
       }
     },
@@ -385,6 +478,9 @@
         ],
         "vi": [
           "Sương mù cuồn cuộn tràn qua mặt sông. Không một ai cất lời đáp lại. Kể từ khoảnh khắc bước chân ra khỏi đầm lau sậy và nhìn thấy con thuyền này, ông đã thấu tỏ tất cả mọi sự."
+        ],
+        "en": [
+          "Fog rolled over the river. No one answered. From the moment he had stepped out of the reeds and seen the boat, he had understood everything."
         ]
       }
     },
@@ -403,7 +499,12 @@
         "vi": [
           "Tiếng vó ngựa ầm ầm từ xa ùa tới gần. Bên ngoài đầm lau sậy bóng người chập chờn, đã có thể nhìn thấy bóng dáng của kỵ binh, những lá chiến cờ đỏ rực của quân Hán thoắt ẩn thoắt hiện trong làn sương khói.",
           "Có tiếng người từ đằng xa hô lớn gầm vang, thanh âm bị gió xé thành từng mảnh đứt quãng:",
-          "“Hán Vương có lệnh——Kẻ nào lấy được đầu Hạng Vũ, thưởng ngàn lượng vàng, phong ấp vạn hộ——!”"
+          "“Hán Vương có lệnh — Kẻ nào lấy được đầu Hạng Vũ, thưởng ngàn lượng vàng, phong ấp vạn hộ —!”"
+        ],
+        "en": [
+          "The thunder of hooves drew nearer. Beyond the reeds, cavalry shadows had begun to show; the red battle standards of the Han army appeared and vanished in the mist.",
+          "Someone shouted in the distance, the wind tearing the words to pieces:",
+          "“By decree of the King of Han—whoever takes Xiang Yu’s head shall receive a thousand pieces of gold and a fief of ten thousand households—!”"
         ]
       }
     },
@@ -419,6 +520,9 @@
         ],
         "vi": [
           "Hồi kết đã điểm. Vào khoảnh khắc này, tất cả mọi người bên bờ sông đều thấu hiểu."
+        ],
+        "en": [
+          "The end had arrived. Everyone on the riverbank knew it."
         ]
       }
     }

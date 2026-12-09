@@ -4,7 +4,7 @@
 
 ![Panel 1](./media/image1.jpg)
 
-**VI**: “Hít sâu vào... Thả lỏng tâm trí, trút bỏ mọi tạp niệm, thử cảm nhận khoảnh khắc hiện tại một cách thuần khiết nhất. Cảm nhận mặt đất nâng đỡ cơ thể bạn, cảm nhận làn khí mát lạnh khẽ lướt qua khi hít vào. Và cảm nhận hơi thở ấm áp nhẹ nhàng tỏa ra khi thở ra...”
+**VI**: “Hít sâu vào... Thả lỏng tâm trí, trút bỏ mọi tạp niệm, thử cảm nhận khoảnh khắc hiện tại một cách thuần khiết nhất. Cảm nhận mặt đất nâng đỡ cơ thể cậu, cảm nhận làn khí mát lạnh khẽ lướt qua khi hít vào. Và cảm nhận hơi thở ấm áp nhẹ nhàng tỏa ra khi thở ra...”
 
 **ZH**: “深呼吸，把心放空，放下一切杂念，试着去感受最纯粹的当下。感受地面对你的支撑力，感受吸入的空气的微凉。感受呼出的空气的温热……”
 
@@ -12,7 +12,7 @@
 
 ![Panel 2](./media/image2.jpg)
 
-**VI**: “Cái 'tâm pháp' này là do cậu tự sáng tạo ra đấy à?”
+**VI**: “Cái ‘tâm pháp’ này là do cậu tự sáng tạo ra đấy à?”
 
 **ZH**: “你这心法是自创的？”
 
@@ -26,7 +26,7 @@
 
 ![Panel 3](./media/image3.jpg)
 
-**VI**: “Hãy tưởng tượng một luồng ánh sáng dịu dàng, chầm chậm chảy qua khắp cơ thể bạn.”
+**VI**: “Hãy tưởng tượng một luồng ánh sáng dịu dàng, chầm chậm chảy qua khắp cơ thể cậu.”
 
 **ZH**: “想象一道温柔的光，缓缓流过你的身体。”
 
@@ -60,7 +60,7 @@
 
 
 
-**VI**: “......”
+**VI**: “...”
 
 **ZH**: “……”
 
@@ -136,7 +136,7 @@
 
 
 
-**VI**: “Thôi đừng có giả vờ giả vịt nữa đi! Chẳng phải cậu đi hát quán bar một đêm kiếm được mấy ngàn tệ sao, tớ nghe người ta đồn mấy ông chủ toàn nhét tiền thẳng vào trong áo lót của cậu đấy thôi.”
+**VI**: “Thôi đừng có giả vờ giả vịt nữa đi! Chẳng phải cậu đi hát quán bar một đêm kiếm được mấy ngàn tệ sao, tôi nghe người ta đồn mấy ông chủ toàn nhét tiền thẳng vào trong áo lót của cậu đấy thôi.”
 
 **ZH**: “装什么啊？你不是在酒吧唱一晚上就有好几千么，我听说那些老板都是把钱直接塞你内衣里的。”
 
@@ -158,7 +158,7 @@
 
 ![Panel 9](./media/image9.jpg)
 
-**VI**: “... Tôi không sao, chỉ là thấy hơi chóng mặt thôi. Cái 'tâm pháp' này của cậu — à không, thiền định — có lẽ không hợp với tôi rồi. Nhưng vẫn cảm ơn cậu nhé, ít nhất thì cậu cũng thực lòng muốn giúp tôi. Haizz...”
+**VI**: “... Tôi không sao, chỉ là thấy hơi chóng mặt thôi. Cái ‘tâm pháp’ này của cậu — à không, thiền định — có lẽ không hợp với tôi rồi. Nhưng vẫn cảm ơn cậu nhé, ít nhất thì cậu cũng thực lòng muốn giúp tôi. Haizz...”
 
 **ZH**: “……没事，就是头晕。你的这个心法——不，冥想，可能不适合我。但还是谢谢你，至少你是真的想帮我。唉……”
 
@@ -198,7 +198,7 @@
 
 
 
-**VI**: Bạn đâu phải là tôi,
+**VI**: Người đâu phải là tôi,
 
 **ZH**: 你并不是我
 
@@ -210,7 +210,7 @@
 
 
 
-**VI**: ......”
+**VI**: ...”
 
 **ZH**: ……”
 
@@ -302,7 +302,7 @@
 
 
 
-**VI**: —— Vương Phi, ca khúc "Chấp Mê Bất Hối" (1993)
+**VI**: — Vương Phi, ca khúc “Chấp Mê Bất Hối” (1993)
 
 **ZH**: ——王菲《执迷不悔》（1993）
 
@@ -316,12 +316,12 @@
 
 
 
-**VI**: Bên ngoài khung cửa sổ, tiếng trùng ngâm nơi xa cùng thanh âm huyên náo của phố thị đan xen vào nhau, cả thành phố chìm trong nỗi bất an mơ hồ trước điềm báo Vân Trùng sắp giáng lâm.
+**VI**: Bên ngoài khung cửa sổ, tiếng trùng kêu nơi xa cùng thanh âm huyên náo của phố thị đan xen vào nhau, cả thành phố chìm trong nỗi bất an mơ hồ trước điềm báo Vân Trùng sắp giáng lâm. Cậu lặng lẽ ngắm nhìn Nguyệt Nha Nhi đứng ngược sáng, ánh nắng hắt lên vai cô tạo thành một vầng sáng mờ ảo, đường nét dịu dàng mà mông lung.
 
 **ZH**: 窗外，远处的虫鸣与嘈杂的市声相互交织，整座城市在云虫将至的预感中隐隐不安。他凝视着逆光中的月牙儿，阳光在她肩头形成淡淡的光晕，轮廓柔和而迷蒙。
 
 
 
-**VI**: Ánh mắt cậu chăm chú dõi theo Nguyệt Nha Nhi đứng ngược sáng, ánh dương hắt lên vai cô tạo thành một vầng hào quang mờ ảo, phác họa nên một bóng hình dịu dàng mà cô tịch khôn cùng.
+**VI**: Ánh mắt cậu chăm chú dừng lại trên bóng hình cô, mọi thứ xung quanh dần mờ nhòe rồi tan biến, chỉ còn lại dáng vẻ dịu dàng mà cô tịch khôn cùng ấy.
 
 **ZH**: 他的目光定定地落在她身上，四周的一切逐渐模糊淡去，只剩下她那道温柔却孤绝的轮廓。

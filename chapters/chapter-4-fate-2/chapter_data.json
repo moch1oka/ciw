@@ -5,7 +5,8 @@
   "title_en": "Chapter 4: Cone of Fate · Part 2",
   "available_languages": [
     "zh",
-    "vi"
+    "vi",
+    "en"
   ],
   "panel_count": 24,
   "panels": [
@@ -23,6 +24,10 @@
         "vi": [
           "Đêm đã khuya lắm rồi.",
           "Trong phòng chỉ còn bật một ngọn đèn nhỏ, ánh sáng vàng mờ rọi xuống góc bàn, phủ lên những trang sách mở rộng và đống giấy nháp chi chít phép tính. Ngoài khung cửa sổ sát đất, ánh đèn đô thị đã thưa thớt dần, xa xa thi thoảng có vài vệt xe cộ lướt qua trong câm lặng, chếch lên trên chỉ còn lại cả một bầu trời đen thẳm, vầng trăng treo lơ lửng trên cao, trắng bệch đến mức gần như vô tình lãnh đạm."
+        ],
+        "en": [
+          "It was already deep into the night.",
+          "Only a small lamp was still on in the room, its dim yellow light falling across the corner of the desk, over the open books and sheets of calculations. Outside the floor-to-ceiling window, the city lights had thinned. Now and then, traffic slipped soundlessly past in the distance. Above them, there was only a vast black sky. The moon hung very high, so white it almost seemed inhuman."
         ]
       }
     },
@@ -40,6 +45,10 @@
         "vi": [
           "Hi Dương tựa lưng vào ghế, một cuốn sách úp ngược lên mặt, tựa hồ ban nãy đang đọc dở thì bị dòng suy nghĩ cuốn trôi đi mất. Trên bàn cậu trải la liệt mấy cuốn sách về lý thuyết trường, thuyết tương đối và các bản ghi quan trắc trường Vân Trùng, các trang giấy xếp dày đặc san sát nhau.",
           "“Buổi diễn thuận lợi chứ?”"
+        ],
+        "en": [
+          "Suvan lay back in the chair, a book turned facedown over his face, as if he had been reading and had been dragged away by his thoughts halfway through. Several books on field theory, relativity, and CloudInsect field observations lay open across his desk, their pages spread in dense layers.",
+          "“Did the show go well?”"
         ]
       }
     },
@@ -57,6 +66,10 @@
         "vi": [
           "“Cũng tàm tạm, vẫn như mọi khi, khá là náo nhiệt.”",
           "Nguyệt Nha Nhi vừa lơ đãng đáp lời, vừa táy máy chiếc kính thiên văn kia. Rõ ràng đây là lần đầu tiên cô chạm vào thứ đồ chơi này, cúi đầu nghiên cứu hồi lâu, trong từng cử động mang theo chút tò mò mới mẻ, lại phảng phất cả sự bướng bỉnh không chịu thua. Khung kim loại đã rỉ sét của kính thiên văn khẽ phát ra tiếng cọt kẹt, thị kính từ từ nâng cao lên, nhắm chuẩn vào vầng trăng sáng dị thường trên bầu trời đêm."
+        ],
+        "en": [
+          "“It was fine. Same as usual. Pretty lively.”",
+          "Mahina answered absently while fiddling with the astronomical telescope. It was clearly her first time handling such a thing. She lowered her head and studied it for a long while, her movements carrying both curiosity and a trace of stubbornness. The rusty metal stand creaked softly as the eyepiece slowly rose, aiming toward the unusually bright moon in the night sky."
         ]
       }
     },
@@ -80,6 +93,13 @@
           "Nguyệt Nha Nhi khựng lại, nhìn sang phía cậu.",
           "Hi Dương giơ tay chỉ chỉ vào cạnh bên của kính thiên văn.",
           "“Có thấy kính ngắm chấm đỏ ở bên cạnh không? Dùng cần gạt điều chỉnh từ từ trước, để chấm đỏ bên trong nhắm đúng vào điểm cậu muốn nhìn, rồi hẵng chỉnh kính chính, nếu không cậu rất khó định vị được đâu.”"
+        ],
+        "en": [
+          "Suvan lifted one corner of the book covering his face, turned his head to glance at her, and said:",
+          "“Don’t look through the main eyepiece yet.”",
+          "Mahina paused and looked over at him.",
+          "Suvan raised a hand and pointed toward the side of the telescope.",
+          "“See that little red-dot finder on the side? Move it slowly with the controller first. Put the red dot on whatever you want to look at, then adjust the main scope. Otherwise it’s hard to find anything.”"
         ]
       }
     },
@@ -97,6 +117,10 @@
         "vi": [
           "Nguyệt Nha Nhi làm theo lời cậu, cúi đầu tìm kiếm, quả nhiên thấy một kính ngắm rất nhỏ ở bên hông. Cô bắt đầu thử theo hướng dẫn của cậu, khẽ nheo một bên mắt, đầu ngón tay bấm cần điều khiển, nhích từng chút từng chút một đổi hướng. Vầng trăng bên ngoài sáng đến kinh ngạc, chấm đỏ chậm rãi dịch chuyển trong bóng tối một hồi lâu, cuối cùng mới từ từ dừng lại ngay chính giữa mặt trăng.",
           "Cô cúi người xuống, ghé sát mắt vào thị kính, ngay giây tiếp theo, liền buột miệng thốt lên một tiếng “oa” khe khẽ."
+        ],
+        "en": [
+          "Mahina followed his instructions and lowered her head to search. Sure enough, she found a tiny sight on the side. She began trying it his way, narrowing one eye slightly, her fingertips pressing the controller as she moved it bit by bit. The moon outside was startlingly bright. The red dot drifted through the dark for a long while before finally settling at the center of the lunar surface.",
+          "She bent down and brought her eye close to the eyepiece. The next second, she let out a soft “wow.”"
         ]
       }
     },
@@ -130,6 +154,18 @@
           "“Cũng không hẳn là trùng hợp.” Hi Dương nói, “Về chuyện này có hai cách giải thích, xem cậu thích cách nào hơn.”",
           "Nguyệt Nha Nhi hơi dời mắt khỏi thị kính một chút.",
           "“Hai cách nào?”"
+        ],
+        "en": [
+          "The moon was suddenly astonishingly close: cold white, silent, its huge outline unnaturally sharp against the dark sky. The rough texture of its surface, the shadows of craters, the deep lunar maria all floated there in clear detail, so quiet it was almost solemn, like a pale and ancient face.",
+          "Mahina looked through the eyepiece for a long time before asking softly:",
+          "“Does it always show us only this side?”",
+          "Suvan’s voice came from behind her, calm and brief:",
+          "“Yes. Because the Moon’s orbital period and rotation period are the same. It circles Earth once, and in that same time it turns once on its own axis. So the side facing us is always the same side.”",
+          "Mahina listened quietly, as if turning the fact over in her mind. Then she asked:",
+          "“Is that a coincidence?”",
+          "“Not exactly,” Suvan said. “There are two explanations. It depends which one you prefer.”",
+          "Mahina moved her eye slightly away from the eyepiece.",
+          "“What are they?”"
         ]
       }
     },
@@ -152,7 +188,7 @@
           "“原来亲眼这样看月亮，是这种感觉。我以前只在书上和屏幕上见过它，总觉得它只是远远挂在天上的一小块白。现在才发现，它比我想象里更大，也更亮。”"
         ],
         "vi": [
-          "“Cách thứ nhất,” Cậu xoay xoay cây bút trong tay trên mặt bàn, chậm rãi nói,",
+          "“Cách thứ nhất,” cậu xoay cây bút một vòng trên mặt bàn, chậm rãi nói:",
           "“Khi mặt trăng mới hình thành, chuyển động quay quanh quỹ đạo và tự quay vốn không đồng bộ. Nhưng trải qua khoảng thời gian đằng đẵng, Trái Đất đã tác dụng lực thủy triều lên nó, dần dần triệt tiêu đi độ chênh lệch của chuyển động tự quay, cuối cùng khóa chặt nó lại. Trạng thái này ngày nay chúng ta gọi là khóa thủy triều.”",
           "Nguyệt Nha Nhi gật đầu, như đã hiểu ra, thuận miệng hỏi thêm một câu:",
           "“Thế còn cách thứ hai?”",
@@ -161,6 +197,17 @@
           "Nguyệt Nha Nhi sững lại, lập tức hiểu ra ý vị sâu xa ẩn giấu bên trong câu nói.",
           "Cô không tiếp lời câu nói đó, chỉ quay lại nhìn vầng trăng kia thêm một lúc, hồi lâu sau mới khẽ thốt lên:",
           "“Hóa ra tận mắt ngắm nhìn mặt trăng thế này lại có cảm giác như vậy. Trước đây tôi chỉ thấy nó trong sách vở và trên màn hình, cứ ngỡ nó chỉ là một mảng trắng nhỏ xíu treo tít tắp trên trời cao. Bây giờ mới nhận ra, nó lớn hơn tôi tưởng tượng nhiều, và cũng sáng hơn nhiều.”"
+        ],
+        "en": [
+          "“The first,” he said slowly, twirling the pen in his hand once on the desk,",
+          "“is that when the Moon first formed, its orbit and rotation were not synchronized. But over a very long time, Earth exerted tidal forces on it, gradually wearing away the difference in its rotation, until it was finally locked. We call that state tidal locking.”",
+          "Mahina nodded, as if she understood, and naturally asked another question:",
+          "“And the other one?”",
+          "Suvan paused before saying lightly:",
+          "“The second is much simpler.” Suvan’s gaze fell on her white bass. “Because the Moon doesn’t want anyone to see her other side.”",
+          "Mahina froze for a moment, then quickly understood the meaning beneath his words.",
+          "She did not answer. She only looked at the moon again for a while. After a long time, she said softly:",
+          "“So this is what it feels like to see the moon with your own eyes. I had only seen it in books and on screens before. I always thought it was just a small white patch hanging far away in the sky. Now I realize it is larger than I imagined, and brighter too.”"
         ]
       }
     },
@@ -199,13 +246,31 @@
           "“Ánh sáng phải đi mất tám phút rưỡi.”",
           "“Tám phút rưỡi? Nghe qua thì đâu có xa lắm.”",
           "Hi Dương không đáp lời.",
-          "Khoảnh khắc ấy, Nguyệt Nha Nhi cảm thấy dường như cậu muốn nói điều gì đó, nhưng cuối cùng vẫn không nói ra miệng. Cô cũng không gặng hỏi tiếp, chỉ đưa mắt nhìn lại vầng trăng. Gió đêm len qua khe cửa sổ thổi vào chầm chậm, lay động tấm rèm vải màu xanh nhạt khẽ lay.",
+          "Khoảnh khắc ấy, Nguyệt Nha Nhi cảm thấy dường như cậu muốn nói điều gì đó, nhưng cuối cùng vẫn không nói ra miệng. Cô cũng không gặng hỏi tiếp, chỉ đưa mắt nhìn lại vầng trăng. Gió đêm len qua khe cửa sổ thổi vào chầm chậm, thổi tấm rèm vải màu lam nhạt khẽ lay động.",
           "Yên lặng một hồi, cô bỗng nhiên lại hỏi:",
           "“Tại sao hễ cứ nhắc đến khoảng cách, người ta lại luôn dùng ánh sáng để tính toán?”",
-          "“Bởi vì tốc độ ánh sáng là quy luật tầng sâu nhất của vũ trụ này.” Cậu nói, “Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần cậu còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”",
+          "“Bởi vì tốc độ ánh sáng là quy luật tầng sâu nhất của vũ trụ này.” cậu nói, “Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần cậu còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”",
           "“Ngoài nón ánh sáng?”",
-          "Nguyệt Nha Nhi vừa nghe thấy ba chữ “ngoài nón ánh sáng”, cả người liền lập tức cảnh giác lên.",
+          "Nguyệt Nha Nhi vừa nghe thấy cụm từ “ngoài nón ánh sáng”, cả người liền lập tức cảnh giác.",
           "“Trương Lương ngày hôm đó từng nói, chúng ta đang ở ngoài nón ánh sáng.” Cô nhìn cậu, “Rốt cuộc câu đó có ý nghĩa gì? Thế nào gọi là nón ánh sáng? Ngoài nón ánh sáng lại là nơi chốn thế nào?”"
+        ],
+        "en": [
+          "She paused, then added in an even lighter voice:",
+          "“But this light isn’t really its own, is it? It’s sunlight.”",
+          "Suvan nodded gently.",
+          "“Then how far is the Sun from the Moon?” Mahina suddenly asked, as if thinking of something.",
+          "Suvan sat in the old chair, his expression still calm, though something deeper seemed to settle inside that calm.",
+          "After a moment, he said in a low voice:",
+          "“Light takes eight and a half minutes.”",
+          "“Eight and a half minutes? That doesn’t sound very far.”",
+          "Suvan did not answer.",
+          "In that instant, Mahina felt as if he wanted to say something, but in the end he did not. She did not press him either. She only lowered her gaze back to the moon. The night wind leaked slowly through the gap in the window, stirring the pale blue curtain ever so slightly.",
+          "After a while of silence, she suddenly asked again:",
+          "“Why do people always use light to measure distance?”",
+          "“Because the speed of light is one of the most fundamental laws of this universe,” he said. “The speed of light is the limit for all ordered information. As long as you remain inside that law, nothing can truly cross it and arrive beyond the light cone.”",
+          "“Beyond the Light Cone?”",
+          "When Mahina heard the phrase “beyond the light cone,” her whole body grew alert.",
+          "“Zhang Liang said that day that we were beyond the light cone.” She looked at him. “What does that mean? What is a light cone? What kind of place is beyond it?”"
         ]
       }
     },
@@ -223,6 +288,10 @@
         "vi": [
           "“Lại đây, tôi giải thích cho cậu.”",
           "Hi Dương đã đứng dậy, cầm lấy cây bút trên bàn, bước tới trước khung cửa sổ sát đất, giơ tay vẽ một đường nằm ngang lên mặt kính, rồi lại vẽ thêm một đường thẳng đứng. Đầu bút miết qua mặt kính, phát ra tiếng ma sát thật khẽ."
+        ],
+        "en": [
+          "“Come here. I’ll explain.”",
+          "Suvan had already stood up. He picked up the pen from the desk, walked to the floor-to-ceiling window, and drew a horizontal line on the glass, then a vertical one. The pen tip scraped lightly across the surface."
         ]
       }
     },
@@ -243,7 +312,13 @@
           "Nguyệt Nha Nhi chẳng biết mò đâu ra một chiếc kính gọng tròn đeo lên mắt, ngồi lên chiếc ghế đẩu cao, ngẩng đầu nhìn cậu đầy vẻ nghiêm túc đứng đắn:",
           "“Vậy thầy Hi Dương, bắt đầu tiết học vật lý của thầy đi nào.”",
           "Hi Dương bị lời trêu chọc của cô làm cho có chút lúng túng luống cuống, chỉ đành quay đầu lại bấm bụng tiếp tục vẽ hai trục tọa độ kia lên mặt kính.",
-          "“Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ——chính là hiện tại.”"
+          "“Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ — chính là hiện tại.”"
+        ],
+        "en": [
+          "From somewhere, Mahina produced a pair of round-framed glasses and put them on. Sitting on the high stool, she looked up at him with mock seriousness:",
+          "“Then, Teacher Suvan, please begin your physics lesson.”",
+          "Suvan was flustered enough by her teasing that he could only turn back and continue drawing the two axes on the glass.",
+          "“This horizontal axis represents time. To the right is the future, to the left is the past. The origin is now.”"
         ]
       }
     },
@@ -263,8 +338,14 @@
         "vi": [
           "Nguyệt Nha Nhi đẩy đẩy gọng kính, nghiêm túc gật đầu:",
           "“Hiểu rồi. Hiện tại, gốc tọa độ.”",
-          "“Trục tung cùng một trục khác mà hiện tại cậu chưa nhìn thấy, cùng nhau tạo thành không gian, tức là khoảng cách. Hệ trục tọa độ này, chính là tọa độ thời - không.”",
-          "“Được.” Nguyệt Nha Nhi nói, “Tọa độ thời - không.”"
+          "“Trục tung cùng một trục khác mà hiện tại cậu chưa nhìn thấy, cùng nhau tạo thành không gian, tức là khoảng cách. Hệ trục tọa độ này, chính là tọa độ không-thời gian.”",
+          "“Được.” Nguyệt Nha Nhi nói, “Tọa độ không-thời gian.”"
+        ],
+        "en": [
+          "Mahina adjusted her glasses and nodded seriously.",
+          "“Understood. Now. The origin.”",
+          "“The vertical axis, together with another axis you cannot see right now, forms space, or distance. This coordinate system is a spacetime coordinate system.”",
+          "“Good,” Mahina said. “Spacetime coordinates.”"
         ]
       }
     },
@@ -282,10 +363,16 @@
           "“对。” 希扬说， “再把这个圆和原点连起来，你看它像什么？”"
         ],
         "vi": [
-          "“Giả sử vị trí thời - không lúc cậu sinh ra là gốc tọa độ.” Hi Dương tiếp tục dịch sang bên phải, chấm một điểm trên trục thời gian, “Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà cậu có thể chạm tới sau một trăm năm.”",
+          "“Giả sử vị trí không-thời gian lúc cậu sinh ra là gốc tọa độ.” Hi Dương tiếp tục dịch sang bên phải, chấm một điểm trên trục thời gian, “Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà cậu có thể chạm tới sau một trăm năm.”",
           "Nguyệt Nha Nhi rất nhanh đã hiểu ra vấn đề.",
           "“Bởi vì nhanh nhất cũng không thể vượt quá tốc độ ánh sáng, cho nên nếu là một trăm năm sau, trên lý thuyết xa nhất cũng chỉ có thể đến được nơi cách một trăm năm ánh sáng.”",
           "“Đúng vậy.” Hi Dương nói, “Nối hình tròn này lại với gốc tọa độ, cậu xem nó giống hình gì?”"
+        ],
+        "en": [
+          "“Suppose the spacetime position where you were born is the origin.” Suvan moved to the right and marked a point on the time axis. “And here is one hundred years later on the time axis. We’ll call it point A. Then, using point A as the center, draw a circle in the spatial plane with a radius of one hundred light-years. That circle is the theoretical boundary of where you can reach after one hundred years.”",
+          "Mahina understood quickly.",
+          "“Because nothing can move faster than light. So after one hundred years, the farthest you could theoretically reach would be one hundred light-years away.”",
+          "“Right,” Suvan said. “Now connect that circle back to the origin. What does it look like?”"
         ]
       }
     },
@@ -304,7 +391,12 @@
         "vi": [
           "Nguyệt Nha Nhi nheo mắt nhìn một hồi.",
           "“Một hình nón.”",
-          "“Đúng vậy.” Hi Dương nói, “Đây chính là nón ánh sáng thuộc về cậu. Mọi thông tin liên quan đến cậu đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá vận tốc ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của cậu, ảnh hưởng của cậu, những nơi cậu có thể đặt chân tới, những điều cậu có thể cho người khác biết——đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về cậu đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, cậu hoàn toàn không tồn tại.”"
+          "“Đúng vậy.” Hi Dương nói, “Đây chính là nón ánh sáng thuộc về cậu. Mọi thông tin liên quan đến cậu đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá tốc độ ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của cậu, ảnh hưởng của cậu, những nơi cậu có thể đặt chân tới, những điều cậu có thể cho người khác biết — đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về cậu đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, cậu hoàn toàn không tồn tại.”"
+        ],
+        "en": [
+          "Mahina narrowed her eyes and looked for a while.",
+          "“A cone.”",
+          "“Right,” Suvan said. “This is your light cone. All information about you can only exist within this range. Because ordered information can never exceed the speed of light, it can never break through the wall of this cone. Your existence, your influence, the places you can reach, the things you can make others know, all of it is confined within this range. For any point outside the light cone, information about you can never arrive. So from its perspective, you do not exist.”"
         ]
       }
     },
@@ -328,6 +420,13 @@
           "Hi Dương không lên tiếng.",
           "Cô chăm chú nhìn những ngón tay đang khẽ múa lượn của mình, tựa như nhìn thấy số phận đang chảy trôi qua từng kẽ tay, nhói buốt, lại lành lạnh tê dại.",
           "“Một chiếc lồng giam hình nón, nhốt cả cuộc đời chúng ta bên trong. Chúng ta dành trọn cả kiếp người, cũng vĩnh viễn không bao giờ bước ra được bên ngoài nó.”"
+        ],
+        "en": [
+          "Mahina stood up and reached forward, as if trying to touch the invisible wall of the light cone.",
+          "“A prison,” she said softly.",
+          "Suvan said nothing.",
+          "She stared at her own gently moving fingers, as if seeing fate flowing between them, sharp and faintly cold.",
+          "“A cone-shaped prison, locking our entire lives inside it. No matter how long we live, we can never reach the outside.”"
         ]
       }
     },
@@ -349,10 +448,18 @@
         "vi": [
           "Bên ngoài cửa sổ sát đất, ánh trăng lạnh lẽo rọi lên mặt kính, những đường nét và con chữ vừa mới viết lên được ánh trăng soi rọi khẽ phát sáng, bóng hình nghiêng nghiêng đổ xuống, phủ lên người cả hai, tựa như một trật tự vô thanh đang giáng xuống trần gian.",
           "Một lúc sau, cô như chợt ngộ ra điều gì, ngẩng đầu hỏi cậu:",
-          "“Nhưng vừa rồi cậu nói, giới hạn tốc độ của thông tin có trật tự là tốc độ ánh sáng. Vậy điều đó có nghĩa là, vẫn còn một thứ gọi là thông tin vô trật tự, có thể bứt phá khỏi vận tốc ánh sáng sao?”",
+          "“Nhưng vừa rồi cậu nói, giới hạn tốc độ của thông tin có trật tự là tốc độ ánh sáng. Vậy điều đó có nghĩa là, vẫn còn một thứ gọi là thông tin vô trật tự, có thể bứt phá khỏi tốc độ ánh sáng sao?”",
           "Hi Dương cuối cùng cũng mỉm cười. Quả nhiên, với sự nhạy bén của cô, rất nhanh đã nắm bắt được manh mối này.",
           "“Đúng vậy.” Cậu nói, “Thông tin vô trật tự.”",
           "Nguyệt Nha Nhi nhìn chằm chằm vào cậu, ánh sáng trong đôi mắt dần dần bừng sáng."
+        ],
+        "en": [
+          "Outside the floor-to-ceiling window, the moon’s cold light fell on the glass. The lines and words freshly written there glimmered faintly in the moonlight, their shadows slanting down over the two of them, like some silent order descending upon them.",
+          "After a while, as if suddenly catching hold of something, she looked up and asked him:",
+          "“But what you just said was that ordered information has the speed of light as its limit. Does that mean there is another kind of thing called unordered information that can break past light speed?”",
+          "Suvan finally smiled. As expected, with her sharpness, she had quickly caught that thread.",
+          "“Yes,” he said. “Unordered information.”",
+          "Mahina stared at him, the light in her eyes slowly brightening."
         ]
       }
     },
@@ -370,10 +477,16 @@
           "“对。” 希扬点头， “你可以先把它理解成一个最简单的量子纠缠模型。”"
         ],
         "vi": [
-          "“Trước tiên cậu có thể hiểu đơn giản thế này. Giả sử trong tay tôi có hai hạt cơ bản, chúng đều đang tự quay (spin), hơn nữa là xoay thuận và xoay nghịch hoàn toàn ngẫu nhiên, không có quy luật cố định nào. Sau đó thông qua một sự liên kết vật lý đặc biệt nào đó, chúng sẽ bước vào một trạng thái vô cùng kỳ lạ——bất kể cách nhau bao xa, biến đổi của chúng đều duy trì đồng bộ tức thời, một hạt xoay thế nào thì hạt kia cũng xoay y như vậy.”",
+          "“Trước tiên cậu có thể hiểu đơn giản thế này. Giả sử trong tay tôi có hai hạt cơ bản, chúng đều đang tự quay (spin), hơn nữa là xoay thuận và xoay nghịch hoàn toàn ngẫu nhiên, không có quy luật cố định nào. Sau đó thông qua một sự liên kết vật lý đặc biệt nào đó, chúng sẽ bước vào một trạng thái vô cùng kỳ lạ — bất kể cách nhau bao xa, biến đổi của chúng đều duy trì đồng bộ tức thời, một hạt xoay thế nào thì hạt kia cũng xoay y như vậy.”",
           "Nguyệt Nha Nhi rất nhanh đã tiếp lời:",
           "“Vướng víu lượng tử?”",
           "“Đúng.” Hi Dương gật đầu, “Cậu có thể hiểu nó như một mô hình vướng víu lượng tử đơn giản nhất.”"
+        ],
+        "en": [
+          "“You can understand it like this for now. Suppose I have two elementary particles in my hand. Both are spinning, randomly clockwise or counterclockwise, with no fixed pattern. After some kind of physical binding, they enter a very special state. No matter how far apart they are, their changes remain instantaneously synchronized. However one spins, the other spins the same way.”",
+          "Mahina caught on quickly:",
+          "“Quantum entanglement?”",
+          "“Yes.” Suvan nodded. “You can understand it first as the simplest model of quantum entanglement.”"
         ]
       }
     },
@@ -391,8 +504,13 @@
         ],
         "vi": [
           "Cậu chỉ về phía bên trái của trục thời gian, như thể đang chỉ về một nơi chốn vô cùng xa xôi.",
-          "“Bây giờ, tôi đưa một trong hai hạt đó tới một nơi rất xa, rất xa. Đưa tới nơi cách xa một trăm triệu năm ánh sáng, hoặc là——”",
+          "“Bây giờ, tôi đưa một trong hai hạt đó tới một nơi rất xa, rất xa. Đưa tới nơi cách xa một trăm triệu năm ánh sáng, hoặc là —”",
           "Cậu khựng lại một nhịp."
+        ],
+        "en": [
+          "He pointed toward the left side of the time axis, as if pointing toward some extremely distant place.",
+          "“Now I send one of the particles somewhere very, very far away. A hundred million light-years away, or—”",
+          "He paused."
         ]
       }
     },
@@ -411,7 +529,12 @@
         "vi": [
           "“Đưa về hai nghìn năm trước, vào tận tay Trương Lương.”",
           "Ánh mắt Nguyệt Nha Nhi khẽ thắt lại.",
-          "“Hai vị trí này, bất kể là trên phương diện không gian hay thời gian, đối với chúng ta hiện tại, đều là ngoài nón ánh sáng."
+          "“Hai vị trí này, bất kể là trên phương diện không gian hay thời gian, đối với chúng ta hiện tại, đều là ngoài nón ánh sáng.”"
+        ],
+        "en": [
+          "“To Zhang Liang’s hand, two thousand years ago.”",
+          "Mahina’s gaze tightened slightly.",
+          "“Both of these positions, whether in space or in time, are beyond the light cone for us now."
         ]
       }
     },
@@ -428,9 +551,14 @@
           "“对。” 希扬说， “这条信息已经越过了光速，到达了光锥之外。”"
         ],
         "vi": [
-          "Thế nhưng nếu hai hạt này vẫn duy trì trạng thái vướng víu, khi Trương Lương nhìn thấy hạt trong tay mình xuất hiện chuỗi xoay thuận, xoay nghịch, xoay thuận, thì ông ấy sẽ biết hạt trong tay tôi, ngay vào khoảnh khắc này cũng xuất hiện một chuỗi y hệt như thế.”",
+          "“Thế nhưng nếu hai hạt này vẫn duy trì trạng thái vướng víu, khi Trương Lương nhìn thấy hạt trong tay mình xuất hiện chuỗi xoay thuận, xoay nghịch, xoay thuận, thì ông ấy sẽ biết hạt trong tay tôi, ngay vào khoảnh khắc này cũng xuất hiện một chuỗi y hệt như thế.”",
           "“Nói cách khác,” Nguyệt Nha Nhi khẽ tiếp lời, “thông tin này đã truyền tới hai nghìn năm trước.”",
           "“Đúng vậy.” Hi Dương nói, “Thông tin này đã vượt qua tốc độ ánh sáng, chạm tới ngoài nón ánh sáng.”"
+        ],
+        "en": [
+          "And if these two particles remain entangled, then when Zhang Liang sees the particle in his hand produce a spin sequence of clockwise, counterclockwise, clockwise, he will know that the one in my hand has produced the same sequence at this very moment.”",
+          "“In other words,” Mahina said softly, “this information reached two thousand years into the past.”",
+          "“Yes,” Suvan said. “This information has already crossed the speed of light and arrived beyond the light cone.”"
         ]
       }
     },
@@ -457,13 +585,25 @@
           "Nguyệt Nha Nhi nhíu mày:",
           "“Tôi chỉ từng nghe nói đến vướng víu lượng tử trong không gian, chiều thời gian cũng có thể vướng víu được sao?”",
           "“Đúng. Dựa vào thương số vướng víu trên bình diện toán học là có thể suy ra được, trên trục thời gian cũng tồn tại hiện tượng vướng víu.”",
-          "“Vậy chẳng phải có nghĩa là, trên lý thuyết dựa vào vướng víu lượng tử, chúng ta có thể liên lạc thời gian thực với nơi cách xa mấy năm ánh sáng, thậm chí truyền tải thông tin xuyên việt thời không?”",
+          "“Vậy chẳng phải có nghĩa là, trên lý thuyết dựa vào vướng víu lượng tử, chúng ta có thể liên lạc thời gian thực với nơi cách xa mấy năm ánh sáng, thậm chí truyền tải thông tin vượt qua không-thời gian?”",
           "Hi Dương lắc đầu.",
           "“Không thể.”",
           "“Tại sao?”",
           "“Ác quỷ nằm ở chính chỗ này. Bởi vì đó là một thông tin vô trật tự.” Hi Dương nói, “Tuy rằng nó đồng bộ, nhưng bản thân nó lại là ngẫu nhiên. Cả cậu lẫn Trương Lương đều không thể quyết định lần tiếp theo nó sẽ xoay thuận hay xoay nghịch. Chúng ta chỉ có thể nhìn thấy điều gì đã xảy ra, chứ không thể kiểm soát được điều gì sẽ xảy ra.”",
           "Nguyệt Nha Nhi suy nghĩ một lát, lại gặng hỏi:",
           "“Nếu như có một loại công nghệ có thể kiểm soát chiều quay của nó thì sao?”"
+        ],
+        "en": [
+          "Mahina frowned.",
+          "“I’ve only heard of quantum entanglement across space. Can it happen across time too?”",
+          "“Yes. At the mathematical level, the entanglement quotient can be used to infer that entanglement also exists along the time axis.”",
+          "“So does that mean, in theory, by relying on quantum entanglement, we could communicate in real time with places several light-years away, even transmit information beyond spacetime?”",
+          "Suvan shook his head.",
+          "“No.”",
+          "“Why?”",
+          "“That is the catch. Because it is unordered information,” Suvan said. “It is synchronized, but it is random in itself. Neither you nor Zhang Liang can decide whether the next spin will be clockwise or counterclockwise. We can only see what happens. We cannot control what happens.”",
+          "Mahina thought for a moment, then asked again:",
+          "“What if there were a technology that could control its spin?”"
         ]
       }
     },
@@ -491,7 +631,7 @@
         ],
         "vi": [
           "Giọng của Hi Dương chậm lại.",
-          "“Nếu như bây giờ cậu vươn tay tóm lấy hạt này, cưỡng ép nó xoay theo cách cậu mong muốn. Nghịch, thuận, nghịch, nghịch——khắc một chuỗi có ý nghĩa vào bên trong, mượn nó để nói với Trương Lương: Tần Vương ngồi ở xe sau.”",
+          "“Nếu như bây giờ cậu vươn tay tóm lấy hạt này, cưỡng ép nó xoay theo cách cậu mong muốn. Nghịch, thuận, nghịch, nghịch — khắc một chuỗi có ý nghĩa vào bên trong, mượn nó để nói với Trương Lương: Tần Vương ngồi ở xe sau.”",
           "Hơi thở của Nguyệt Nha Nhi khẽ nghẹn lại.",
           "“Thế thì sẽ xảy ra chuyện gì?”",
           "Hi Dương dừng đầu bút lại giữa hai điểm đó, khẽ gạch một đường, tựa như cắt đứt một sợi dây vốn dĩ vô hình.",
@@ -502,7 +642,22 @@
           "“Cậu còn nhớ không, lần đầu tiên chúng ta gặp Công Tôn Ưởng, chúng ta bị dịch chuyển đi là vào lúc nào?”",
           "Nguyệt Nha Nhi theo lời cậu nhớ lại một hồi, chậm rãi nói:",
           "“Là vào lúc tôi gọi ông ấy là Thương Ưởng.”",
-          "“Đúng vậy.” Hi Dương nói, “Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong đất ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của cậu, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”"
+          "“Đúng vậy.” Hi Dương nói, “Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong ấp ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của cậu, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”"
+        ],
+        "en": [
+          "Suvan’s voice slowed.",
+          "“If you reached out now and seized this particle, forcing it to spin the way you wanted. Counterclockwise, clockwise, counterclockwise, counterclockwise. If you carved a meaningful sequence into it and used it to tell Zhang Liang: the King of Qin is in the rear carriage.”",
+          "Mahina’s breath caught softly.",
+          "“What would happen?”",
+          "Suvan stopped the pen tip between those two points and drew a light stroke, as if cutting an invisible thread.",
+          "“Then this information would no longer be unordered. And once it becomes ordered information and is observed beyond the light cone, the entanglement collapses. The connection between the two particles breaks at once, and synchronization can no longer be maintained.”",
+          "“So this information can never reach Zhang Liang’s hand.”",
+          "“Never.”",
+          "Suvan paused, as if deliberately leaving her some time to think.",
+          "“Do you remember when we were transported away the first time we met Gongsun Yang?”",
+          "Mahina followed his words back through her memory, then slowly said:",
+          "“It was when I called him Shang Yang.”",
+          "“Right,” Suvan said. “Because at that time, he was not Shang Yang yet. He was only Gongsun Yang. Only later, after his reforms succeeded and he was enfeoffed in the land of Shang, did he receive the name ‘Shang Yang.’ That sentence of yours was ordered information from later generations. It was no longer ordinary conversation. It was changing his understanding of his own fate. Once information like that is spoken, the passage immediately cuts off.”"
         ]
       }
     },
@@ -525,13 +680,23 @@
         ],
         "vi": [
           "Cô chỉ lặng nhìn những đường nét trên mặt kính, cảm thấy sau lưng từ từ dâng lên một luồng ớn lạnh. Tựa như rất nhiều mảnh vụn vốn dĩ tản mác, cho đến tận giây phút này, cuối cùng mới khớp chặt vào nhau.",
-          "“Hèn chi lúc đó tôi muốn nói cho Trương Lương biết Tần Vương ngồi ở xe nào, cậu liền lập tức ngắt lời tôi. Cậu không phải sợ tôi làm thay đổi lịch sử, mà là——”",
+          "“Hèn chi lúc đó tôi muốn nói cho Trương Lương biết Tần Vương ngồi ở xe nào, cậu liền lập tức ngắt lời tôi. Cậu không phải sợ tôi làm thay đổi lịch sử, mà là —”",
           "Đột nhiên, Nguyệt Nha Nhi như sực nhớ ra điều gì, cả người bật nảy dậy.",
-          "“Hèn chi……”",
+          "“Hèn chi...”",
           "Hi Dương ngước mắt lên.",
           "“Sao thế?”",
           "Nguyệt Nha Nhi nhìn cậu, vẻ mặt từng chút từng chút trở nên phức tạp.",
-          "“Hèn chi…… Hán Quang Vũ Đế——”"
+          "“Hèn chi... Hán Quang Vũ Đế —”"
+        ],
+        "en": [
+          "She only looked at the lines on the window, feeling a chill slowly rise along her back. It was as if many scattered fragments had finally locked together at that moment.",
+          "“No wonder, when I wanted to tell Zhang Liang which carriage the King of Qin was in, you stopped me at once. You weren’t afraid I would change history. You were—”",
+          "Suddenly, as if remembering something, Mahina jolted upright.",
+          "“No wonder...”",
+          "Suvan raised his eyes.",
+          "“What?”",
+          "Mahina looked at him, her expression growing complicated little by little.",
+          "“No wonder... Emperor Guangwu of Han—”"
         ]
       }
     },
@@ -557,12 +722,23 @@
           "Hi Dương ngẩn người ra một thoáng.",
           "“Hán Quang Vũ Đế?”",
           "Nguyệt Nha Nhi không giải thích ngay, chỉ nhíu chặt mày, tựa như đang chắp vá lại trong đầu một đoạn ký ức rất xưa cũ, rất xa xôi, vốn dĩ bấy lâu nay vẫn bị cô coi là ảo giác.",
-          "“Trước đây…… dường như tôi cũng từng gặp một lần.”",
+          "“Trước đây... dường như tôi cũng từng gặp một lần.”",
           "Nét mặt Hi Dương trở nên nghiêm trọng hiếm thấy.",
           "“Vào khi nào?”",
           "“Ở Tây Tạng.” Nguyệt Nha Nhi trầm giọng nói, “Lần đó tôi đi đuổi theo Vân Trùng Bàn Cổ.”",
           "Cô ngập ngừng, như đang hồi tưởng lại bầu không khí và ngọn gió nơi vùng cao nguyên ấy.",
           "“Lúc đó tôi vẫn luôn nghĩ là do say độ cao, hoặc do thiếu oxy, cứ ngỡ mình chỉ vừa trải qua một giấc mơ rất dài và kỳ quái.”"
+        ],
+        "en": [
+          "Suvan froze for a moment.",
+          "“Emperor Guangwu of Han?”",
+          "Mahina did not explain at once. She only frowned, as if piecing together an old and distant memory she had always taken for a hallucination.",
+          "“I think... I may have encountered it once before.”",
+          "Suvan’s expression turned unusually grave.",
+          "“When?”",
+          "“In Tibet,” Mahina said quietly. “That time I went chasing after the Pangu CloudInsect.”",
+          "She paused, as if recalling the air and wind of the plateau.",
+          "“At the time, I always thought it was altitude sickness, or lack of oxygen. I thought I had only had a long, strange dream.”"
         ]
       }
     },
@@ -588,6 +764,14 @@
           "Vầng trăng ngoài cửa sổ vẫn treo lơ lửng nơi đó, tĩnh mịch và nhợt nhạt. Cô cúi đầu, dường như cuối cùng cũng chạm tới cái tên đó từ nơi sâu thẳm của ký ức.",
           "“Hạng Vũ.”",
           "Cô nói xong liền ngước mắt lên nhìn Hi Dương, ánh mắt sâu thẳm, tựa như vẫn còn đang nén lại một cái tên khác chưa kịp nói ra miệng."
+        ],
+        "en": [
+          "Suvan’s hand froze in midair, his gaze fixed tightly on her face.",
+          "“Who did you see?”",
+          "Mahina was silent for a while.",
+          "Outside the window, the moon still hung there, quiet and pale. She lowered her head, as if finally touching that name from the depths of memory.",
+          "“Xiang Yu.”",
+          "When she finished speaking, she raised her eyes to Suvan. Her gaze was deep, as if it still held another name she had not said aloud."
         ]
       }
     }

@@ -5,7 +5,7 @@ ZH: 光线从落地窗外倾斜而入，在地板上切割出一格一格静默�
 VI: Ánh nắng từ khung cửa kính sát sàn nghiêng nghiêng rọi vào phòng, cắt mặt sàn thành từng ô sáng tối trầm mặc.
 
 ZH: 月牙儿坐在靠窗的小床上，手里的旧书翻到中页，指尖还留着书页泛黄的灰纹。参宿四蜷在她身后，尾巴轻轻摆动，像也在听她心里的声音。
-VI: Nguyệt Nha Nhi ngồi trên chiếc giường nhỏ cạnh cửa sổ, cuốn sách cũ trên tay mở đến giữa trang, đầu ngón tay còn vương lại vệt bụi ố vàng của giấy. Chú mèo Sâm Túc Tứ cuộn tròn sau lưng cô, chiếc đuôi khẽ phe phẩy, như thể cũng đang lắng nghe những tâm sự chưa thành lời trong lòng cô.
+VI: Nguyệt Nha Nhi ngồi trên chiếc giường nhỏ cạnh cửa sổ, cuốn sách cũ trên tay mở đến giữa trang, đầu ngón tay còn vương lại vệt bụi ố vàng của giấy. Chú mèo Sâm Tú Tứ cuộn tròn sau lưng cô, chiếc đuôi khẽ phe phẩy, như thể cũng đang lắng nghe những tâm sự chưa thành lời trong lòng cô.
 
 ZH: 另一侧，希扬独坐在阶梯上，身影被阳光拉得很长。玻璃上的公式密密麻麻，像一面悄无声息的星图。他神情专注，嘴唇微动，低声背诵着什么。
 VI: Ở phía bên kia, Hi Dương ngồi một mình trên bậc thềm, bóng cậu bị vệt nắng kéo dài trên mặt đất. Trên ô kính chằng chịt những công thức toán học dày đặc, tựa như một tấm bản đồ sao tĩnh lặng khôn cùng. Cậu tập trung cao độ, bờ môi khẽ mấp máy, lẩm nhẩm học thuộc điều gì đó.
@@ -26,10 +26,10 @@ ZH: “没什么……在背课文。”
 VI: “Không có gì... đang ôn lại bài học thôi.”
 
 ZH: “哦？那你告诉我——哪本高中课本里有《洛神赋》？”
-VI: “Ồ? Thế cậu nói cho tôi biết xem — cuốn sách giáo khoa cấp ba nào có dạy bài 'Lạc Thần Phú' thế hả?”
+VI: “Ồ? Thế cậu nói cho tôi biết xem — cuốn sách giáo khoa cấp ba nào có dạy bài ‘Lạc Thần Phú’ thế hả?”
 
 ZH: 他脸上微红，轻咳一声，低头继续在玻璃上演算。阳光斜照在他耳后，露出一瞬被人看穿后的局促。
-VI: Mặt cậu hơi ửng đỏ, khẽ hắng giọng một tiếng, rồi lại cúi đầu tiếp tục hí hoáy tính toán trên mặt kính. Ánh nắng chiều xiên khoai chiếu lên sau vành tai cậu, để lộ khoảnh khắc lúng túng ngượng ngùng khi vừa bị người ta nhìn thấu tâm can.
+VI: Mặt cậu hơi ửng đỏ, khẽ hắng giọng một tiếng, rồi lại cúi đầu tiếp tục hí hoáy tính toán trên mặt kính. Ánh nắng chiều chiếu xiên lên sau vành tai cậu, để lộ khoảnh khắc lúng túng ngượng ngùng khi vừa bị nhìn thấu.
 
 --- Panel 2 (2 texts) ---
 ZH: “周末你不出门，也不玩游戏，连手机都不碰。”
@@ -58,7 +58,7 @@ ZH: “简单讲，精密仪器基本全废了。”
 VI: “Nói đơn giản là, toàn bộ các thiết bị điện tử tinh vi coi như vứt xó hết rồi.”
 
 ZH: “但有一点是确定的：这些异常和我们离云虫的距离成正比——越靠近它，变量反而越小。”
-VI: “Nhưng có một điều có thể khẳng định chắc chắn: những biến số dị thường này tỷ lệ thuận với khoảng cách giữa chúng ta và Vân Trùng — càng tiến lại gần nó, sai số biến lượng trái lại càng thu nhỏ lại.”
+VI: “Nhưng có một điều có thể khẳng định chắc chắn: những biến số dị thường này tỷ lệ thuận với khoảng cách giữa chúng ta và Vân Trùng — càng tiến lại gần nó, biến số trái lại càng nhỏ đi.”
 
 --- Panel 4 (2 texts) ---
 ZH: “如果靠得足够近……那些异常变量，会不会就变得可以忽略？”
@@ -69,7 +69,7 @@ VI: Cô nghiêng đầu nhìn sang phía bên kia, qua khe hở giữa giá sác
 
 --- Panel 5 (1 texts) ---
 ZH: “是的。如果靠得足够近，这些变量在公式中可以被视作无穷小量而忽略。重新改装的简单电子仪器，也许就能再次运作。只是——”
-VI: “Đúng vậy. Nếu tiến lại đủ gần, những biến lượng ấy trong công thức hoàn toàn có thể coi là đại lượng vô cùng bé và có thể bỏ qua. Khi đó, các thiết bị điện tử cơ bản được cải tiến lại có lẽ sẽ có thể hoạt động trở lại. Chỉ là —”
+VI: “Đúng vậy. Nếu tiến lại đủ gần, những biến số ấy trong công thức hoàn toàn có thể coi là đại lượng vô cùng bé và có thể bỏ qua. Khi đó, các thiết bị điện tử cơ bản được cải tiến lại có lẽ sẽ có thể hoạt động trở lại. Chỉ là —”
 
 --- Panel 6 (1 texts) ---
 ZH: “走！”
@@ -84,23 +84,23 @@ VI: “Hả? Đi... đi đâu cơ?”
 
 --- Panel 8 (4 texts) ---
 ZH: “姐姐带你去看真正的云虫。”
-VI: “Bà chị đây dẫn cậu đi chiêm ngưỡng Vân Trùng thực sự!”
+VI: “Chị đây dẫn cậu đi xem Vân Trùng thực sự!”
 
 ZH: 她就那样站在那里，手里拎着头盔，赤脚踩在被杂物切碎的光斑上，像一只踩在光上的精灵。
-VI: Cô đứng sừng sững ở đó, tay xách chiếc mũ bảo hiểm còn lại, đôi chân trần giẫm lên những vệt nắng vụn vỡ rải rác trên sàn nhà, tựa như một tinh linh kiêu hãnh đang khiêu vũ trên muôn luồng ánh sáng.
+VI: Cô đứng sừng sững ở đó, tay xách chiếc mũ bảo hiểm còn lại, đôi chân trần giẫm lên những đốm nắng bị đồ đạc cắt vụn trên sàn, tựa như một tinh linh bước đi trên ánh sáng.
 
 ZH: 她一手拨开头发，同时朝他扬了扬下巴，眼神里带着不容拒绝的明亮。
 VI: Cô một tay hất nhẹ lọn tóc, đồng thời khẽ nhướng cằm về phía cậu, ánh mắt sáng rực đầy kiên định không cho phép từ chối.
 
 ZH: [蓝巴勒海峡｜临近云虫核心区域]
-VI: [Eo biển Rambler ｜ Tiếp giáp khu vực lõi của Vân Trùng]
+VI: [Eo biển Rambler | Tiếp giáp khu vực lõi của Vân Trùng]
 
 --- Panel 9 (0 texts) ---
 (No text)
 
 --- Panel 10 (6 texts) ---
 ZH: 摩托的引擎声在无人的公路上疾驰而过。月牙儿穿着深色外套，头盔下的发尾在风中飞舞，目光冷静专注，仿佛早已与那冰冷的机车合为一体。
-VI: Tiếng gầm rú của động cơ mô tô xé toạc màn đêm trên cung đường cao tốc ven biển vắng tanh không bóng người. Nguyệt Nha Nhi khoác chiếc áo khoác tối màu, những lọn tóc bay bay trong gió luồn ra dưới vành mũ bảo hiểm, ánh mắt cô điềm tĩnh và tập trung cao độ, dường như đã từ lâu hòa làm một thể với cỗ xe kim loại lạnh lẽo.
+VI: Tiếng gầm rú của động cơ mô tô lao vút qua con đường vắng tanh không bóng người. Nguyệt Nha Nhi khoác chiếc áo khoác tối màu, những lọn tóc bay bay trong gió luồn ra dưới vành mũ bảo hiểm, ánh mắt cô điềm tĩnh và tập trung cao độ, dường như đã từ lâu hòa làm một thể với cỗ xe kim loại lạnh lẽo.
 
 ZH: 希扬坐在后座，轻轻搭着她肩膀，脸埋得有些低——偶尔抬眼，望向前方云层深处，那道若隐若现、仿佛不是此世之物的庞然轮廓。
 VI: Hi Dương ngồi ở ghế sau, hai tay khẽ bám lấy vai cô, mặt hơi cúi thấp — thỉnh thoảng ngước mắt lên, nhìn về phía sâu thẳm trong tầng mây mù phía trước, nơi bóng hình đồ sộ khổng lồ kia đang lờ mờ ẩn hiện, tựa như một tạo vật chẳng hề thuộc về thế giới phàm trần này.
@@ -130,14 +130,14 @@ VI: “Yên tâm đi, bằng lái xe tôi thi được là bằng lái mô tô �
 
 --- Panel 13 (1 texts) ---
 ZH: 他低头盯着绑在小臂上的测试仪——几块简陋的电路板焊接而成，液晶屏上跳动着浅蓝色的读数。每一次数据更新，设备都会发出规律而细碎的“嘟——嘟——”声。那声音被内燃机的轰鸣包裹着，像是某种神秘生物在深海中的心跳。
-VI: Cậu cúi đầu nhìn chăm chú vào thiết bị đo lường buộc trên cẳng tay mình — chỉ là vài bảng mạch thô sơ được hàn nối tạm bợ, trên màn hình tinh thể lỏng nhảy múa những con số phát ra ánh sáng lam nhạt. Mỗi lần dữ liệu được cập nhật, thiết bị lại phát ra tiếng kêu 'tút... tút...' đều đặn và khe khẽ. Âm thanh ấy bị tiếng gầm của động cơ đốt trong nuốt trọn, tựa như nhịp đập con tim của một sinh vật huyền bí nào đó nơi đáy biển sâu.
+VI: Cậu cúi đầu nhìn chăm chú vào thiết bị đo lường buộc trên cẳng tay mình — chỉ là vài bảng mạch thô sơ được hàn nối tạm bợ, trên màn hình tinh thể lỏng nhảy múa những con số phát ra ánh sáng lam nhạt. Mỗi lần dữ liệu được cập nhật, thiết bị lại phát ra tiếng kêu “tút... tút...” đều đặn và khe khẽ. Âm thanh ấy bị tiếng gầm của động cơ đốt trong nuốt trọn, tựa như nhịp đập con tim của một sinh vật huyền bí nào đó nơi đáy biển sâu.
 
 --- Panel 14 (3 texts) ---
 ZH: “原来……这个世界，是这么美的啊。”
-VI: “Hóa ra…… thế giới này, lại có thể tráng lệ và đẹp đẽ đến nhường này.”
+VI: “Hóa ra... thế giới này, lại có thể tráng lệ và đẹp đẽ đến nhường này.”
 
 ZH: 月牙儿没有接话，只是轻轻松开油门。风声裹挟着那句低语，一同被甩进身后逐渐拉远的长桥。摩托如流星般飞驰而去，朝着那道高悬天际的身影——云虫的轮廓正缓缓显现，像是沉睡在天穹之上的巨神。
-VI: Nguyệt Nha Nhi không đáp lại, chỉ nhẹ nhàng nhả bớt tay ga. Tiếng gió cuốn lấy câu thì thầm khẽ khàng ấy, cùng nhau bị cuốn vào vùng hoang dã mênh mông phía sau lưng.
+VI: Nguyệt Nha Nhi không đáp lại, chỉ khẽ nhả tay ga. Tiếng gió cuốn theo câu thì thầm ấy, cùng bị bỏ lại phía sau cây cầu dài đang dần lùi xa. Chiếc mô tô lao đi như sao băng, hướng về bóng hình treo cao nơi chân trời — đường nét của Vân Trùng đang chầm chậm hiện rõ, tựa như một vị cự thần đang ngủ say trên vòm trời.
 
 ZH: 坐在后座的希扬，始终望着它。那句感慨像是压抑许久的喟叹。
 VI: Hi Dương ngồi ở phía sau, ánh mắt vẫn luôn đăm đăm nhìn nó. Lời cảm thán ấy tựa như một tiếng thở dài kìm nén bấy lâu nay.
@@ -190,7 +190,7 @@ ZH: “什么回信？”
 VI: “Hồi đáp từ cái gì cơ?”
 
 ZH: “我刚才测试的时候发出了一句‘你好’……现在收到了同一频段的回应——也是‘你好’。”
-VI: “Vừa rồi lúc thử máy tôi có phát đi một câu 'Xin chào'... Bây giờ tôi lại nhận được phản hồi trên đúng dải tần số ấy — cũng là 'Xin chào'.”
+VI: “Vừa rồi lúc thử máy tôi có phát đi một câu ‘Xin chào’... Bây giờ tôi lại nhận được phản hồi trên đúng dải tần số ấy — cũng là ‘Xin chào’.”
 
 ZH: “是不是被附近什么设备接收了，又自动反射回来？这附近……会不会还有别人？”
 VI: “Có khi nào là do thiết bị nào gần đây thu được rồi tự động phản xạ ngược lại không? Quanh đây... liệu có người nào khác không?”
@@ -212,7 +212,7 @@ ZH: 他迅速在身旁翻出那本笔记本，在纸上记下每一道二进制�
 VI: Cậu vội vã lôi cuốn sổ tay bên cạnh ra, nhanh chóng ghi lại nhịp điệu sáng tắt của từng chuỗi tín hiệu nhị phân trên trang giấy. Vừa viết, cậu vừa đối chiếu với bảng mã để giải mã, mỗi khi dịch xong một từ, ngón tay cậu lại khựng lại trong giây lát —
 
 ZH: ‘我’。‘是’。‘播……种……者’。
-VI: ‘TÔI’. ‘LÀ’. ‘KẺ... GIEO... MẦM...’.
+VI: ‘TÔI’. ‘LÀ’. ‘KẺ... GIEO... MẦM’.
 
 ZH: 当最后一个字落下，他的手微微一抖，笔尖差点划破纸页。
 VI: Khi nét bút viết xong từ cuối cùng, tay cậu run lên bần bật, đầu ngòi bút suýt chút nữa đâm rách toạc trang giấy.
@@ -238,5 +238,5 @@ ZH: 漩涡中央微微塌陷，像是在持续坍缩，时空在那一点悄然�
 VI: Tâm của xoáy lốc hơi trũng xuống, tựa như đang liên tục sụp đổ vào bên trong, không-thời gian tại điểm đó đang âm thầm bị kéo giãn, biến dạng, dường như sắp sửa bị xé toạc ra thành một vết nứt sâu thẳm.
 
 ZH: 月牙儿站在它面前，怔怔望着这奇异结构，眼中闪过惊惧与迷惑。她缓缓伸出手，指尖颤抖着，朝那片塌陷的空间伸去——
-VI: Nguyệt Nha Nhi đứng sững sờ trước mặt nó, ngơ ngác nhìn cấu trúc kỳ dị chưa từng thấy này, trong đáy mắt thoáng qua nỗi khiếp sợ xen lẫn hoang mang tột độ. Cô từ từ giơ tay ra, những đầu ngón tay run rẩy, chầm chậm vươn về phía khoảng không-thời gian đang sụp đổ ấy —
+VI: Nguyệt Nha Nhi đứng sững sờ trước mặt nó, ngơ ngác nhìn cấu trúc kỳ dị chưa từng thấy này, trong đáy mắt thoáng qua nỗi khiếp sợ xen lẫn hoang mang tột độ. Cô từ từ giơ tay ra, những đầu ngón tay run rẩy, chầm chậm vươn về phía khoảng không gian đang sụp đổ ấy —
 

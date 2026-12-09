@@ -26,7 +26,7 @@
 
 [Sách] Đế quốc La Mã
 
-[Sách] Bản phổ nhạc cho đàn vĩ cầm
+[Sách] Tập bản nhạc vĩ cầm
 
 [Sách] Lược sử văn minh thế giới
 
@@ -82,7 +82,7 @@ Cộc, cộc, cộc!
 
 ![Panel 11](./media/image11.jpg)
 
-“Cháu đừng có nói bừa! Vi phạm chỗ nào hả! Cái chòi đó bác dựng hơn mười năm nay rồi! Cháu cứ bảo họ đến kiểm tra đi, đến mà kiểm tra! Hừ hừ... Dù sao thì trước tối mai cháu bắt buộc phải dọn đi, nếu không bác sẽ cắt điện cắt nước đấy!”
+“Cháu đừng có nói bừa! Vi phạm chỗ nào hả! Cái mái che đó bác dựng hơn mười năm nay rồi! Cháu cứ bảo họ đến kiểm tra đi, đến mà kiểm tra! Hừ hừ... Dù sao thì trước tối mai cháu bắt buộc phải dọn đi, nếu không bác sẽ cắt điện cắt nước đấy!”
 
 
 
@@ -174,7 +174,7 @@ Cộc, cộc, cộc!
 
 “Dạ vâng, em không muốn đến những chỗ như thế nữa.”
 
-“Trời đất ơi cái con bé ngốc này, quán bar của người ta là đàng hoàng chính quy, anh Vương sống cũng rất có tình có nghĩa, bảo sẽ tăng thù lao thêm bao nhiêu là tiền, lại còn bố trí vệ sĩ riêng cho em nữa. Mấy lần trước em hát xong, bao nhiêu khách cứ nhớ mãi không quên, anh Vương đang đợi em quay lại để giữ khách cho quán đấy. Chị nói cho mà nghe, trời phú cho em chất giọng hay ngút ngàn, mặt mũi lại xinh xắn ưa nhìn thế kia, đúng là được tổ nghề đãi cơm, em đi hát một đêm bằng chị còng lưng cả tháng trời, ngữ thô kệch chỉ biết lao động chân tay như chị có nằm mơ cũng chẳng dám bì... Ơ kìa? Sao mặt mày lại trầy xước thế kia, đã bảo em đừng có chơi mấy cái môn thể thao nguy hiểm ấy nữa rồi cơ mà!”
+“Trời đất ơi cái con bé ngốc này, quán bar của người ta là đàng hoàng chính quy, anh Vương sống cũng rất có tình có nghĩa, bảo sẽ tăng thù lao thêm bao nhiêu là tiền, lại còn bố trí vệ sĩ riêng cho em nữa. Mấy lần trước em hát xong, bao nhiêu khách cứ nhớ mãi không quên, anh Vương đang đợi em quay lại để giữ khách cho quán đấy. Chị nói cho mà nghe, trời phú cho em chất giọng hay đến thế, mặt mũi lại xinh xắn ưa nhìn thế kia, đúng là được tổ nghề đãi cơm, em đi hát một đêm bằng chị còng lưng cả tháng trời, người chỉ biết làm việc tay chân nặng nhọc như chị có ghen tị cũng chẳng ghen tị nổi... Ơ kìa? Sao mặt mày lại trầy xước thế kia, đã bảo em đừng có chơi mấy cái môn thể thao nguy hiểm ấy nữa rồi cơ mà!”
 
 
 
@@ -236,7 +236,7 @@ Cộc, cộc, cộc!
 
 ![Panel 34](./media/image38.jpg)
 
-“Cậu có biết không, nhảy xuống biển là cách chết mất thể diện nhất đấy. Nước biển lạnh buốt thấu xương như dao cứa, cả quá trình đau đớn chẳng khác nào bị lăng trì. Đến khi thi thể bị sóng đánh dạt vào bờ thì đã trương phềnh to gấp đôi, con ngươi trôi mất tiêu rồi, ngay cả mẹ ruột cậu cũng chẳng nhận ra nổi đâu—”
+“Cậu có biết không, nhảy xuống biển là cách chết mất thể diện nhất đấy. Nước biển lạnh buốt thấu xương như dao cứa, cả quá trình đau đớn chẳng khác nào bị lăng trì. Đến khi thi thể bị sóng đánh dạt vào bờ thì đã trương phềnh to gấp đôi, con ngươi trôi mất tiêu rồi, ngay cả mẹ ruột cậu cũng chẳng nhận ra nổi đâu —”
 
 
 
@@ -260,13 +260,13 @@ Cộc, cộc, cộc!
 
 ![Panel 38](./media/image43.jpg)
 
-“Nguyệt Nha Nhi? Tên nghe đặc biệt thật đấy, tôi tên là Hi Dương. 'Hi' trong hy vọng, 'Dương' trong giương buồm ra khơi.”
+“Nguyệt Nha Nhi? Tên nghe đặc biệt thật đấy, tôi tên là Hi Dương. ‘Hi’ trong hy vọng, ‘Dương’ trong giương buồm ra khơi.”
 
-“Hi Dương? Phụt... ha ha ha, cái tên nghe cổ lỗ sĩ thế! Sao cậu không đặt tên là Tịch Dương Hồng (Nắng Chiều Rực Rỡ) luôn đi cho hợp cảnh! Cậu cũng từ tỉnh Đông Giang tới đây à? Thế thì chúng mình cũng coi như nửa người đồng hương rồi đấy.”
+“Hi Dương? Phụt... ha ha ha, cái tên nghe cổ lỗ sĩ thế! Sao cậu không đặt tên là Tịch Dương Hồng luôn đi cho hợp cảnh! Cậu cũng từ tỉnh Đông Giang tới đây à? Thế thì chúng mình cũng coi như nửa đồng hương rồi đấy.”
 
 “Ừ, quê tôi ở vùng nông thôn tỉnh Đông Giang, lên Sa Khê học cấp ba, năm nay là năm thứ ba rồi. Còn cậu?”
 
-“Lên đại học tôi mới tới đây, được hai năm rồi. Cậu học cấp hai đã một thân một mình lên thành phố học trường chuyên, giờ lại còn được tuyển thẳng vào Bắc Đại. Gia đình cậu chắc hẳn tự hào về cậu lắm nhỉ.”
+“Lên đại học tôi mới tới đây, được hai năm rồi. Cậu mới học cấp ba đã một thân một mình lên thành phố học trường chuyên, giờ lại còn được tuyển thẳng vào Bắc Đại. Gia đình cậu chắc hẳn tự hào về cậu lắm nhỉ.”
 
 “Cậu không hiểu đâu, kỳ vọng quá mức của người khác đôi khi chính là lưỡi dao đoạt mạng đấy.”
 
@@ -280,19 +280,19 @@ Cộc, cộc, cộc!
 
 “Nhóc con, đừng có hỏi nhiều chuyện người lớn.”
 
-U u u ——
+U u u —
 
-U u u ——
+U u u —
 
 
 
 ![Panel 39](./media/image44.jpg)
 
-“Nghe kìa, là tiếng trùng ngâm đấy.”
+“Nghe kìa, là tiếng trùng kêu đấy.”
 
-“Là tiếng trùng ngâm.”
+“Là tiếng trùng kêu.”
 
-“Nghe như tiếng trầm ngâm vậy.”
+“Nghe như tiếng rền trầm vậy.”
 
 “Là tiếng thở dài.”
 
@@ -306,11 +306,11 @@ U u u ——
 
 “Nó vừa tới là tôi cảm thấy cả thế giới này đều đảo lộn, loạn cào cào hết cả lên. Những sinh viên tài ba, các học giả, giáo sư kiệt xuất như các cậu đã nghiên cứu ra được tiến triển gì chưa? Cậu đang đo đạc những số liệu gì thế?”
 
-“Trường Vân Trùng đã làm nhân loại đau đầu bế tắc suốt hàng ngàn năm qua, đâu phải dễ dàng đạt được tiến triển. Năm ngoái, Giáo sư Vi bên Khoa Toán của Bắc Đại đã đưa ra một giả thuyết, cho rằng sự biến đổi của các hằng số vật lý trong trường Vân Trùng thay đổi tùy theo khoảng cách tính từ tâm Vân Trùng, thậm chí ông còn lập ra một biểu thức giải tích giữa hằng số dị biến và khoảng cách — tức là Phương trình trường Vân Trùng, gây chấn động cả giới học thuật. Hiện tại nhiều dữ liệu đo được khá khớp với phương trình này, nhưng vẫn còn rất nhiều điểm dị thường chưa thể giải thích nổi. Giáo sư Bạch, người hướng dẫn của tôi, đang dốc sức kiểm chứng phương trình trường Vân Trùng của 'Vi Thần', việc này đòi hỏi lượng dữ liệu khổng lồ. Chỗ tôi đang đo đạc chính là số liệu dị biến ở vùng rìa ngoài tiếp giáp ranh giới trường Vân Trùng. Đợi đến khi thực sự tiến sâu vào trong trường lực, các thiết bị điện tử đều tê liệt thì dữ liệu sẽ cực kỳ khó thu thập, tiến triển quả thực vô cùng mong manh.”
+“Trường Vân Trùng đã làm nhân loại đau đầu bế tắc suốt hàng ngàn năm qua, đâu phải dễ dàng đạt được tiến triển. Năm ngoái, Giáo sư Vi bên Khoa Toán của Bắc Đại đã đưa ra một giả thuyết, cho rằng sự biến đổi của các hằng số vật lý trong trường Vân Trùng thay đổi tùy theo khoảng cách tính từ tâm Vân Trùng, thậm chí ông còn lập ra một biểu thức giải tích giữa hằng số dị biến và khoảng cách — tức là Phương trình trường Vân Trùng, gây chấn động cả giới học thuật. Hiện tại nhiều dữ liệu đo được khá khớp với phương trình này, nhưng vẫn còn rất nhiều điểm dị thường chưa thể giải thích nổi. Giáo sư Bạch, người hướng dẫn của tôi, đang dốc sức kiểm chứng phương trình trường Vân Trùng của ‘Vi Thần’, việc này đòi hỏi lượng dữ liệu khổng lồ. Chỗ tôi đang đo đạc chính là số liệu dị biến ở vùng rìa ngoài tiếp giáp ranh giới trường Vân Trùng. Đợi đến khi thực sự tiến sâu vào trong trường Vân Trùng, các thiết bị điện tử đều tê liệt thì dữ liệu sẽ cực kỳ khó thu thập, tiến triển quả thực vô cùng mong manh.”
 
 “Nếu phương trình đó được chứng minh là đúng thật, thì sau đó sẽ ra sao?”
 
-“Thì cũng mới chỉ là bước đi đầu tiên trong cuộc trường chinh vạn dặm thôi, nhưng ít nhất chúng ta có thể dựa vào phương trình để tái thiết kế các loại thiết bị thí nghiệm, ứng dụng ở các cự ly khác nhau so với Vân Trùng, từng bước mở chiếc hộp Pandora này ra. Quan điểm chủ lưu trong giới khoa học cho rằng Vân Trùng không phải sinh vật sống, mà chỉ là một cỗ máy cơ khí. Nhưng nền văn minh tạo ra nó chắc chắn vượt xa nhân loại chúng ta hàng triệu bậc. Siêu dẫn nhiệt độ phòng, phản ứng nhiệt hạch có thể kiểm soát, sự hủy diệt vật chất tối, truyền năng lượng bằng sóng hấp dẫn... Tất cả đều được suy đoán là đang tồn tại bên trong Vân Trùng. Chỉ cần hé mở được một góc của tảng băng chìm ấy thôi, cũng đủ để đẩy nền văn minh nhân loại tiến lên một bước dài.”
+“Thì cũng mới chỉ là bước đi đầu tiên trong cuộc trường chinh vạn dặm thôi, nhưng ít nhất chúng ta có thể dựa vào phương trình để tái thiết kế các loại thiết bị thí nghiệm, ứng dụng ở các cự ly khác nhau so với Vân Trùng, từng bước mở chiếc hộp Pandora này ra. Quan điểm chủ lưu trong giới khoa học cho rằng Vân Trùng không phải sinh vật sống, mà chỉ là một cỗ máy cơ khí. Nhưng nền văn minh tạo ra nó chắc chắn vượt xa nhân loại chúng ta hàng triệu bậc. Siêu dẫn nhiệt độ phòng, phản ứng nhiệt hạch có thể kiểm soát, sự hủy vật chất tối, truyền năng lượng bằng sóng hấp dẫn... Tất cả đều được suy đoán là đang tồn tại bên trong Vân Trùng. Chỉ cần hé mở được một góc của tảng băng chìm ấy thôi, cũng đủ để đẩy nền văn minh nhân loại tiến lên một bước dài.”
 
 “Thế sao? Những kẻ đầu tiên nắm giữ được công nghệ đó liệu có chịu chia sẻ cho người khác không? Hay nó sẽ chỉ trở thành thứ vũ khí để một nhóm người đi bóc lột và đàn áp một nhóm người khác? Hi Dương, đã bao giờ cậu tự hỏi, sự phát triển của khoa học công nghệ hiện nay rốt cuộc đang khiến nhân loại trở nên văn minh hơn, hay ngày càng dã man hơn không?”
 
@@ -328,7 +328,7 @@ U u u ——
 
 “Thế cậu nghĩ lý do là vì sao?”
 
-“Có khi là do con người chúng ta tự mình đa tình thôi. Chúng ta chẳng thể nào hiểu nổi mục đích của Vân Trùng, cũng giống như lũ sâu bọ chẳng bao giờ hiểu được suy nghĩ của con người vậy.”
+“Có khi chỉ là con người chúng ta tự suy diễn mà thôi. Chúng ta chẳng thể nào hiểu nổi mục đích của Vân Trùng, cũng giống như lũ sâu bọ chẳng bao giờ hiểu được suy nghĩ của con người vậy.”
 
 “Có lẽ là thế thật. Vân Trùng đã tồn tại hàng vạn năm nay rồi, chúng ta mới chính là giống loài hạ đẳng đáng thương.”
 
@@ -352,7 +352,7 @@ U u u ——
 
 “Ừm.”
 
-“Thế thì tôi đoán, bài hát mà 'người cùng hội cùng thuyền' với tôi đang nghe lúc này, chắc chắn là bài từ thế kỷ trước rồi.”
+“Thế thì tôi đoán, bài hát mà ‘người cùng kiểu’ với tôi đang nghe lúc này, chắc chắn là bài từ thế kỷ trước rồi.”
 
 
 
@@ -384,7 +384,7 @@ U u u ——
 
 [Lời bài hát] Rồi trên bầu trời, từng tầng mây đen lại cuồn cuộn dâng trào...”
 
-—— Vương Phi, ca khúc "Ám Dũng" (1997)
+— Vương Phi, ca khúc “Ám Dũng” (1997)
 
 
 

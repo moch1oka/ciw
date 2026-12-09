@@ -6,7 +6,7 @@
 
 Ánh nắng từ khung cửa kính sát sàn nghiêng nghiêng rọi vào phòng, cắt mặt sàn thành từng ô sáng tối trầm mặc.
 
-Nguyệt Nha Nhi ngồi trên chiếc giường nhỏ cạnh cửa sổ, cuốn sách cũ trên tay mở đến giữa trang, đầu ngón tay còn vương lại vệt bụi ố vàng của giấy. Chú mèo Sâm Túc Tứ cuộn tròn sau lưng cô, chiếc đuôi khẽ phe phẩy, như thể cũng đang lắng nghe những tâm sự chưa thành lời trong lòng cô.
+Nguyệt Nha Nhi ngồi trên chiếc giường nhỏ cạnh cửa sổ, cuốn sách cũ trên tay mở đến giữa trang, đầu ngón tay còn vương lại vệt bụi ố vàng của giấy. Chú mèo Sâm Tú Tứ cuộn tròn sau lưng cô, chiếc đuôi khẽ phe phẩy, như thể cũng đang lắng nghe những tâm sự chưa thành lời trong lòng cô.
 
 Ở phía bên kia, Hi Dương ngồi một mình trên bậc thềm, bóng cậu bị vệt nắng kéo dài trên mặt đất. Trên ô kính chằng chịt những công thức toán học dày đặc, tựa như một tấm bản đồ sao tĩnh lặng khôn cùng. Cậu tập trung cao độ, bờ môi khẽ mấp máy, lẩm nhẩm học thuộc điều gì đó.
 
@@ -20,9 +20,9 @@ Một bên là dòng thủy triều trầm lắng, một bên là đốm lửa b
 
 “Không có gì... đang ôn lại bài học thôi.”
 
-“Ồ? Thế cậu nói cho tôi biết xem — cuốn sách giáo khoa cấp ba nào có dạy bài 'Lạc Thần Phú' thế hả?”
+“Ồ? Thế cậu nói cho tôi biết xem — cuốn sách giáo khoa cấp ba nào có dạy bài ‘Lạc Thần Phú’ thế hả?”
 
-Mặt cậu hơi ửng đỏ, khẽ hắng giọng một tiếng, rồi lại cúi đầu tiếp tục hí hoáy tính toán trên mặt kính. Ánh nắng chiều xiên khoai chiếu lên sau vành tai cậu, để lộ khoảnh khắc lúng túng ngượng ngùng khi vừa bị người ta nhìn thấu tâm can.
+Mặt cậu hơi ửng đỏ, khẽ hắng giọng một tiếng, rồi lại cúi đầu tiếp tục hí hoáy tính toán trên mặt kính. Ánh nắng chiều chiếu xiên lên sau vành tai cậu, để lộ khoảnh khắc lúng túng ngượng ngùng khi vừa bị nhìn thấu.
 
 
 
@@ -48,7 +48,7 @@ Mặt cậu hơi ửng đỏ, khẽ hắng giọng một tiếng, rồi lại c�
 
 “Nói đơn giản là, toàn bộ các thiết bị điện tử tinh vi coi như vứt xó hết rồi.”
 
-“Nhưng có một điều có thể khẳng định chắc chắn: những biến số dị thường này tỷ lệ thuận với khoảng cách giữa chúng ta và Vân Trùng — càng tiến lại gần nó, sai số biến lượng trái lại càng thu nhỏ lại.”
+“Nhưng có một điều có thể khẳng định chắc chắn: những biến số dị thường này tỷ lệ thuận với khoảng cách giữa chúng ta và Vân Trùng — càng tiến lại gần nó, biến số trái lại càng nhỏ đi.”
 
 
 
@@ -62,7 +62,7 @@ Cô nghiêng đầu nhìn sang phía bên kia, qua khe hở giữa giá sách v�
 
 ![Panel 5](./media/image5.jpg)
 
-“Đúng vậy. Nếu tiến lại đủ gần, những biến lượng ấy trong công thức hoàn toàn có thể coi là đại lượng vô cùng bé và có thể bỏ qua. Khi đó, các thiết bị điện tử cơ bản được cải tiến lại có lẽ sẽ có thể hoạt động trở lại. Chỉ là —”
+“Đúng vậy. Nếu tiến lại đủ gần, những biến số ấy trong công thức hoàn toàn có thể coi là đại lượng vô cùng bé và có thể bỏ qua. Khi đó, các thiết bị điện tử cơ bản được cải tiến lại có lẽ sẽ có thể hoạt động trở lại. Chỉ là —”
 
 
 
@@ -82,13 +82,13 @@ Lời còn chưa dứt, một chiếc mũ bảo hiểm đã bay vèo qua tấm r
 
 ![Panel 8](./media/image8.jpg)
 
-“Bà chị đây dẫn cậu đi chiêm ngưỡng Vân Trùng thực sự!”
+“Chị đây dẫn cậu đi xem Vân Trùng thực sự!”
 
-Cô đứng sừng sững ở đó, tay xách chiếc mũ bảo hiểm còn lại, đôi chân trần giẫm lên những vệt nắng vụn vỡ rải rác trên sàn nhà, tựa như một tinh linh kiêu hãnh đang khiêu vũ trên muôn luồng ánh sáng.
+Cô đứng sừng sững ở đó, tay xách chiếc mũ bảo hiểm còn lại, đôi chân trần giẫm lên những đốm nắng bị đồ đạc cắt vụn trên sàn, tựa như một tinh linh bước đi trên ánh sáng.
 
 Cô một tay hất nhẹ lọn tóc, đồng thời khẽ nhướng cằm về phía cậu, ánh mắt sáng rực đầy kiên định không cho phép từ chối.
 
-[Eo biển Rambler ｜ Tiếp giáp khu vực lõi của Vân Trùng]
+[Eo biển Rambler | Tiếp giáp khu vực lõi của Vân Trùng]
 
 
 
@@ -98,7 +98,7 @@ Cô một tay hất nhẹ lọn tóc, đồng thời khẽ nhướng cằm về 
 
 ![Panel 10](./media/image11.jpg)
 
-Tiếng gầm rú của động cơ mô tô xé toạc màn đêm trên cung đường cao tốc ven biển vắng tanh không bóng người. Nguyệt Nha Nhi khoác chiếc áo khoác tối màu, những lọn tóc bay bay trong gió luồn ra dưới vành mũ bảo hiểm, ánh mắt cô điềm tĩnh và tập trung cao độ, dường như đã từ lâu hòa làm một thể với cỗ xe kim loại lạnh lẽo.
+Tiếng gầm rú của động cơ mô tô lao vút qua con đường vắng tanh không bóng người. Nguyệt Nha Nhi khoác chiếc áo khoác tối màu, những lọn tóc bay bay trong gió luồn ra dưới vành mũ bảo hiểm, ánh mắt cô điềm tĩnh và tập trung cao độ, dường như đã từ lâu hòa làm một thể với cỗ xe kim loại lạnh lẽo.
 
 Hi Dương ngồi ở ghế sau, hai tay khẽ bám lấy vai cô, mặt hơi cúi thấp — thỉnh thoảng ngước mắt lên, nhìn về phía sâu thẳm trong tầng mây mù phía trước, nơi bóng hình đồ sộ khổng lồ kia đang lờ mờ ẩn hiện, tựa như một tạo vật chẳng hề thuộc về thế giới phàm trần này.
 
@@ -128,15 +128,15 @@ Cậu càng thêm bối rối ngượng ngùng, ấp úng dịch chuyển lại 
 
 ![Panel 13](./media/image14.jpg)
 
-Cậu cúi đầu nhìn chăm chú vào thiết bị đo lường buộc trên cẳng tay mình — chỉ là vài bảng mạch thô sơ được hàn nối tạm bợ, trên màn hình tinh thể lỏng nhảy múa những con số phát ra ánh sáng lam nhạt. Mỗi lần dữ liệu được cập nhật, thiết bị lại phát ra tiếng kêu 'tút... tút...' đều đặn và khe khẽ. Âm thanh ấy bị tiếng gầm của động cơ đốt trong nuốt trọn, tựa như nhịp đập con tim của một sinh vật huyền bí nào đó nơi đáy biển sâu.
+Cậu cúi đầu nhìn chăm chú vào thiết bị đo lường buộc trên cẳng tay mình — chỉ là vài bảng mạch thô sơ được hàn nối tạm bợ, trên màn hình tinh thể lỏng nhảy múa những con số phát ra ánh sáng lam nhạt. Mỗi lần dữ liệu được cập nhật, thiết bị lại phát ra tiếng kêu “tút... tút...” đều đặn và khe khẽ. Âm thanh ấy bị tiếng gầm của động cơ đốt trong nuốt trọn, tựa như nhịp đập con tim của một sinh vật huyền bí nào đó nơi đáy biển sâu.
 
 
 
 ![Panel 14](./media/image15.jpg)
 
-“Hóa ra…… thế giới này, lại có thể tráng lệ và đẹp đẽ đến nhường này.”
+“Hóa ra... thế giới này, lại có thể tráng lệ và đẹp đẽ đến nhường này.”
 
-Nguyệt Nha Nhi không đáp lại, chỉ nhẹ nhàng nhả bớt tay ga. Tiếng gió cuốn lấy câu thì thầm khẽ khàng ấy, cùng nhau bị cuốn vào vùng hoang dã mênh mông phía sau lưng.
+Nguyệt Nha Nhi không đáp lại, chỉ khẽ nhả tay ga. Tiếng gió cuốn theo câu thì thầm ấy, cùng bị bỏ lại phía sau cây cầu dài đang dần lùi xa. Chiếc mô tô lao đi như sao băng, hướng về bóng hình treo cao nơi chân trời — đường nét của Vân Trùng đang chầm chậm hiện rõ, tựa như một vị cự thần đang ngủ say trên vòm trời.
 
 Hi Dương ngồi ở phía sau, ánh mắt vẫn luôn đăm đăm nhìn nó. Lời cảm thán ấy tựa như một tiếng thở dài kìm nén bấy lâu nay.
 
@@ -192,7 +192,7 @@ Cậu cúi đầu chuẩn bị ghi chép số liệu, bỗng nhiên sắc mặt 
 
 “Hồi đáp từ cái gì cơ?”
 
-“Vừa rồi lúc thử máy tôi có phát đi một câu 'Xin chào'... Bây giờ tôi lại nhận được phản hồi trên đúng dải tần số ấy — cũng là 'Xin chào'.”
+“Vừa rồi lúc thử máy tôi có phát đi một câu ‘Xin chào’... Bây giờ tôi lại nhận được phản hồi trên đúng dải tần số ấy — cũng là ‘Xin chào’.”
 
 “Có khi nào là do thiết bị nào gần đây thu được rồi tự động phản xạ ngược lại không? Quanh đây... liệu có người nào khác không?”
 
@@ -210,7 +210,7 @@ Vài giây sau, đèn chỉ thị lại một lần nữa sáng lên, ngắn ng�
 
 Cậu vội vã lôi cuốn sổ tay bên cạnh ra, nhanh chóng ghi lại nhịp điệu sáng tắt của từng chuỗi tín hiệu nhị phân trên trang giấy. Vừa viết, cậu vừa đối chiếu với bảng mã để giải mã, mỗi khi dịch xong một từ, ngón tay cậu lại khựng lại trong giây lát —
 
-‘TÔI’. ‘LÀ’. ‘KẺ... GIEO... MẦM...’.
+‘TÔI’. ‘LÀ’. ‘KẺ... GIEO... MẦM’.
 
 Khi nét bút viết xong từ cuối cùng, tay cậu run lên bần bật, đầu ngòi bút suýt chút nữa đâm rách toạc trang giấy.
 
@@ -234,4 +234,4 @@ Một xoáy lốc ánh sáng phát quang đang lơ lửng cách mặt đất ch�
 
 Tâm của xoáy lốc hơi trũng xuống, tựa như đang liên tục sụp đổ vào bên trong, không-thời gian tại điểm đó đang âm thầm bị kéo giãn, biến dạng, dường như sắp sửa bị xé toạc ra thành một vết nứt sâu thẳm.
 
-Nguyệt Nha Nhi đứng sững sờ trước mặt nó, ngơ ngác nhìn cấu trúc kỳ dị chưa từng thấy này, trong đáy mắt thoáng qua nỗi khiếp sợ xen lẫn hoang mang tột độ. Cô từ từ giơ tay ra, những đầu ngón tay run rẩy, chầm chậm vươn về phía khoảng không-thời gian đang sụp đổ ấy —
+Nguyệt Nha Nhi đứng sững sờ trước mặt nó, ngơ ngác nhìn cấu trúc kỳ dị chưa từng thấy này, trong đáy mắt thoáng qua nỗi khiếp sợ xen lẫn hoang mang tột độ. Cô từ từ giơ tay ra, những đầu ngón tay run rẩy, chầm chậm vươn về phía khoảng không gian đang sụp đổ ấy —

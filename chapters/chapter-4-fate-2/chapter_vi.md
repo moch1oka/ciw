@@ -74,7 +74,7 @@ Nguyệt Nha Nhi hơi dời mắt khỏi thị kính một chút.
 
 ![Panel 7](./media/image5.jpg)
 
-“Cách thứ nhất,” Cậu xoay xoay cây bút trong tay trên mặt bàn, chậm rãi nói,
+“Cách thứ nhất,” cậu xoay cây bút một vòng trên mặt bàn, chậm rãi nói:
 
 “Khi mặt trăng mới hình thành, chuyển động quay quanh quỹ đạo và tự quay vốn không đồng bộ. Nhưng trải qua khoảng thời gian đằng đẵng, Trái Đất đã tác dụng lực thủy triều lên nó, dần dần triệt tiêu đi độ chênh lệch của chuyển động tự quay, cuối cùng khóa chặt nó lại. Trạng thái này ngày nay chúng ta gọi là khóa thủy triều.”
 
@@ -114,17 +114,17 @@ Một lúc sau, cậu mới trầm giọng nói:
 
 Hi Dương không đáp lời.
 
-Khoảnh khắc ấy, Nguyệt Nha Nhi cảm thấy dường như cậu muốn nói điều gì đó, nhưng cuối cùng vẫn không nói ra miệng. Cô cũng không gặng hỏi tiếp, chỉ đưa mắt nhìn lại vầng trăng. Gió đêm len qua khe cửa sổ thổi vào chầm chậm, lay động tấm rèm vải màu xanh nhạt khẽ lay.
+Khoảnh khắc ấy, Nguyệt Nha Nhi cảm thấy dường như cậu muốn nói điều gì đó, nhưng cuối cùng vẫn không nói ra miệng. Cô cũng không gặng hỏi tiếp, chỉ đưa mắt nhìn lại vầng trăng. Gió đêm len qua khe cửa sổ thổi vào chầm chậm, thổi tấm rèm vải màu lam nhạt khẽ lay động.
 
 Yên lặng một hồi, cô bỗng nhiên lại hỏi:
 
 “Tại sao hễ cứ nhắc đến khoảng cách, người ta lại luôn dùng ánh sáng để tính toán?”
 
-“Bởi vì tốc độ ánh sáng là quy luật tầng sâu nhất của vũ trụ này.” Cậu nói, “Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần cậu còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”
+“Bởi vì tốc độ ánh sáng là quy luật tầng sâu nhất của vũ trụ này.” cậu nói, “Tốc độ giới hạn của mọi thông tin có trật tự đều là tốc độ ánh sáng. Chỉ cần cậu còn ở trong phạm vi quy luật này, thì không có bất cứ thứ gì có thể thực sự vượt qua nó để đến ngoài nón ánh sáng.”
 
 “Ngoài nón ánh sáng?”
 
-Nguyệt Nha Nhi vừa nghe thấy ba chữ “ngoài nón ánh sáng”, cả người liền lập tức cảnh giác lên.
+Nguyệt Nha Nhi vừa nghe thấy cụm từ “ngoài nón ánh sáng”, cả người liền lập tức cảnh giác.
 
 “Trương Lương ngày hôm đó từng nói, chúng ta đang ở ngoài nón ánh sáng.” Cô nhìn cậu, “Rốt cuộc câu đó có ý nghĩa gì? Thế nào gọi là nón ánh sáng? Ngoài nón ánh sáng lại là nơi chốn thế nào?”
 
@@ -146,7 +146,7 @@ Nguyệt Nha Nhi chẳng biết mò đâu ra một chiếc kính gọng tròn đ
 
 Hi Dương bị lời trêu chọc của cô làm cho có chút lúng túng luống cuống, chỉ đành quay đầu lại bấm bụng tiếp tục vẽ hai trục tọa độ kia lên mặt kính.
 
-“Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ——chính là hiện tại.”
+“Trục hoành này đại diện cho thời gian. Sang phải là tương lai, sang trái là quá khứ. Gốc tọa độ — chính là hiện tại.”
 
 
 
@@ -156,15 +156,15 @@ Nguyệt Nha Nhi đẩy đẩy gọng kính, nghiêm túc gật đầu:
 
 “Hiểu rồi. Hiện tại, gốc tọa độ.”
 
-“Trục tung cùng một trục khác mà hiện tại cậu chưa nhìn thấy, cùng nhau tạo thành không gian, tức là khoảng cách. Hệ trục tọa độ này, chính là tọa độ thời - không.”
+“Trục tung cùng một trục khác mà hiện tại cậu chưa nhìn thấy, cùng nhau tạo thành không gian, tức là khoảng cách. Hệ trục tọa độ này, chính là tọa độ không-thời gian.”
 
-“Được.” Nguyệt Nha Nhi nói, “Tọa độ thời - không.”
+“Được.” Nguyệt Nha Nhi nói, “Tọa độ không-thời gian.”
 
 
 
 ![Panel 12](./media/image24.jpg)
 
-“Giả sử vị trí thời - không lúc cậu sinh ra là gốc tọa độ.” Hi Dương tiếp tục dịch sang bên phải, chấm một điểm trên trục thời gian, “Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà cậu có thể chạm tới sau một trăm năm.”
+“Giả sử vị trí không-thời gian lúc cậu sinh ra là gốc tọa độ.” Hi Dương tiếp tục dịch sang bên phải, chấm một điểm trên trục thời gian, “Còn đây, là thời điểm một trăm năm sau trên trục thời gian, chúng ta gọi nó là điểm A. Sau đó lấy điểm A này làm tâm, vẽ một hình tròn có bán kính một trăm năm ánh sáng trên mặt phẳng không gian. Hình tròn này, chính là ranh giới trên lý thuyết mà cậu có thể chạm tới sau một trăm năm.”
 
 Nguyệt Nha Nhi rất nhanh đã hiểu ra vấn đề.
 
@@ -182,7 +182,7 @@ Nguyệt Nha Nhi nheo mắt nhìn một hồi.
 
 “Một hình nón.”
 
-“Đúng vậy.” Hi Dương nói, “Đây chính là nón ánh sáng thuộc về cậu. Mọi thông tin liên quan đến cậu đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá vận tốc ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của cậu, ảnh hưởng của cậu, những nơi cậu có thể đặt chân tới, những điều cậu có thể cho người khác biết——đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về cậu đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, cậu hoàn toàn không tồn tại.”
+“Đúng vậy.” Hi Dương nói, “Đây chính là nón ánh sáng thuộc về cậu. Mọi thông tin liên quan đến cậu đều chỉ có thể tồn tại bên trong phạm vi này. Bởi vì tất cả thông tin có trật tự đều không thể vượt quá tốc độ ánh sáng, cho nên chúng vĩnh viễn không thể đâm xuyên qua bức tường nón ánh sáng này. Sự tồn tại của cậu, ảnh hưởng của cậu, những nơi cậu có thể đặt chân tới, những điều cậu có thể cho người khác biết — đều bị giam cầm bên trong phạm vi này. Đối với bất kỳ điểm nào nằm ngoài nón ánh sáng, thông tin về cậu đều không thể truyền tới đó, vì thế dưới góc nhìn của nó, cậu hoàn toàn không tồn tại.”
 
 
 
@@ -208,7 +208,7 @@ Bên ngoài cửa sổ sát đất, ánh trăng lạnh lẽo rọi lên mặt k�
 
 Một lúc sau, cô như chợt ngộ ra điều gì, ngẩng đầu hỏi cậu:
 
-“Nhưng vừa rồi cậu nói, giới hạn tốc độ của thông tin có trật tự là tốc độ ánh sáng. Vậy điều đó có nghĩa là, vẫn còn một thứ gọi là thông tin vô trật tự, có thể bứt phá khỏi vận tốc ánh sáng sao?”
+“Nhưng vừa rồi cậu nói, giới hạn tốc độ của thông tin có trật tự là tốc độ ánh sáng. Vậy điều đó có nghĩa là, vẫn còn một thứ gọi là thông tin vô trật tự, có thể bứt phá khỏi tốc độ ánh sáng sao?”
 
 Hi Dương cuối cùng cũng mỉm cười. Quả nhiên, với sự nhạy bén của cô, rất nhanh đã nắm bắt được manh mối này.
 
@@ -220,7 +220,7 @@ Nguyệt Nha Nhi nhìn chằm chằm vào cậu, ánh sáng trong đôi mắt d�
 
 ![Panel 16](./media/image22.jpg)
 
-“Trước tiên cậu có thể hiểu đơn giản thế này. Giả sử trong tay tôi có hai hạt cơ bản, chúng đều đang tự quay (spin), hơn nữa là xoay thuận và xoay nghịch hoàn toàn ngẫu nhiên, không có quy luật cố định nào. Sau đó thông qua một sự liên kết vật lý đặc biệt nào đó, chúng sẽ bước vào một trạng thái vô cùng kỳ lạ——bất kể cách nhau bao xa, biến đổi của chúng đều duy trì đồng bộ tức thời, một hạt xoay thế nào thì hạt kia cũng xoay y như vậy.”
+“Trước tiên cậu có thể hiểu đơn giản thế này. Giả sử trong tay tôi có hai hạt cơ bản, chúng đều đang tự quay (spin), hơn nữa là xoay thuận và xoay nghịch hoàn toàn ngẫu nhiên, không có quy luật cố định nào. Sau đó thông qua một sự liên kết vật lý đặc biệt nào đó, chúng sẽ bước vào một trạng thái vô cùng kỳ lạ — bất kể cách nhau bao xa, biến đổi của chúng đều duy trì đồng bộ tức thời, một hạt xoay thế nào thì hạt kia cũng xoay y như vậy.”
 
 Nguyệt Nha Nhi rất nhanh đã tiếp lời:
 
@@ -234,7 +234,7 @@ Nguyệt Nha Nhi rất nhanh đã tiếp lời:
 
 Cậu chỉ về phía bên trái của trục thời gian, như thể đang chỉ về một nơi chốn vô cùng xa xôi.
 
-“Bây giờ, tôi đưa một trong hai hạt đó tới một nơi rất xa, rất xa. Đưa tới nơi cách xa một trăm triệu năm ánh sáng, hoặc là——”
+“Bây giờ, tôi đưa một trong hai hạt đó tới một nơi rất xa, rất xa. Đưa tới nơi cách xa một trăm triệu năm ánh sáng, hoặc là —”
 
 Cậu khựng lại một nhịp.
 
@@ -246,13 +246,13 @@ Cậu khựng lại một nhịp.
 
 Ánh mắt Nguyệt Nha Nhi khẽ thắt lại.
 
-“Hai vị trí này, bất kể là trên phương diện không gian hay thời gian, đối với chúng ta hiện tại, đều là ngoài nón ánh sáng.
+“Hai vị trí này, bất kể là trên phương diện không gian hay thời gian, đối với chúng ta hiện tại, đều là ngoài nón ánh sáng.”
 
 
 
 ![Panel 19](./media/image4.jpg)
 
-Thế nhưng nếu hai hạt này vẫn duy trì trạng thái vướng víu, khi Trương Lương nhìn thấy hạt trong tay mình xuất hiện chuỗi xoay thuận, xoay nghịch, xoay thuận, thì ông ấy sẽ biết hạt trong tay tôi, ngay vào khoảnh khắc này cũng xuất hiện một chuỗi y hệt như thế.”
+“Thế nhưng nếu hai hạt này vẫn duy trì trạng thái vướng víu, khi Trương Lương nhìn thấy hạt trong tay mình xuất hiện chuỗi xoay thuận, xoay nghịch, xoay thuận, thì ông ấy sẽ biết hạt trong tay tôi, ngay vào khoảnh khắc này cũng xuất hiện một chuỗi y hệt như thế.”
 
 “Nói cách khác,” Nguyệt Nha Nhi khẽ tiếp lời, “thông tin này đã truyền tới hai nghìn năm trước.”
 
@@ -270,7 +270,7 @@ Nguyệt Nha Nhi nhíu mày:
 
 “Đúng. Dựa vào thương số vướng víu trên bình diện toán học là có thể suy ra được, trên trục thời gian cũng tồn tại hiện tượng vướng víu.”
 
-“Vậy chẳng phải có nghĩa là, trên lý thuyết dựa vào vướng víu lượng tử, chúng ta có thể liên lạc thời gian thực với nơi cách xa mấy năm ánh sáng, thậm chí truyền tải thông tin xuyên việt thời không?”
+“Vậy chẳng phải có nghĩa là, trên lý thuyết dựa vào vướng víu lượng tử, chúng ta có thể liên lạc thời gian thực với nơi cách xa mấy năm ánh sáng, thậm chí truyền tải thông tin vượt qua không-thời gian?”
 
 Hi Dương lắc đầu.
 
@@ -292,7 +292,7 @@ Nguyệt Nha Nhi suy nghĩ một lát, lại gặng hỏi:
 
 Giọng của Hi Dương chậm lại.
 
-“Nếu như bây giờ cậu vươn tay tóm lấy hạt này, cưỡng ép nó xoay theo cách cậu mong muốn. Nghịch, thuận, nghịch, nghịch——khắc một chuỗi có ý nghĩa vào bên trong, mượn nó để nói với Trương Lương: Tần Vương ngồi ở xe sau.”
+“Nếu như bây giờ cậu vươn tay tóm lấy hạt này, cưỡng ép nó xoay theo cách cậu mong muốn. Nghịch, thuận, nghịch, nghịch — khắc một chuỗi có ý nghĩa vào bên trong, mượn nó để nói với Trương Lương: Tần Vương ngồi ở xe sau.”
 
 Hơi thở của Nguyệt Nha Nhi khẽ nghẹn lại.
 
@@ -314,7 +314,7 @@ Nguyệt Nha Nhi theo lời cậu nhớ lại một hồi, chậm rãi nói:
 
 “Là vào lúc tôi gọi ông ấy là Thương Ưởng.”
 
-“Đúng vậy.” Hi Dương nói, “Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong đất ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của cậu, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”
+“Đúng vậy.” Hi Dương nói, “Bởi vì vào thời điểm đó, ông ấy vẫn chưa phải là Thương Ưởng, mà chỉ là Công Tôn Ưởng. Phải đến sau này biến pháp thành công, được phong ấp ở đất Thương, ông ấy mới có cái tên ‘Thương Ưởng’. Một câu nói đó của cậu, đối với ông ấy chính là một thông tin có trật tự đến từ hậu thế. Đó đã không còn là cuộc trò chuyện thông thường nữa, mà là đang làm thay đổi nhận thức của ông ấy về số phận của chính mình. Loại thông tin như thế một khi thốt ra, thông đạo sẽ lập tức bị gián đoạn.”
 
 
 
@@ -322,11 +322,11 @@ Nguyệt Nha Nhi theo lời cậu nhớ lại một hồi, chậm rãi nói:
 
 Cô chỉ lặng nhìn những đường nét trên mặt kính, cảm thấy sau lưng từ từ dâng lên một luồng ớn lạnh. Tựa như rất nhiều mảnh vụn vốn dĩ tản mác, cho đến tận giây phút này, cuối cùng mới khớp chặt vào nhau.
 
-“Hèn chi lúc đó tôi muốn nói cho Trương Lương biết Tần Vương ngồi ở xe nào, cậu liền lập tức ngắt lời tôi. Cậu không phải sợ tôi làm thay đổi lịch sử, mà là——”
+“Hèn chi lúc đó tôi muốn nói cho Trương Lương biết Tần Vương ngồi ở xe nào, cậu liền lập tức ngắt lời tôi. Cậu không phải sợ tôi làm thay đổi lịch sử, mà là —”
 
 Đột nhiên, Nguyệt Nha Nhi như sực nhớ ra điều gì, cả người bật nảy dậy.
 
-“Hèn chi……”
+“Hèn chi...”
 
 Hi Dương ngước mắt lên.
 
@@ -334,7 +334,7 @@ Hi Dương ngước mắt lên.
 
 Nguyệt Nha Nhi nhìn cậu, vẻ mặt từng chút từng chút trở nên phức tạp.
 
-“Hèn chi…… Hán Quang Vũ Đế——”
+“Hèn chi... Hán Quang Vũ Đế —”
 
 
 
@@ -346,7 +346,7 @@ Hi Dương ngẩn người ra một thoáng.
 
 Nguyệt Nha Nhi không giải thích ngay, chỉ nhíu chặt mày, tựa như đang chắp vá lại trong đầu một đoạn ký ức rất xưa cũ, rất xa xôi, vốn dĩ bấy lâu nay vẫn bị cô coi là ảo giác.
 
-“Trước đây…… dường như tôi cũng từng gặp một lần.”
+“Trước đây... dường như tôi cũng từng gặp một lần.”
 
 Nét mặt Hi Dương trở nên nghiêm trọng hiếm thấy.
 

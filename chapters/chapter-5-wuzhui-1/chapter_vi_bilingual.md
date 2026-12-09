@@ -34,7 +34,7 @@
 
 
 
-**VI**: Nơi mũi thuyền có một thanh niên đang đứng, quay lưng về phía cô, tay nắm một cây sào tre dài. Chàng mặc áo vải thô ngắn tay, trên vai đơm miếng vá, ống quần xắn cao đến đầu gối, bắp chân dính đầy bùn khô, làn da rám nắng sạm đen. Những khớp ngón tay nắm chặt cây sào to bè, đóng lớp chai dày cộm, đó là đôi bàn tay quanh năm gắn liền với đất đai và sức lực lao động. Chàng đứng thẳng nơi đầu thuyền đăm đăm nhìn lên bờ, bất động như tượng, cây sào tre cắm nghiêng vào lòng sông, con thuyền ghé sát mép bãi bồi, sẵn sàng rời bến bất cứ lúc nào.
+**VI**: Nơi mũi thuyền có một thanh niên đang đứng, quay lưng về phía cô, tay nắm một cây sào tre dài. Chàng mặc áo ngắn vải thô, trên vai có miếng vá, ống quần xắn cao đến đầu gối, bắp chân dính đầy bùn khô, làn da rám nắng sạm đen. Những khớp ngón tay nắm chặt cây sào to bè, đóng lớp chai dày cộm, đó là đôi bàn tay quanh năm gắn liền với đất đai và sức lực lao động. Chàng đứng thẳng nơi đầu thuyền đăm đăm nhìn lên bờ, bất động như tượng, cây sào tre cắm nghiêng vào lòng sông, con thuyền ghé sát mép bãi bồi, sẵn sàng rời bến bất cứ lúc nào.
 
 **ZH**: 船头立着一个青年，背对着她，握着一根长竹篙。短褐，肩上打着补丁，裤腿挽到膝盖，小腿沾着干泥，皮肤晒得黝黑。握篙的手指节宽大，结着厚茧，是一双常年同土地和力气打交道的手。他立在船头望着岸上，一动不动，竹篙斜插进江底，船檥在滩边，随时可以离岸。
 
@@ -82,7 +82,7 @@
 
 
 
-**VI**: “Xin hỏi…… đây là đâu?”
+**VI**: “Xin hỏi... đây là đâu?”
 
 **ZH**: “请问……这是哪里？”
 
@@ -120,7 +120,7 @@
 
 
 
-**VI**: “……Chẳng lẽ lại là…… Hạng Vũ?”
+**VI**: “...Chẳng lẽ lại là... Hạng Vũ?”
 
 **ZH**: “……难不成，是项羽？”
 
@@ -132,7 +132,7 @@
 
 
 
-**VI**: “Thế nhưng…… ông ấy sẽ không lên thuyền đâu.” Nguyệt Nha Nhi buột miệng nói theo bản năng.
+**VI**: “Vậy thì... ông ấy sẽ không lên thuyền đâu.” Nguyệt Nha Nhi buột miệng nói theo bản năng.
 
 **ZH**: “那……他不会上船的。” 月牙儿不假思索地接了一句。
 
@@ -164,13 +164,13 @@
 
 
 
-**VI**: “Cô nương, thế gian này đâu phải chỉ có mình cô là người trong mây.”
+**VI**: “Cô nương, thế gian này đâu phải chỉ có mình cô là Người Trong Mây.”
 
 **ZH**: “姑娘，这世上，又不是只有你一个云中人。”
 
 
 
-**VI**: “……Người trong mây?” Nguyệt Nha Nhi nhíu mày.
+**VI**: “...Người Trong Mây?” Nguyệt Nha Nhi nhíu mày.
 
 **ZH**: “……云中人？” 月牙儿皱起眉头。
 
@@ -184,7 +184,7 @@
 
 
 
-**VI**: Sắc mặt chàng thanh niên lập tức trở nên nghiêm nghị, ra hiệu suỵt tay lên môi với cô, hạ giọng thật thấp:
+**VI**: Sắc mặt chàng thanh niên lập tức trở nên nghiêm nghị, đưa ngón tay lên môi ra hiệu cho cô im lặng, hạ giọng thật thấp:
 
 **ZH**: 青年脸色一肃，朝她做了个噤声的手势，声音压得极低：
 
@@ -208,7 +208,7 @@
 
 ![Panel 13](./media/pro-1.jpg)
 
-**VI**: Hơn hai mươi kỵ binh, người nào người nấy đều mang đầy thương tích, giáp trụ bê bết máu me dơ bẩn, máu của vài người vẫn còn đang nhỏ tong tỏng xuống đất, nhìn qua là biết vừa từ giữa muôn trùng vòng vây quân thù liều mạng chém giết xông ra. Đi đầu là một thân hình cao lớn vạm vỡ dị thường. Tấm chiến bào giáp trụ rách nát khoác hờ trên thân thể, mặt mũi đầy vết máu, tóc búi xõa tung rối bời. Cách một lớp sương mù, Nguyệt Nha Nhi không thể nhìn rõ dung mạo của ông, chỉ có thể thấy được đường nét cao lớn mà mệt mỏi rã rời kia. Thế nhưng khí thế áp bức tôi luyện qua muôn vàn trận mạc chém giết vẫn thuận theo lưỡi chiến đao trong tay ông đâm xuyên qua màn sương, khiến lòng người không khỏi run rẩy kinh hoàng.
+**VI**: Hơn hai mươi kỵ binh, người nào người nấy đều mang đầy thương tích, giáp trụ bê bết máu me dơ bẩn, máu của vài người vẫn còn đang nhỏ tong tỏng xuống đất, nhìn qua là biết vừa từ giữa muôn trùng vòng vây quân thù liều mạng chém giết xông ra. Đi đầu là một thân hình cao lớn vạm vỡ dị thường. Bộ giáp trụ vỡ nát vắt trên thân thể, mặt mũi đầy vết máu, tóc búi xõa tung rối bời. Cách một lớp sương mù, Nguyệt Nha Nhi không thể nhìn rõ dung mạo của ông, chỉ có thể thấy được đường nét cao lớn mà mệt mỏi rã rời kia. Thế nhưng khí thế áp bức tôi luyện qua muôn vàn trận mạc chém giết vẫn thuận theo lưỡi chiến đao trong tay ông đâm xuyên qua màn sương, khiến lòng người không khỏi run rẩy kinh hoàng.
 
 **ZH**: 二十几个士兵，人人带伤，甲胄上满是血污，有人的血还在往下滴，一看就是刚从万军之中杀出来的。为首的是一个异常高大魁梧的身影。断裂的铠甲挂在身上，满脸血污，束发散乱。隔着雾，月牙儿看不清他的容貌，只能望见那道高大而疲惫的轮廓。可那股久经杀伐的压迫感，依旧顺着他手中的战刃穿透雾气，让人心悸。
 
@@ -234,7 +234,7 @@
 
 
 
-**VI**: “Nay trên sông duy chỉ có một chiếc thuyền này của thần. Xin Đại Vương mau mau lên thuyền——nếu quân Hán đuổi tới nơi, e rằng khó lòng vượt sông được nữa!”
+**VI**: “Nay trên sông duy chỉ có một chiếc thuyền này của thần. Xin Đại Vương mau mau lên thuyền — nếu quân Hán đuổi tới nơi, e rằng khó lòng vượt sông được nữa!”
 
 **ZH**: “如今江上唯有臣这一条船。请大王速速上船——若汉军追至，便再难渡江了!”
 
@@ -284,7 +284,7 @@
 
 
 
-**VI**: “Dẫu cho họ không trách cứ,” Ông nói, “nhưng lòng ta há có thể không thẹn với lương tâm?”
+**VI**: “Dẫu cho họ không trách cứ,” ông nói, “nhưng lòng ta há có thể không thẹn với lương tâm?”
 
 **ZH**: “纵使他们不怪罪，” 他说， “我又岂能问心无愧？”
 
@@ -310,7 +310,7 @@
 
 
 
-**VI**: Ông ngước nhìn về phía bóng hình khổng lồ trong làn sương mù dày đặc, một lát sau mới thu hồi ánh mắt, tầm nhìn lướt qua chàng thanh niên ở mũi thuyền, cuối cùng dừng lại trên người Nguyệt Nha Nhi đang nhoài nửa thân mình ra khỏi mui thuyền. Trong đôi con ngươi kép (trùng đồng) của ông không hề có chút giận dữ, chỉ có một sự sáng suốt tỉnh táo đến mức gần như lạnh buốt.
+**VI**: Ông ngước nhìn về phía bóng hình khổng lồ trong làn sương mù dày đặc, một lát sau mới thu hồi ánh mắt, tầm nhìn lướt qua chàng thanh niên ở mũi thuyền, cuối cùng dừng lại trên người Nguyệt Nha Nhi đang nhoài nửa thân mình ra khỏi mui thuyền. Trong đôi mắt trùng đồng của ông không hề có chút giận dữ, chỉ có một sự sáng suốt tỉnh táo đến mức gần như lạnh buốt.
 
 **ZH**: 他望向浓雾中那道巨大的身影，片刻后才收回目光，视线掠过船头的青年，最终落在从乌篷里探出半个身子的月牙儿身上。他的重瞳里没有怒意，只有一种近乎冰冷的清明。
 
@@ -320,7 +320,7 @@
 
 *(Xem video chuyển động: [`xiang-yu-riverside-home-bg-seamless-10s.mp4`](./media/xiang-yu-riverside-home-bg-seamless-10s.mp4))*
 
-**VI**: “Ta từ Âm Lăng lạc bước lầm đường,” Ông chậm rãi nói, “bị lão nông lừa gạt, sa vào chốn đầm lầy lớn. Sương mù dày đặc vây kín sông, lau sậy cao ngập đầu người, quanh co đứt đoạn, chẳng phân biệt nổi bắc nam, đến mức đi tới khúc nào của Ô Giang này, bản thân ta cũng chẳng hề hay biết.”
+**VI**: “Ta từ Âm Lăng lạc bước lầm đường,” ông chậm rãi nói, “bị lão nông lừa gạt, sa vào chốn đầm lầy lớn. Sương mù dày đặc vây kín sông, lau sậy cao ngập đầu người, quanh co đứt đoạn, chẳng phân biệt nổi bắc nam, đến mức đi tới khúc nào của Ô Giang này, bản thân ta cũng chẳng hề hay biết.”
 
 **ZH**: “吾自阴陵迷道，” 他缓缓道， “田父绐我，陷于大泽。大雾锁江，芦苇没人，断断续续，不辨南北，连走到了乌江哪一段，亦不自知。”
 
@@ -352,13 +352,13 @@
 
 
 
-**VI**: “Tịch này, há phải là kẻ ngu đần mông muội.” Ông nói, “Khúc Ô Giang hoang vu này, làm gì có đình trưởng nào? Lại làm gì có thuyền đò nào?”
+**VI**: “Tịch này cũng chẳng phải kẻ ngu đần.” Ông nói, “Khúc Ô Giang hoang vu này, làm gì có đình trưởng nào? Lại làm gì có thuyền đò nào?”
 
 **ZH**: “籍，亦非愚钝之人。” 他道， “这乌江之上，何来的亭长？又何来的渡船？”
 
 
 
-**VI**: “Ý trời muốn diệt ta. Đám người trong mây các ngươi, hà cớ gì lại đến để độ ta?”
+**VI**: “Ý trời muốn diệt ta. Đám Người Trong Mây các ngươi, có dụng ý gì mà đến đưa ta qua sông?”
 
 **ZH**: “天意要亡我。尔等云中之人，又何意来渡我?”
 
@@ -386,7 +386,7 @@
 
 
 
-**VI**: “Hán Vương có lệnh——Kẻ nào lấy được đầu Hạng Vũ, thưởng ngàn lượng vàng, phong ấp vạn hộ——!”
+**VI**: “Hán Vương có lệnh — Kẻ nào lấy được đầu Hạng Vũ, thưởng ngàn lượng vàng, phong ấp vạn hộ —!”
 
 **ZH**: “汉王有令——得项羽头者，赏千金，邑万户——！”
 

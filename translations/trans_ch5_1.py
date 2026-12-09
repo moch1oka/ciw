@@ -16,7 +16,7 @@ TRANSLATIONS_CH5_1 = [
 
     # Panel 4 (2 texts)
     "Mặt sông phủ đầy sương sớm, bóng núi bờ bên kia mờ nhạt tựa như vệt mực chưa ráo nước. Không có cầu, không có dây điện, không có bất cứ thứ gì thuộc về thế giới của cô.",
-    "Nơi mũi thuyền có một thanh niên đang đứng, quay lưng về phía cô, tay nắm một cây sào tre dài. Chàng mặc áo vải thô ngắn tay, trên vai đơm miếng vá, ống quần xắn cao đến đầu gối, bắp chân dính đầy bùn khô, làn da rám nắng sạm đen. Những khớp ngón tay nắm chặt cây sào to bè, đóng lớp chai dày cộm, đó là đôi bàn tay quanh năm gắn liền với đất đai và sức lực lao động. Chàng đứng thẳng nơi đầu thuyền đăm đăm nhìn lên bờ, bất động như tượng, cây sào tre cắm nghiêng vào lòng sông, con thuyền ghé sát mép bãi bồi, sẵn sàng rời bến bất cứ lúc nào.",
+    "Nơi mũi thuyền có một thanh niên đang đứng, quay lưng về phía cô, tay nắm một cây sào tre dài. Chàng mặc áo ngắn vải thô, trên vai có miếng vá, ống quần xắn cao đến đầu gối, bắp chân dính đầy bùn khô, làn da rám nắng sạm đen. Những khớp ngón tay nắm chặt cây sào to bè, đóng lớp chai dày cộm, đó là đôi bàn tay quanh năm gắn liền với đất đai và sức lực lao động. Chàng đứng thẳng nơi đầu thuyền đăm đăm nhìn lên bờ, bất động như tượng, cây sào tre cắm nghiêng vào lòng sông, con thuyền ghé sát mép bãi bồi, sẵn sàng rời bến bất cứ lúc nào.",
 
     # Panel 5 (2 texts)
     "Sương mù mỗi lúc một dày đặc, từng cụm từng cụm cuồn cuộn tràn qua từ mặt sông, sắc trời xám xịt chẳng rõ giờ khắc nào. Gió từ bờ bên kia thổi tới, mang theo mùi máu tanh nồng nặc, lẫn vào khói lửa và mùi mồ hôi ngựa ngai ngái. Nơi sâu thẳm trong màn sương mơ hồ vọng lại âm thanh, xa xôi mà trầm đục, tựa như tiếng vó ngựa của vạn quân và tiếng hò reo chém giết bị khoảng cách nghiền nát thành một tràng ầm ì rền rĩ.",
@@ -29,7 +29,7 @@ TRANSLATIONS_CH5_1 = [
 
     # Panel 7 (5 texts)
     "Không biết đã trôi qua bao lâu, Nguyệt Nha Nhi mới tìm lại được giọng nói của mình.",
-    "“Xin hỏi…… đây là đâu?”",
+    "“Xin hỏi... đây là đâu?”",
     "Hai bên thái dương đau giật từng cơn. Cô rõ ràng cảm thấy mình đã trải qua rất nhiều chuyện, gặp gỡ rất nhiều người, nhưng một chuyện cũng chẳng nhớ nổi, câu duy nhất có thể thốt ra thành lời lúc này chỉ có câu đó.",
     "Chàng thanh niên liếc nhìn cô một cái, rồi ánh mắt lại quay về phía bờ sông. Đối với việc trong thuyền bỗng dưng xuất hiện thêm một người, chàng dường như chẳng hề ngạc nhiên.",
     "“Ô Giang.” Chàng nói, “Chúng ta ở đây để đón một người.”",
@@ -37,21 +37,21 @@ TRANSLATIONS_CH5_1 = [
     # Panel 8 (8 texts)
     "“Ô Giang? Đón người?”",
     "Nguyệt Nha Nhi bật cười một tiếng. Thật quá mức hoang đường.",
-    "“……Chẳng lẽ lại là…… Hạng Vũ?”",
+    "“...Chẳng lẽ lại là... Hạng Vũ?”",
     "“Đúng vậy.”",
-    "“Thế nhưng…… ông ấy sẽ không lên thuyền đâu.” Nguyệt Nha Nhi buột miệng nói theo bản năng.",
+    "“Vậy thì... ông ấy sẽ không lên thuyền đâu.” Nguyệt Nha Nhi buột miệng nói theo bản năng.",
     "“Ta biết.”",
     "Chàng đáp lại còn nhanh hơn, bình thản như thể đang nói về chuyện hôm nay trời có sương mù.",
     "“Sao anh lại biết?” Nguyệt Nha Nhi hỏi.",
 
     # Panel 9 (3 texts)
     "Lúc này chàng thanh niên mới quay đầu lại, nhìn cô, khẽ mỉm cười. Nụ cười ấy không hề mang vẻ khinh khi, mà như thể đã sớm liệu trước được cô sẽ hỏi câu này.",
-    "“Cô nương, thế gian này đâu phải chỉ có mình cô là người trong mây.”",
-    "“……Người trong mây?” Nguyệt Nha Nhi nhíu mày.",
+    "“Cô nương, thế gian này đâu phải chỉ có mình cô là Người Trong Mây.”",
+    "“...Người Trong Mây?” Nguyệt Nha Nhi nhíu mày.",
 
     # Panel 10 (3 texts)
     "Đúng lúc ấy, trên bờ bắt đầu có động tĩnh.",
-    "Sắc mặt chàng thanh niên lập tức trở nên nghiêm nghị, ra hiệu suỵt tay lên môi với cô, hạ giọng thật thấp:",
+    "Sắc mặt chàng thanh niên lập tức trở nên nghiêm nghị, đưa ngón tay lên môi ra hiệu cho cô im lặng, hạ giọng thật thấp:",
     "“Đừng lên tiếng. Ông ấy tới rồi.”",
 
     # Panel 11 (1 text)
@@ -60,13 +60,13 @@ TRANSLATIONS_CH5_1 = [
     # Panel 12 (0 texts)
 
     # Panel 13 (2 texts)
-    "Hơn hai mươi kỵ binh, người nào người nấy đều mang đầy thương tích, giáp trụ bê bết máu me dơ bẩn, máu của vài người vẫn còn đang nhỏ tong tỏng xuống đất, nhìn qua là biết vừa từ giữa muôn trùng vòng vây quân thù liều mạng chém giết xông ra. Đi đầu là một thân hình cao lớn vạm vỡ dị thường. Tấm chiến bào giáp trụ rách nát khoác hờ trên thân thể, mặt mũi đầy vết máu, tóc búi xõa tung rối bời. Cách một lớp sương mù, Nguyệt Nha Nhi không thể nhìn rõ dung mạo của ông, chỉ có thể thấy được đường nét cao lớn mà mệt mỏi rã rời kia. Thế nhưng khí thế áp bức tôi luyện qua muôn vàn trận mạc chém giết vẫn thuận theo lưỡi chiến đao trong tay ông đâm xuyên qua màn sương, khiến lòng người không khỏi run rẩy kinh hoàng.",
+    "Hơn hai mươi kỵ binh, người nào người nấy đều mang đầy thương tích, giáp trụ bê bết máu me dơ bẩn, máu của vài người vẫn còn đang nhỏ tong tỏng xuống đất, nhìn qua là biết vừa từ giữa muôn trùng vòng vây quân thù liều mạng chém giết xông ra. Đi đầu là một thân hình cao lớn vạm vỡ dị thường. Bộ giáp trụ vỡ nát vắt trên thân thể, mặt mũi đầy vết máu, tóc búi xõa tung rối bời. Cách một lớp sương mù, Nguyệt Nha Nhi không thể nhìn rõ dung mạo của ông, chỉ có thể thấy được đường nét cao lớn mà mệt mỏi rã rời kia. Thế nhưng khí thế áp bức tôi luyện qua muôn vàn trận mạc chém giết vẫn thuận theo lưỡi chiến đao trong tay ông đâm xuyên qua màn sương, khiến lòng người không khỏi run rẩy kinh hoàng.",
     "Cô nín bặt hơi thở ngay tức khắc. Không cần bất cứ ai nói cho cô biết, cô cũng đã tự hiểu người này là ai.",
 
     # Panel 14 (3 texts)
     "Lúc này, chàng thanh niên ở đầu thuyền cất cao giọng hô to:",
     "“Hạng Vương! Thần là đình trưởng Ô Giang, nguyện chở Đại Vương sang sông! Giang Đông tuy nhỏ, nhưng cũng có dải đất ngàn dặm, mấy chục vạn bách tính, đủ để Đại Vương gây dựng lại cơ đồ!”",
-    "“Nay trên sông duy chỉ có một chiếc thuyền này của thần. Xin Đại Vương mau mau lên thuyền——nếu quân Hán đuổi tới nơi, e rằng khó lòng vượt sông được nữa!”",
+    "“Nay trên sông duy chỉ có một chiếc thuyền này của thần. Xin Đại Vương mau mau lên thuyền — nếu quân Hán đuổi tới nơi, e rằng khó lòng vượt sông được nữa!”",
 
     # Panel 15 (3 texts)
     "Hạng Vũ đứng lặng bên mép sông, tựa hồ không dám tin trên khúc sông này lại vẫn còn một chiếc thuyền đò. Ông im lặng hồi lâu, rồi mới trầm giọng mở lời.",
@@ -79,24 +79,24 @@ TRANSLATIONS_CH5_1 = [
 
     # Panel 17 (4 texts)
     "Hạng Vũ men theo tiếng gọi nhìn về phía thuyền đò. Nhận ra người vừa lên tiếng lại là một thiếu nữ trẻ tuổi, trong đáy mắt ông thoáng qua một tia ngạc nhiên. Nhưng nỗi kinh ngạc ấy chỉ đọng lại trong tích tắc, rồi hóa thành một sự thanh thản khi đối diện với số phận.",
-    "“Dẫu cho họ không trách cứ,” Ông nói, “nhưng lòng ta há có thể không thẹn với lương tâm?”",
+    "“Dẫu cho họ không trách cứ,” ông nói, “nhưng lòng ta há có thể không thẹn với lương tâm?”",
     "Mọi chuyện đều diễn ra đúng như dự liệu. Thế nhưng chàng thanh niên ở mũi thuyền rõ ràng không cam lòng với câu trả lời này.",
     "“Hạng Vương, thứ cho thần nói thẳng.” Chàng nói, “Đại Vương từ trong muôn trùng vây hãm liều chết xông tới tận đây, cầu mong chẳng phải là một tia hy vọng sống sót sao? Nay thuyền ở ngay trước mắt, Giang Đông ở bờ bên kia. Vì cớ gì lại nhất quyết không chịu lên thuyền?”",
 
     # Panel 18 (2 texts)
     "Hạng Vũ không trả lời ngay.",
-    "Ông ngước nhìn về phía bóng hình khổng lồ trong làn sương mù dày đặc, một lát sau mới thu hồi ánh mắt, tầm nhìn lướt qua chàng thanh niên ở mũi thuyền, cuối cùng dừng lại trên người Nguyệt Nha Nhi đang nhoài nửa thân mình ra khỏi mui thuyền. Trong đôi con ngươi kép (trùng đồng) của ông không hề có chút giận dữ, chỉ có một sự sáng suốt tỉnh táo đến mức gần như lạnh buốt.",
+    "Ông ngước nhìn về phía bóng hình khổng lồ trong làn sương mù dày đặc, một lát sau mới thu hồi ánh mắt, tầm nhìn lướt qua chàng thanh niên ở mũi thuyền, cuối cùng dừng lại trên người Nguyệt Nha Nhi đang nhoài nửa thân mình ra khỏi mui thuyền. Trong đôi mắt trùng đồng của ông không hề có chút giận dữ, chỉ có một sự sáng suốt tỉnh táo đến mức gần như lạnh buốt.",
 
     # Panel 19 (4 texts)
-    "“Ta từ Âm Lăng lạc bước lầm đường,” Ông chậm rãi nói, “bị lão nông lừa gạt, sa vào chốn đầm lầy lớn. Sương mù dày đặc vây kín sông, lau sậy cao ngập đầu người, quanh co đứt đoạn, chẳng phân biệt nổi bắc nam, đến mức đi tới khúc nào của Ô Giang này, bản thân ta cũng chẳng hề hay biết.”",
+    "“Ta từ Âm Lăng lạc bước lầm đường,” ông chậm rãi nói, “bị lão nông lừa gạt, sa vào chốn đầm lầy lớn. Sương mù dày đặc vây kín sông, lau sậy cao ngập đầu người, quanh co đứt đoạn, chẳng phân biệt nổi bắc nam, đến mức đi tới khúc nào của Ô Giang này, bản thân ta cũng chẳng hề hay biết.”",
     "“Thế nhưng ngươi, lại như thể từ sớm đã biết hôm nay ta tất sẽ đến đây, chèo con thuyền duy nhất trên khúc sông này, đợi sẵn ngay đúng bãi bồi dưới chân ta.”",
     "“Ngươi hãy nói cho ta hay, rốt cuộc là vì cớ làm sao?”",
     "Chàng thanh niên nghẹn lời. Chàng hé môi, nhưng không thể thốt ra nổi một chữ.",
 
     # Panel 20 (3 texts)
     "Hạng Vũ nhìn chàng, bỗng nhiên cất tiếng cười vang dội.",
-    "“Tịch này, há phải là kẻ ngu đần mông muội.” Ông nói, “Khúc Ô Giang hoang vu này, làm gì có đình trưởng nào? Lại làm gì có thuyền đò nào?”",
-    "“Ý trời muốn diệt ta. Đám người trong mây các ngươi, hà cớ gì lại đến để độ ta?”",
+    "“Tịch này cũng chẳng phải kẻ ngu đần.” Ông nói, “Khúc Ô Giang hoang vu này, làm gì có đình trưởng nào? Lại làm gì có thuyền đò nào?”",
+    "“Ý trời muốn diệt ta. Đám Người Trong Mây các ngươi, có dụng ý gì mà đến đưa ta qua sông?”",
 
     # Panel 21 (1 text)
     "Sương mù cuồn cuộn tràn qua mặt sông. Không một ai cất lời đáp lại. Kể từ khoảnh khắc bước chân ra khỏi đầm lau sậy và nhìn thấy con thuyền này, ông đã thấu tỏ tất cả mọi sự.",
@@ -104,7 +104,7 @@ TRANSLATIONS_CH5_1 = [
     # Panel 22 (3 texts)
     "Tiếng vó ngựa ầm ầm từ xa ùa tới gần. Bên ngoài đầm lau sậy bóng người chập chờn, đã có thể nhìn thấy bóng dáng của kỵ binh, những lá chiến cờ đỏ rực của quân Hán thoắt ẩn thoắt hiện trong làn sương khói.",
     "Có tiếng người từ đằng xa hô lớn gầm vang, thanh âm bị gió xé thành từng mảnh đứt quãng:",
-    "“Hán Vương có lệnh——Kẻ nào lấy được đầu Hạng Vũ, thưởng ngàn lượng vàng, phong ấp vạn hộ——!”",
+    "“Hán Vương có lệnh — Kẻ nào lấy được đầu Hạng Vũ, thưởng ngàn lượng vàng, phong ấp vạn hộ —!”",
 
     # Panel 23 (1 text)
     "Hồi kết đã điểm. Vào khoảnh khắc này, tất cả mọi người bên bờ sông đều thấu hiểu."

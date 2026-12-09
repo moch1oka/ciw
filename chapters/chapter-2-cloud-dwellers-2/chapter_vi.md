@@ -4,13 +4,13 @@
 
 ![Panel 1](./media/image1.jpg)
 
-“Hít sâu vào... Thả lỏng tâm trí, trút bỏ mọi tạp niệm, thử cảm nhận khoảnh khắc hiện tại một cách thuần khiết nhất. Cảm nhận mặt đất nâng đỡ cơ thể bạn, cảm nhận làn khí mát lạnh khẽ lướt qua khi hít vào. Và cảm nhận hơi thở ấm áp nhẹ nhàng tỏa ra khi thở ra...”
+“Hít sâu vào... Thả lỏng tâm trí, trút bỏ mọi tạp niệm, thử cảm nhận khoảnh khắc hiện tại một cách thuần khiết nhất. Cảm nhận mặt đất nâng đỡ cơ thể cậu, cảm nhận làn khí mát lạnh khẽ lướt qua khi hít vào. Và cảm nhận hơi thở ấm áp nhẹ nhàng tỏa ra khi thở ra...”
 
 
 
 ![Panel 2](./media/image2.jpg)
 
-“Cái 'tâm pháp' này là do cậu tự sáng tạo ra đấy à?”
+“Cái ‘tâm pháp’ này là do cậu tự sáng tạo ra đấy à?”
 
 “Là thiền định đấy, dạo này đang khá phổ biến, có thể giúp xoa dịu tâm trạng của cậu rất tốt. Nhắm mắt lại nào, đọc theo tôi nhé:”
 
@@ -18,7 +18,7 @@
 
 ![Panel 3](./media/image3.jpg)
 
-“Hãy tưởng tượng một luồng ánh sáng dịu dàng, chầm chậm chảy qua khắp cơ thể bạn.”
+“Hãy tưởng tượng một luồng ánh sáng dịu dàng, chầm chậm chảy qua khắp cơ thể cậu.”
 
 “... Một luồng sáng dịu dàng... chảy qua khắp cơ thể tôi...”
 
@@ -36,7 +36,7 @@
 
 “Cảm nhận không khí nhẹ nhàng lưu chuyển, để bản thân hòa vào khoảng không gian.”
 
-“......”
+“...”
 
 
 
@@ -68,7 +68,7 @@
 
 “Tại sao các cậu lại nghĩ là tôi có tiền?”
 
-“Thôi đừng có giả vờ giả vịt nữa đi! Chẳng phải cậu đi hát quán bar một đêm kiếm được mấy ngàn tệ sao, tớ nghe người ta đồn mấy ông chủ toàn nhét tiền thẳng vào trong áo lót của cậu đấy thôi.”
+“Thôi đừng có giả vờ giả vịt nữa đi! Chẳng phải cậu đi hát quán bar một đêm kiếm được mấy ngàn tệ sao, tôi nghe người ta đồn mấy ông chủ toàn nhét tiền thẳng vào trong áo lót của cậu đấy thôi.”
 
 “Thế cơ đấy à... ha ha ha...”
 
@@ -82,7 +82,7 @@
 
 ![Panel 9](./media/image9.jpg)
 
-“... Tôi không sao, chỉ là thấy hơi chóng mặt thôi. Cái 'tâm pháp' này của cậu — à không, thiền định — có lẽ không hợp với tôi rồi. Nhưng vẫn cảm ơn cậu nhé, ít nhất thì cậu cũng thực lòng muốn giúp tôi. Haizz...”
+“... Tôi không sao, chỉ là thấy hơi chóng mặt thôi. Cái ‘tâm pháp’ này của cậu — à không, thiền định — có lẽ không hợp với tôi rồi. Nhưng vẫn cảm ơn cậu nhé, ít nhất thì cậu cũng thực lòng muốn giúp tôi. Haizz...”
 
 
 
@@ -102,11 +102,11 @@ Tôi dùng trái tim của chính mình,
 
 Để ngắm nhìn, để cảm nhận,
 
-Bạn đâu phải là tôi,
+Người đâu phải là tôi,
 
 Thì làm sao có thể thấu hiểu được...
 
-......”
+...”
 
 
 
@@ -150,7 +150,7 @@ Dẫu cho có là đớn đau, dẫu cho có là nước mắt,
 
 Thì đó cũng là nỗi đau thương thuộc về riêng tôi.”
 
-—— Vương Phi, ca khúc "Chấp Mê Bất Hối" (1993)
+— Vương Phi, ca khúc “Chấp Mê Bất Hối” (1993)
 
 
 
@@ -158,6 +158,6 @@ Thì đó cũng là nỗi đau thương thuộc về riêng tôi.”
 
 Giọng hát của cô thanh thoát, vang vọng mà lại vương chút khàn nhẹ, tựa như những hạt bụi li ti lững lờ trôi giữa vạt nắng mai.
 
-Bên ngoài khung cửa sổ, tiếng trùng ngâm nơi xa cùng thanh âm huyên náo của phố thị đan xen vào nhau, cả thành phố chìm trong nỗi bất an mơ hồ trước điềm báo Vân Trùng sắp giáng lâm.
+Bên ngoài khung cửa sổ, tiếng trùng kêu nơi xa cùng thanh âm huyên náo của phố thị đan xen vào nhau, cả thành phố chìm trong nỗi bất an mơ hồ trước điềm báo Vân Trùng sắp giáng lâm. Cậu lặng lẽ ngắm nhìn Nguyệt Nha Nhi đứng ngược sáng, ánh nắng hắt lên vai cô tạo thành một vầng sáng mờ ảo, đường nét dịu dàng mà mông lung.
 
-Ánh mắt cậu chăm chú dõi theo Nguyệt Nha Nhi đứng ngược sáng, ánh dương hắt lên vai cô tạo thành một vầng hào quang mờ ảo, phác họa nên một bóng hình dịu dàng mà cô tịch khôn cùng.
+Ánh mắt cậu chăm chú dừng lại trên bóng hình cô, mọi thứ xung quanh dần mờ nhòe rồi tan biến, chỉ còn lại dáng vẻ dịu dàng mà cô tịch khôn cùng ấy.

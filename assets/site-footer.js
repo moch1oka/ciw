@@ -7,7 +7,8 @@
       href: "https://www.patreon.com/wlop",
       title: {
         vi: "Trang Patreon: Đăng ký hàng tháng, hỗ trợ thẻ tín dụng, PayPal và thanh toán quốc tế.",
-        zh: "Patreon 网站：按月订阅，支持信用卡、PayPal 等国际支付。"
+        zh: "Patreon 网站：按月订阅，支持信用卡、PayPal 等国际支付。",
+        en: "Patreon: Monthly subscription supporting credit cards, PayPal, and international payments."
       }
     },
     {
@@ -17,7 +18,8 @@
       href: "https://wlop.gumroad.com/",
       title: {
         vi: "Trang Gumroad: Mua trực tiếp tác phẩm, hỗ trợ thẻ tín dụng, PayPal và thanh toán quốc tế.",
-        zh: "Gumroad 网站：直接购买作品，支持信用卡、PayPal 等国际支付。"
+        zh: "Gumroad 网站：直接购买作品，支持信用卡、PayPal 等国际支付。",
+        en: "Gumroad: Direct purchase supporting credit cards, PayPal, and international payments."
       }
     },
     { divider: true },
@@ -28,7 +30,8 @@
       href: "https://wlop.huotan.net/",
       title: {
         vi: "Trang HuoTan: Mua trực tiếp tác phẩm, hỗ trợ WeChat Pay và Alipay.",
-        zh: "货摊网：直接购买作品，支持微信支付和支付宝。"
+        zh: "货摊网：直接购买作品，支持微信支付和支付宝。",
+        en: "HuoTan: Direct purchase supporting WeChat Pay and Alipay."
       }
     },
     {
@@ -38,7 +41,8 @@
       href: "https://azz.net/wlop",
       title: {
         vi: "Trang AZZ: Đăng ký hàng tháng, hỗ trợ WeChat Pay và Alipay.",
-        zh: "爱赞助网站：按月订阅，支持微信支付和支付宝。"
+        zh: "爱赞助网站：按月订阅，支持微信支付和支付宝。",
+        en: "AZZ: Monthly subscription supporting WeChat Pay and Alipay."
       }
     }
   ];
@@ -46,17 +50,20 @@
   const linkMap = new Map(footerLinks.filter((item) => item.key).map((item) => [item.key, item]));
   const copyrightText = {
     vi: "© WLOP. Toàn bộ nội dung và bản quyền liên quan trên trang web này thuộc về WLOP. Mọi hành vi sao chép, tái bản, cải biên hoặc sử dụng cho mục đích thương mại khi chưa được phép đều bị nghiêm cấm. Bảo lưu mọi quyền.",
-    zh: "© WLOP。本网站全部内容及相关权益归 WLOP 所有，未经授权不得转载、复制、改编或用于商业用途。保留所有权利。"
+    zh: "© WLOP。本网站全部内容及相关权益归 WLOP 所有，未经授权不得转载、复制、改编或用于商业用途。保留所有权利。",
+    en: "© WLOP. All content and related rights on this website belong to WLOP. Unauthorized reproduction, redistribution, adaptation, or commercial use is strictly prohibited. All rights reserved."
   };
   const contactText = {
     vi: "Liên hệ:",
-    zh: "联系我："
+    zh: "联系我：",
+    en: "Contact:"
   };
   const contactEmail = "ZYDNQ5010@gmail.com";
 
   function getCurrentFooterLanguage() {
     const htmlLang = document.documentElement.lang || "";
     if (/^vi\b/i.test(htmlLang)) return "vi";
+    if (/^en\b/i.test(htmlLang)) return "en";
     return "zh";
   }
 
@@ -168,5 +175,11 @@
       : null;
     if (!languageButton) return;
     window.setTimeout(applyFooterLanguage, 0);
+  });
+
+  document.addEventListener("change", (event) => {
+    if (event.target && event.target.classList && event.target.classList.contains("language-select")) {
+      window.setTimeout(applyFooterLanguage, 0);
+    }
   });
 }());

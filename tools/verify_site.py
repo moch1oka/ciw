@@ -86,9 +86,10 @@ def main():
                 with open(cd_path, "r", encoding="utf-8") as f:
                     cd = json.load(f)
                 langs = cd.get("available_languages", [])
-                if "vi" not in langs or "zh" not in langs:
-                    errors.append(f"[{ch}] chapter_data.json missing vi or zh in available_languages: {langs}")
-                for lang in ["en", "es", "fr", "ru", "ar", "ja", "ko", "ptBR"]:
+                for req_l in ["vi", "zh", "en"]:
+                    if req_l not in langs:
+                        errors.append(f"[{ch}] chapter_data.json missing '{req_l}' in available_languages: {langs}")
+                for lang in ["es", "fr", "ru", "ar", "ja", "ko", "ptBR"]:
                     if lang in langs:
                         errors.append(f"[{ch}] Obsolete language '{lang}' still in chapter_data.json")
             except Exception as e:

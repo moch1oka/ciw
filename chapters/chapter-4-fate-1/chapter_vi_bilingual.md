@@ -112,7 +112,7 @@
 
 
 
-**VI**: “Lúc đó đầu óc tôi trống rỗng hoàn toàn. Đến khi kịp nhận ra trong tay vẫn đang nắm chiếc máy ảnh thì bọn người Trương Lương đã quay lưng chuẩn bị đi rồi, rốt cuộc chỉ kịp chớp vội vài tấm lúc họ quay lưng đi.”
+**VI**: “Lúc đó đầu óc tôi trống rỗng hoàn toàn. Đến khi kịp nhận ra trong tay vẫn đang nắm chiếc máy ảnh thì Trương Lương và người đi cùng đã xoay người chuẩn bị rời đi rồi, cuối cùng tôi chỉ kịp chớp vội vài tấm lúc họ quay lưng đi.”
 
 **ZH**: “当时我脑子一片空白。等我反应过来手里还攥着相机的时候，张良他们已经转身要走了，最后只来得及在他们背过去的时候抓了几张。”
 
@@ -248,7 +248,7 @@
 
 
 
-**VI**: Nói đến đây cậu ngập ngừng một chút, ánh mắt rơi xuống mặt đường ẩm ướt lấp lánh dưới bậc thềm,
+**VI**: Nói đến đây cậu ngập ngừng một chút, ánh mắt rơi xuống mặt đường ẩm ướt lấp lánh dưới bậc thềm:
 
 **ZH**: 他说到这里顿了一下，目光落在台阶下潮湿发亮的地面上，
 
@@ -292,7 +292,7 @@
 
 
 
-**VI**: Nguyệt Nha Nhi hiển nhiên đã quá quen thuộc với loại ánh mắt này. Cô không ngẩng đầu lên, chỉ kéo vành mũ thấp xuống thêm một chút, động tác rất nhẹ nhưng mang theo sự kháng cự mang tính bản năng, như muốn giấu mình sâu hơn vào trong bóng tối. Mãi cho đến khi người kia xách túi nilon thong thả đi xa, cô mới ngước mắt lên lại, vẻ mặt thoáng chút bực bội nhàn nhạt, nhưng rất nhanh đã chìm xuống.
+**VI**: Nguyệt Nha Nhi hiển nhiên đã quá quen thuộc với loại ánh mắt này. Cô không ngẩng đầu lên, chỉ kéo vành mũ thấp xuống thêm một chút, động tác rất nhẹ nhưng ẩn chứa sự kháng cự theo bản năng, như muốn giấu mình sâu hơn vào trong bóng tối. Mãi cho đến khi người kia xách túi nilon thong thả đi xa, cô mới ngước mắt lên lại, vẻ mặt thoáng chút bực bội nhàn nhạt, nhưng rất nhanh đã chìm xuống.
 
 **ZH**: 月牙儿显然很熟悉这种目光。她没有抬头，只是把帽檐又往下压了压，动作很轻，却带着一种本能的抗拒，像是想把自己再往阴影里藏深一点。直到那人提着塑料袋慢悠悠走远，她才重新抬起眼，神情里有一点淡淡的不耐，却很快又沉了下去。
 
@@ -334,7 +334,7 @@
 
 
 
-**VI**: “Hóa ra học sinh giỏi giang, cũng làm mấy chuyện này cơ đấy.”
+**VI**: “Hóa ra học sinh ưu tú cũng làm mấy chuyện này cơ đấy.”
 
 **ZH**: “原来高材生，也会做这种事。”
 
@@ -514,7 +514,7 @@
 
 
 
-**VI**: “Nếu như có……” Cậu ngập ngừng, giọng nhỏ lại một chút, “Phần của tôi cũng đưa hết cho cậu.”
+**VI**: “Nếu như có...” Cậu ngập ngừng, giọng nhỏ lại một chút, “Phần của tôi cũng đưa hết cho cậu.”
 
 **ZH**: “要是有的话……”他顿了顿，声音低下来一点，“我的那份也给你。”
 
@@ -572,7 +572,7 @@
 
 
 
-**VI**: “Cậu nhìn hai chúng ta xem, một người thì ngồi trước cửa hàng tiện lợi đợi cơm hộp giảm giá nửa giá, một người thì tất tả chạy đến quán bar bán nụ cười. Chuyện giải cứu thế giới thế này, nghĩ thế nào cũng không thể đến lượt chúng ta. Chẳng phải nên để dành cho những kẻ đứng trên cao kia, những kẻ đang tận hưởng thế giới này sao? Thế giới là của bọn họ, đương nhiên cũng nên do bọn họ đi cứu.”
+**VI**: “Cậu nhìn hai chúng ta xem, một người thì ngồi trước cửa hàng tiện lợi đợi cơm hộp giảm nửa giá, một người thì tất tả chạy đến quán bar bán nụ cười. Chuyện giải cứu thế giới thế này, nghĩ thế nào cũng không thể đến lượt chúng ta. Chẳng phải nên để dành cho những kẻ đứng trên cao kia, những kẻ đang tận hưởng thế giới này sao? Thế giới là của bọn họ, đương nhiên cũng nên do bọn họ đi cứu.”
 
 **ZH**: “你看看我们两个，一个坐在便利店门口等半价便当，一个赶着去酒吧卖笑。拯救世界这种事，怎么想也不该轮到我们。不是更应该留给那些站在高处、正在享受这个世界的人吗？世界是他们的，当然也该由他们去救。”
 
@@ -598,13 +598,13 @@
 
 ![Panel 13](./media/image13.jpg)
 
-**VI**: Màn đêm đã hoàn toàn buông xuống. Ánh sáng trắng của cửa hàng tiện lợi rọi lên nửa khuôn mặt cô, vành mũ lại kéo xuống thật thấp, che khuất phần lớn ánh mắt trong đáy mắt. Hi Dương quay đầu lại, dường như muốn vượt qua mảng bóng tối đó để nhìn rõ đôi mắt cô. Cậu nhìn cô một hồi, giọng nói cũng nhỏ lại theo, thậm chí còn mang theo một chút ngập ngừng thăm dò:
+**VI**: Màn đêm đã hoàn toàn buông xuống. Ánh sáng trắng của cửa hàng tiện lợi rọi lên nửa khuôn mặt cô, vành mũ lại kéo xuống thật thấp, che khuất quá nửa thần sắc trong đôi mắt cô. Hi Dương quay đầu lại, dường như muốn vượt qua mảng bóng tối đó để nhìn rõ đôi mắt cô. Cậu nhìn cô một hồi, giọng nói cũng nhỏ lại theo, thậm chí còn mang theo một chút ngập ngừng thăm dò:
 
 **ZH**: 夜色已经完全沉下来了。便利店的白光照着她半张脸，帽檐却压得很低，把她眼里的神色遮去了大半。希扬转过头，像是想越过那片阴影，看清她的眼睛。他看了她一会儿，声音也跟着轻了下来，甚至带着一点试探的意味：
 
 
 
-**VI**: “Nếu như…… Ý tôi là nếu như, thực sự có một cơ hội như vậy rơi vào tay cậu, không cần cậu phải làm chuyện gì kinh thiên động địa, chỉ cần nhấc tay một cái là có thể thay thế giới này đưa ra một lựa chọn đúng đắn——cậu có làm không?”
+**VI**: “Nếu như... Ý tôi là nếu như, thực sự có một cơ hội như vậy rơi vào tay cậu, không cần cậu phải làm chuyện gì kinh thiên động địa, chỉ cần nhấc tay một cái là có thể thay thế giới này đưa ra một lựa chọn đúng đắn — cậu có làm không?”
 
 **ZH**: “如果……我是说如果，真的有这样一个机会落到你手里，并不需要你做什么惊天动地的事，只要你举手之间，就能替这个世界做一个正确的选择——你会吗？”
 
@@ -636,7 +636,7 @@
 
 
 
-**VI**: “Thôi bỏ đi.” Cô khẽ nói, “Chắc cậu cũng từng nghe qua câu nói này rồi——Đời người là một tấm áo bào hoa lệ, nhưng bò đầy rận rệp.”
+**VI**: “Thôi bỏ đi.” Cô khẽ nói, “Chắc cậu cũng từng nghe qua câu nói này rồi — Đời người là một tấm áo bào hoa lệ, nhưng bò đầy rận rệp.”
 
 **ZH**: “算了。”她轻声道，“你应该听过这么一句话——生命是一袭华美的袍，爬满了蚤子。”
 
@@ -654,13 +654,13 @@
 
 
 
-**VI**: Ánh đèn trắng lạnh của cửa hàng tiện lợi phác họa nên đường nét thanh mảnh của thiếu niên, trong giọng nói của cậu mang theo một sự kiên định cố chấp lạ thường.
+**VI**: Ánh đèn trắng lạnh của cửa hàng tiện lợi phác họa nên đường nét thanh mảnh của thiếu niên, trong giọng nói của cậu có một sự bình tĩnh đầy cố chấp.
 
 **ZH**: 便利店冷白的灯光勾勒出少年清瘦的轮廓，他的声音里有一种很固执的平静。
 
 
 
-**VI**: “Tất cả chúng ta đều đang sống trong cống rãnh,” Cậu nói, “nhưng vẫn luôn có những kẻ ngước nhìn lên những vì sao.”
+**VI**: “Tất cả chúng ta đều đang sống trong cống rãnh,” cậu nói, “nhưng vẫn có những người ngước nhìn lên những vì sao.”
 
 **ZH**: “我们都生活在阴沟里，”他说，“但仍有人在仰望星空。”
 
@@ -694,7 +694,7 @@
 
 ![Panel 16](./media/image16.jpg)
 
-**VI**: Hi Dương vẫn ngồi trên bậc thềm trước cửa hàng tiện lợi, bộ đồng phục học sinh trên người đã giặt đến bạc màu, bờ vai gầy guộc, bên chân là chai nước khoáng đã dùng đi dùng lại nhiều lần. Nhìn thế nào cũng chỉ là một thiếu niên túng thiếu, thậm chí có phần lếch thếch, ngồi đó đợi cơm hộp giảm giá nửa giá sau bảy giờ rưỡi——thực sự chẳng thể nói là vẻ vang thể diện, thậm chí còn mang theo chút buồn cười khó tả.
+**VI**: Hi Dương vẫn ngồi trên bậc thềm trước cửa hàng tiện lợi, bộ đồng phục học sinh trên người đã giặt đến bạc màu, bờ vai gầy guộc, bên chân là chai nước khoáng đã dùng đi dùng lại nhiều lần. Nhìn thế nào cũng chỉ là một thiếu niên tằn tiện quá mức, thậm chí có phần chật vật, ngồi đó đợi cơm hộp giảm nửa giá sau bảy giờ rưỡi — thực sự chẳng thể nói là vẻ vang thể diện, thậm chí còn mang theo chút buồn cười khó tả.
 
 **ZH**: 希扬还坐在便利店门口的台阶上， 身上那件校服已经洗得有些发白， 肩背清瘦，脚边放着那个反复用了许多次的矿泉水瓶。怎么看都只是个过分节俭、甚至有些落魄的少年，坐在那里等七点半后的半价便当 —— 实在谈不上体面，甚至还带着一点说不出的好笑。
 
@@ -736,6 +736,6 @@
 
 
 
-**VI**: “Tất cả chúng ta đều đang sống trong cống rãnh, nhưng vẫn luôn có những kẻ ngước nhìn lên những vì sao.” — Oscar Wilde (1892)
+**VI**: “Tất cả chúng ta đều đang sống trong cống rãnh, nhưng vẫn có những người ngước nhìn lên những vì sao.” — Oscar Wilde (1892)
 
 **ZH**: 我们都生活在阴沟里，但仍有人仰望星空。 - 奥斯卡·王尔德（1892）

@@ -16,7 +16,7 @@
 
 
 
-**VI**: Bản lề cửa phát ra một tiếng ma sát kim loại khe khẽ, tựa như một đốt sống rỉ sét bị người ta gượng gạo vặn mở. Trong không khí phảng phất mùi gỉ sét kim loại đặc trưng của nhà xưởng, lẫn với mùi ngai ngái của đồ điện tử cũ kỹ, lạnh lẽo đến mức khiến lòng người sinh ra cảm giác xa lạ tách biệt.
+**VI**: Bản lề cửa phát ra một tiếng ma sát kim loại khe khẽ, tựa như một đốt sống gỉ sét bị người ta gượng gạo vặn mở. Trong không khí phảng phất mùi gỉ sét kim loại đặc trưng của nhà xưởng, lẫn với mùi ngai ngái của đồ điện tử cũ kỹ, lạnh lẽo đến mức khiến lòng người sinh ra cảm giác xa lạ tách biệt.
 
 **ZH**: 门轴发出一声细微的金属摩擦声，像某种生锈的脊骨被硬生生拧开。空气中弥漫着工厂特有的金属锈味，夹杂着老旧电器散发的气息，冷清得令人心生疏离。
 
@@ -106,7 +106,7 @@
 
 
 
-**VI**: “Trừ tà thì cũng cần đấy, nhưng tôi có cách giải quyết mang tính 'vật lý' hơn nhiều.”
+**VI**: “Trừ tà thì cũng cần đấy, nhưng tôi có cách giải quyết mang tính ‘vật lý’ hơn nhiều.”
 
 **ZH**: “驱邪是要的，不过我有更物理的办法。”
 
@@ -120,7 +120,7 @@
 
 ![Panel 8](./media/image8.jpg)
 
-**VI**: “Nhìn kìa, có các vị 'đại thần' này trấn tọa ở đây, trong vòng bán kính trăm mét quỷ thần cũng chẳng dám bén mảng tới gần đâu.”
+**VI**: “Nhìn kìa, có các vị ‘đại thần’ này trấn tọa ở đây, trong vòng bán kính trăm mét quỷ thần cũng chẳng dám bén mảng tới gần đâu.”
 
 **ZH**: “看，有这些大神们坐镇，方圆百米鬼神莫近。”
 
@@ -140,7 +140,7 @@
 
 
 
-**VI**: Cô dõi theo ngón tay chỉ của cậu, nhìn thấy một bức ảnh đen trắng đã cũ kỹ, trên mặt phủ một lớp bụi mỏng. Trong bức ảnh là Hội nghị Solvay lần thứ 5 năm 1927, quy tụ cả một dàn cự phách vĩ đại nhất của nền vật lý thế giới — Einstein, Schrödinger, Bohr, Heisenberg... Họ ngồi ngay ngắn bên nhau, nghiêm nghị nhìn thẳng vào ống kính, toát lên một vẻ uy nghiêm lãnh đạm đầy khí phách.
+**VI**: Cô dõi theo ngón tay chỉ của cậu, nhìn thấy một bức ảnh đen trắng đã cũ kỹ, trên mặt phủ một lớp bụi mỏng. Trong bức ảnh là Hội nghị Solvay lần thứ 5 năm 1927, quy tụ những bậc thầy kiệt xuất của giới vật lý — Einstein, Schrödinger, Bohr, Heisenberg... Họ ngồi ngay ngắn bên nhau, nghiêm nghị nhìn thẳng vào ống kính, toát lên vẻ uy nghiêm lạnh lùng.
 
 **ZH**: 她顺着他的手指望过去，看到一张陈旧的黑白照片，上面蒙了一层淡淡的灰。照片里是1927年第五届索尔维会议，一群物理学界的巨匠——爱因斯坦、薛定谔、玻尔、海森堡——正坐在一起，面无表情地直视镜头，神情里透着某种冷峻的威严。
 
@@ -148,7 +148,7 @@
 
 ![Panel 10](./media/image10.jpg)
 
-**VI**: “Được rồi... Cách này quả thực rất là 'vật lý'...”
+**VI**: “Được rồi... Cách này quả thực rất là ‘vật lý’...”
 
 **ZH**: “好吧，这确实很物理……”
 
@@ -250,7 +250,7 @@
 
 
 
-**VI**: “Con lông đen tên là Sâm Túc Tứ (Betelgeuse), còn con lông vàng tên là Mộc Vệ Nhị (Europa).”
+**VI**: “Con lông đen tên là Sâm Tú Tứ, còn con lông cam tên là Mộc Vệ Nhị.”
 
 **ZH**: “黑的叫参宿四，橘的叫木卫二。”
 
@@ -262,7 +262,7 @@
 
 
 
-**VI**: “Cậu không hiểu đâu, tên của các vì tinh tú mới là thứ lãng mạn nhất trần đời.”
+**VI**: “Cậu không hiểu đâu, tên của các vì sao mới là thứ lãng mạn nhất.”
 
 **ZH**: “你不懂，星星的名字才是最浪漫的。”
 
@@ -282,7 +282,7 @@
 
 
 
-**VI**: Cô cúi đầu vuốt ve dọc sống lưng chú mèo đen, dùng đầu ngón tay cảm nhận lớp lông mềm mại và ấm áp của nó, dường như chẳng hề nhận ra trong giọng nói của chính mình đang thoáng gợn lên một nỗi bi thương trầm lắng khôn nguôi.
+**VI**: Cô cúi đầu vuốt ve dọc sống lưng chú mèo đen, dùng đầu ngón tay cảm nhận lớp lông mềm mại và ấm áp của nó, mà chẳng hề nhận ra trong giọng nói của mình đang thoáng gợn lên chút buồn bã hờ hững.
 
 **ZH**: 她低头抚摸着黑猫的背，用指尖感受它柔软而温热的皮毛，没察觉到自己声音里透出一丝漫不经心的悲哀。
 

@@ -50,7 +50,7 @@ Hi Dương ngẩng đầu lên.
 
 Nguyệt Nha Nhi kéo vành mũ thấp xuống một chút, giọng nói rất nhẹ, như thể đang hồi tưởng lại khoảnh khắc ấy.
 
-“Lúc đó đầu óc tôi trống rỗng hoàn toàn. Đến khi kịp nhận ra trong tay vẫn đang nắm chiếc máy ảnh thì bọn người Trương Lương đã quay lưng chuẩn bị đi rồi, rốt cuộc chỉ kịp chớp vội vài tấm lúc họ quay lưng đi.”
+“Lúc đó đầu óc tôi trống rỗng hoàn toàn. Đến khi kịp nhận ra trong tay vẫn đang nắm chiếc máy ảnh thì Trương Lương và người đi cùng đã xoay người chuẩn bị rời đi rồi, cuối cùng tôi chỉ kịp chớp vội vài tấm lúc họ quay lưng đi.”
 
 Hi Dương rút riêng vài tấm đó ra, cúi đầu chăm chú nhìn một hồi. Trên nền ảnh trắng bệch mờ mịt, quả nhiên vẫn còn lờ mờ in hằn hai bóng lưng, một cao một thấp, viền ngoài tản mác, tựa như nhìn qua một giấc mộng cũ, miễn cưỡng còn nhận ra dáng dấp con người.
 
@@ -102,7 +102,7 @@ Hi Dương lắc đầu.
 
 “Giáo sư Bạch tin tôi.”
 
-Nói đến đây cậu ngập ngừng một chút, ánh mắt rơi xuống mặt đường ẩm ướt lấp lánh dưới bậc thềm,
+Nói đến đây cậu ngập ngừng một chút, ánh mắt rơi xuống mặt đường ẩm ướt lấp lánh dưới bậc thềm:
 
 “Chỉ là không có cách nào tiếp tục được nữa. Tổ công tác chỉ là tạm thời, thiết bị, địa điểm, nhân lực, tất cả đều phải báo cáo lên cấp trên. Nếu cứ mãi không thể tái hiện lại được kết quả, thì không thể tiêu tốn tài nguyên vô ích mãi như thế được.”
 
@@ -120,7 +120,7 @@ Cửa tự động của cửa hàng tiện lợi lại mở ra một lần nữ
 
 Người đó liếc nhìn Hi Dương trước, sau đó ánh mắt lập tức dừng lại trên người Nguyệt Nha Nhi, mang theo sự soi mói không hề che giấu đầy vẻ tò mò thích thú, quét từ vành mũ, áo khoác, quần dài, cho tới tận cây đàn bass màu trắng bên chân cô, tựa như đang nhìn một thứ gì đó vốn không nên xuất hiện ở nơi này.
 
-Nguyệt Nha Nhi hiển nhiên đã quá quen thuộc với loại ánh mắt này. Cô không ngẩng đầu lên, chỉ kéo vành mũ thấp xuống thêm một chút, động tác rất nhẹ nhưng mang theo sự kháng cự mang tính bản năng, như muốn giấu mình sâu hơn vào trong bóng tối. Mãi cho đến khi người kia xách túi nilon thong thả đi xa, cô mới ngước mắt lên lại, vẻ mặt thoáng chút bực bội nhàn nhạt, nhưng rất nhanh đã chìm xuống.
+Nguyệt Nha Nhi hiển nhiên đã quá quen thuộc với loại ánh mắt này. Cô không ngẩng đầu lên, chỉ kéo vành mũ thấp xuống thêm một chút, động tác rất nhẹ nhưng ẩn chứa sự kháng cự theo bản năng, như muốn giấu mình sâu hơn vào trong bóng tối. Mãi cho đến khi người kia xách túi nilon thong thả đi xa, cô mới ngước mắt lên lại, vẻ mặt thoáng chút bực bội nhàn nhạt, nhưng rất nhanh đã chìm xuống.
 
 Giữa hai người rơi vào im lặng một hồi.
 
@@ -134,7 +134,7 @@ Hi Dương liếc nhìn chiếc đồng hồ điện tử đang nhảy số ở 
 
 Nguyệt Nha Nhi ngẩn ra một giây, rồi khẽ bật cười khúc khích.
 
-“Hóa ra học sinh giỏi giang, cũng làm mấy chuyện này cơ đấy.”
+“Hóa ra học sinh ưu tú cũng làm mấy chuyện này cơ đấy.”
 
 Hi Dương không đáp lời trêu chọc, chỉ nhìn cô, khẽ hỏi:
 
@@ -204,7 +204,7 @@ Nguyệt Nha Nhi nhìn cậu, không nhịn được lại bồi thêm một câ
 
 Hi Dương ngớ người ra một nhịp, vành tai lờ mờ nóng lên, nhưng vẻ mặt vẫn nghiêm túc đứng đắn.
 
-“Nếu như có……” Cậu ngập ngừng, giọng nhỏ lại một chút, “Phần của tôi cũng đưa hết cho cậu.”
+“Nếu như có...” Cậu ngập ngừng, giọng nhỏ lại một chút, “Phần của tôi cũng đưa hết cho cậu.”
 
 Nguyệt Nha Nhi nhịn cười, cúi đầu kéo vành mũ, chỉ cảm thấy cái vẻ nghiêm túc của người này có chút buồn cười thú vị.
 
@@ -230,7 +230,7 @@ Nguyệt Nha Nhi nghe xong, bật cười khẽ một tiếng, nụ cười ấy
 
 Cô thu những tấm ảnh lại ôm vào lòng, hai tay ôm lấy đầu gối, ánh mắt dõi về phía ánh đèn mờ ảo bên kia đường.
 
-“Cậu nhìn hai chúng ta xem, một người thì ngồi trước cửa hàng tiện lợi đợi cơm hộp giảm giá nửa giá, một người thì tất tả chạy đến quán bar bán nụ cười. Chuyện giải cứu thế giới thế này, nghĩ thế nào cũng không thể đến lượt chúng ta. Chẳng phải nên để dành cho những kẻ đứng trên cao kia, những kẻ đang tận hưởng thế giới này sao? Thế giới là của bọn họ, đương nhiên cũng nên do bọn họ đi cứu.”
+“Cậu nhìn hai chúng ta xem, một người thì ngồi trước cửa hàng tiện lợi đợi cơm hộp giảm nửa giá, một người thì tất tả chạy đến quán bar bán nụ cười. Chuyện giải cứu thế giới thế này, nghĩ thế nào cũng không thể đến lượt chúng ta. Chẳng phải nên để dành cho những kẻ đứng trên cao kia, những kẻ đang tận hưởng thế giới này sao? Thế giới là của bọn họ, đương nhiên cũng nên do bọn họ đi cứu.”
 
 Hi Dương không đáp lời, chỉ lặng lẽ nhìn cô.
 
@@ -242,9 +242,9 @@ Giọng của Nguyệt Nha Nhi dần dần trầm xuống, nhẹ đến mức t�
 
 ![Panel 13](./media/image13.jpg)
 
-Màn đêm đã hoàn toàn buông xuống. Ánh sáng trắng của cửa hàng tiện lợi rọi lên nửa khuôn mặt cô, vành mũ lại kéo xuống thật thấp, che khuất phần lớn ánh mắt trong đáy mắt. Hi Dương quay đầu lại, dường như muốn vượt qua mảng bóng tối đó để nhìn rõ đôi mắt cô. Cậu nhìn cô một hồi, giọng nói cũng nhỏ lại theo, thậm chí còn mang theo một chút ngập ngừng thăm dò:
+Màn đêm đã hoàn toàn buông xuống. Ánh sáng trắng của cửa hàng tiện lợi rọi lên nửa khuôn mặt cô, vành mũ lại kéo xuống thật thấp, che khuất quá nửa thần sắc trong đôi mắt cô. Hi Dương quay đầu lại, dường như muốn vượt qua mảng bóng tối đó để nhìn rõ đôi mắt cô. Cậu nhìn cô một hồi, giọng nói cũng nhỏ lại theo, thậm chí còn mang theo một chút ngập ngừng thăm dò:
 
-“Nếu như…… Ý tôi là nếu như, thực sự có một cơ hội như vậy rơi vào tay cậu, không cần cậu phải làm chuyện gì kinh thiên động địa, chỉ cần nhấc tay một cái là có thể thay thế giới này đưa ra một lựa chọn đúng đắn——cậu có làm không?”
+“Nếu như... Ý tôi là nếu như, thực sự có một cơ hội như vậy rơi vào tay cậu, không cần cậu phải làm chuyện gì kinh thiên động địa, chỉ cần nhấc tay một cái là có thể thay thế giới này đưa ra một lựa chọn đúng đắn — cậu có làm không?”
 
 Nguyệt Nha Nhi không trả lời ngay.
 
@@ -258,15 +258,15 @@ Cô cúi đầu, nét mặt dưới vành mũ vẫn không thể nhìn rõ. Rấ
 
 Nguyệt Nha Nhi nói xong câu này, chính cô cũng lặng đi một giây. Dường như bỗng cảm thấy lời này nói ra quá nặng nề, cô bèn cúi đầu cười khẽ, ngữ điệu cũng nhạt bớt vài phần.
 
-“Thôi bỏ đi.” Cô khẽ nói, “Chắc cậu cũng từng nghe qua câu nói này rồi——Đời người là một tấm áo bào hoa lệ, nhưng bò đầy rận rệp.”
+“Thôi bỏ đi.” Cô khẽ nói, “Chắc cậu cũng từng nghe qua câu nói này rồi — Đời người là một tấm áo bào hoa lệ, nhưng bò đầy rận rệp.”
 
 Hi Dương lặng lẽ nhìn cô, một lúc sau mới trầm giọng mở lời:
 
 “Vậy thì cậu chắc cũng từng nghe qua câu này.”
 
-Ánh đèn trắng lạnh của cửa hàng tiện lợi phác họa nên đường nét thanh mảnh của thiếu niên, trong giọng nói của cậu mang theo một sự kiên định cố chấp lạ thường.
+Ánh đèn trắng lạnh của cửa hàng tiện lợi phác họa nên đường nét thanh mảnh của thiếu niên, trong giọng nói của cậu có một sự bình tĩnh đầy cố chấp.
 
-“Tất cả chúng ta đều đang sống trong cống rãnh,” Cậu nói, “nhưng vẫn luôn có những kẻ ngước nhìn lên những vì sao.”
+“Tất cả chúng ta đều đang sống trong cống rãnh,” cậu nói, “nhưng vẫn có những người ngước nhìn lên những vì sao.”
 
 Nguyệt Nha Nhi hơi ngẩn người một thoáng.
 
@@ -284,7 +284,7 @@ Cô im lặng hồi lâu, rốt cuộc không nói thêm lời nào nữa, chỉ
 
 ![Panel 16](./media/image16.jpg)
 
-Hi Dương vẫn ngồi trên bậc thềm trước cửa hàng tiện lợi, bộ đồng phục học sinh trên người đã giặt đến bạc màu, bờ vai gầy guộc, bên chân là chai nước khoáng đã dùng đi dùng lại nhiều lần. Nhìn thế nào cũng chỉ là một thiếu niên túng thiếu, thậm chí có phần lếch thếch, ngồi đó đợi cơm hộp giảm giá nửa giá sau bảy giờ rưỡi——thực sự chẳng thể nói là vẻ vang thể diện, thậm chí còn mang theo chút buồn cười khó tả.
+Hi Dương vẫn ngồi trên bậc thềm trước cửa hàng tiện lợi, bộ đồng phục học sinh trên người đã giặt đến bạc màu, bờ vai gầy guộc, bên chân là chai nước khoáng đã dùng đi dùng lại nhiều lần. Nhìn thế nào cũng chỉ là một thiếu niên tằn tiện quá mức, thậm chí có phần chật vật, ngồi đó đợi cơm hộp giảm nửa giá sau bảy giờ rưỡi — thực sự chẳng thể nói là vẻ vang thể diện, thậm chí còn mang theo chút buồn cười khó tả.
 
 Thế nhưng ngay trong khoảnh khắc ấy, Nguyệt Nha Nhi bỗng cảm thấy, người này khác hẳn với tất cả những ai cô từng gặp trước đây.
 
@@ -298,4 +298,4 @@ Cậu đang ngước nhìn lên những vì sao.
 
 “Đời người là một tấm áo bào hoa lệ, nhưng bò đầy rận rệp.” — Trương Ái Linh (1940)
 
-“Tất cả chúng ta đều đang sống trong cống rãnh, nhưng vẫn luôn có những kẻ ngước nhìn lên những vì sao.” — Oscar Wilde (1892)
+“Tất cả chúng ta đều đang sống trong cống rãnh, nhưng vẫn có những người ngước nhìn lên những vì sao.” — Oscar Wilde (1892)

@@ -5,7 +5,8 @@
   "title_en": "Chapter 2: Cloud Dwellers · Part 1",
   "available_languages": [
     "zh",
-    "vi"
+    "vi",
+    "en"
   ],
   "panel_count": 16,
   "panels": [
@@ -24,7 +25,12 @@
         "vi": [
           "Cạch.",
           "“Mời vào.”",
-          "Bản lề cửa phát ra một tiếng ma sát kim loại khe khẽ, tựa như một đốt sống rỉ sét bị người ta gượng gạo vặn mở. Trong không khí phảng phất mùi gỉ sét kim loại đặc trưng của nhà xưởng, lẫn với mùi ngai ngái của đồ điện tử cũ kỹ, lạnh lẽo đến mức khiến lòng người sinh ra cảm giác xa lạ tách biệt."
+          "Bản lề cửa phát ra một tiếng ma sát kim loại khe khẽ, tựa như một đốt sống gỉ sét bị người ta gượng gạo vặn mở. Trong không khí phảng phất mùi gỉ sét kim loại đặc trưng của nhà xưởng, lẫn với mùi ngai ngái của đồ điện tử cũ kỹ, lạnh lẽo đến mức khiến lòng người sinh ra cảm giác xa lạ tách biệt."
+        ],
+        "en": [
+          "Click.",
+          "“Come in.”",
+          "The hinge gave a faint metallic scrape, like a rusted spine being forced open. The air held the factory’s peculiar smell of oxidized metal, mingled with the stale odor of old electrical equipment. The desolation of the place made it feel alien."
         ]
       }
     },
@@ -36,7 +42,8 @@
       "poster_src": null,
       "texts": {
         "zh": [],
-        "vi": []
+        "vi": [],
+        "en": []
       }
     },
     {
@@ -47,7 +54,8 @@
       "poster_src": null,
       "texts": {
         "zh": [],
-        "vi": []
+        "vi": [],
+        "en": []
       }
     },
     {
@@ -66,6 +74,11 @@
           "[Bo mạch điện tử PCB phế liệu]",
           "[Mỏ hàn chì]",
           "[Linh kiện điện tử]"
+        ],
+        "en": [
+          "[Discarded PCB boards]",
+          "[Soldering iron]",
+          "[Electronic components]"
         ]
       }
     },
@@ -77,7 +90,8 @@
       "poster_src": null,
       "texts": {
         "zh": [],
-        "vi": []
+        "vi": [],
+        "en": []
       }
     },
     {
@@ -98,6 +112,12 @@
           "[Sách] Giải tích toán học",
           "[Sách] Lý thuyết trường",
           "[Máy hiện sóng Oscilloscope]"
+        ],
+        "en": [
+          "[Book] Collection of Difficult Problems",
+          "[Book] Mathematical Analysis",
+          "[Book] Field Theory",
+          "[Oscilloscope]"
         ]
       }
     },
@@ -123,8 +143,17 @@
           "“Ừ, đúng vậy. Khu này từ nhiều năm trước đã nằm trong diện quy hoạch cải tạo, nhưng rồi cứ bị đình trệ mãi. Mấy năm trước ở đây từng xảy ra một vụ án mạng, đến giờ vẫn chưa phá được án, thế nên chẳng ai dám thuê cả, giá thuê tự nhiên rẻ như bèo.”",
           "“Hả? Nhà có án mạng á? Cậu không kiêng kỵ gì sao? Có cần thỉnh một bức tượng Quan Âm về để trấn yểm không đấy?”",
           "Giọng cô nghe như đang nói đùa, nhưng trong ánh mắt lại vô thức để lộ chút cảnh giác và đề phòng. Ngoài cửa sổ, thanh âm náo động khi Vân Trùng sắp tới lờ mờ vọng lại, cả thành phố như bị bao phủ trong một nỗi hoang mang khó tả.",
-          "“Trừ tà thì cũng cần đấy, nhưng tôi có cách giải quyết mang tính 'vật lý' hơn nhiều.”",
+          "“Trừ tà thì cũng cần đấy, nhưng tôi có cách giải quyết mang tính ‘vật lý’ hơn nhiều.”",
           "“Mang tính vật lý hơn?”"
+        ],
+        "en": [
+          "“You live here? Isn’t this an industrial building?”",
+          "She wrinkled her nose slightly, her eyes roaming aimlessly over scattered, yellowed papers and cluttered instruments, briefly pausing on a dark water stain at the corner. Her brow furrowed subtly, a hint of unease threading through her casual tone.",
+          "“Yeah, it is. This place was scheduled for redevelopment years ago, but they never got around to it. A murder happened here a few years back, still unsolved. That scared everyone off, so the rent is really cheap.”",
+          "“A murder house? Doesn’t that bother you? Maybe you should put up a statue of Guanyin to keep the place quiet.”",
+          "She joked lightly, but her eyes betrayed an unspoken caution. Outside, faint murmurs from the approaching CloudInsect whispered through the city, casting a restless tension over everything.",
+          "“An exorcism may be in order, but I have a more physical solution.”",
+          "“More physical?”"
         ]
       }
     },
@@ -139,7 +168,10 @@
           "“看，有这些大神们坐镇，方圆百米鬼神莫近。”"
         ],
         "vi": [
-          "“Nhìn kìa, có các vị 'đại thần' này trấn tọa ở đây, trong vòng bán kính trăm mét quỷ thần cũng chẳng dám bén mảng tới gần đâu.”"
+          "“Nhìn kìa, có các vị ‘đại thần’ này trấn tọa ở đây, trong vòng bán kính trăm mét quỷ thần cũng chẳng dám bén mảng tới gần đâu.”"
+        ],
+        "en": [
+          "“With these masters around, no ghost or spirit would dare come within a hundred meters.”"
         ]
       }
     },
@@ -158,7 +190,12 @@
         "vi": [
           "[Bức ảnh] Hội nghị Solvay lần thứ 5 (Năm 1927)",
           "[Sơ đồ] Trục thời gian tiến trình phát triển của văn minh nhân loại",
-          "Cô dõi theo ngón tay chỉ của cậu, nhìn thấy một bức ảnh đen trắng đã cũ kỹ, trên mặt phủ một lớp bụi mỏng. Trong bức ảnh là Hội nghị Solvay lần thứ 5 năm 1927, quy tụ cả một dàn cự phách vĩ đại nhất của nền vật lý thế giới — Einstein, Schrödinger, Bohr, Heisenberg... Họ ngồi ngay ngắn bên nhau, nghiêm nghị nhìn thẳng vào ống kính, toát lên một vẻ uy nghiêm lãnh đạm đầy khí phách."
+          "Cô dõi theo ngón tay chỉ của cậu, nhìn thấy một bức ảnh đen trắng đã cũ kỹ, trên mặt phủ một lớp bụi mỏng. Trong bức ảnh là Hội nghị Solvay lần thứ 5 năm 1927, quy tụ những bậc thầy kiệt xuất của giới vật lý — Einstein, Schrödinger, Bohr, Heisenberg... Họ ngồi ngay ngắn bên nhau, nghiêm nghị nhìn thẳng vào ống kính, toát lên vẻ uy nghiêm lạnh lùng."
+        ],
+        "en": [
+          "[Photo] The Fifth Solvay Conference (1927)",
+          "[Image] Timeline of Human Civilization",
+          "Her eyes followed his finger, settling on the dusty black-and-white photo from the 1927 Solvay Conference, showcasing legendary physicists—Einstein, Schrödinger, Bohr, and Heisenberg—sitting sternly, eyes fixed forward with cold authority."
         ]
       }
     },
@@ -173,7 +210,10 @@
           "“好吧，这确实很物理……”"
         ],
         "vi": [
-          "“Được rồi... Cách này quả thực rất là 'vật lý'...”"
+          "“Được rồi... Cách này quả thực rất là ‘vật lý’...”"
+        ],
+        "en": [
+          "“All right. That is certainly… physical.”"
         ]
       }
     },
@@ -203,6 +243,16 @@
           "“Bây giờ thuê phòng bên ngoài khó khăn lắm. Nếu cậu không chê, thì trong lúc chưa tìm được phòng mới, có thể tạm thời ở lại đây. Chỗ phía bên cửa sổ kia của tôi vẫn còn một khoảng trống...”",
           "“... Cậu chắc chứ?”",
           "“Ừ.”"
+        ],
+        "en": [
+          "“I thought your university provided dormitories—why rent your own place?”",
+          "He glanced quietly at her gentle profile, lips subtly tightening and then relaxing, as if gathering the resolve to ask a lingering question.",
+          "“I don’t really get along with my roommates. Besides, I have to work part-time often, so it’s inconvenient to stay on campus.”",
+          "“Singing at bars?”",
+          "“You’re a good student—why ask about that?”",
+          "“It’s tough renting a place these days. If you don’t mind, you can stay here temporarily until you find somewhere else. There’s some space near the window…”",
+          "“…Are you sure?”",
+          "“Yeah.”"
         ]
       }
     },
@@ -224,6 +274,12 @@
           "[Cúp lưu niệm] Huy chương Vàng Olympic Vật lý",
           "[Hạt thức ăn cho mèo]",
           "[Bằng khen] Giải Nhất Kỳ thi Học sinh Giỏi Toán Quốc gia"
+        ],
+        "en": [
+          "Meow!",
+          "[Trophy] Physics Olympiad Gold Medal",
+          "[Cat Food]",
+          "[Certificate] First Prize, National Mathematics Competition"
         ]
       }
     },
@@ -247,10 +303,19 @@
           "“Con mèo này là do cậu nuôi à?”",
           "“Cũng không hẳn. Là mèo hoang đấy. Tôi hay cho chúng ăn, nên chúng quen hơi bén mùi thôi.”",
           "“Chúng có tên không?”",
-          "“Con lông đen tên là Sâm Túc Tứ (Betelgeuse), còn con lông vàng tên là Mộc Vệ Nhị (Europa).”",
+          "“Con lông đen tên là Sâm Tú Tứ, còn con lông cam tên là Mộc Vệ Nhị.”",
           "“Mèo đẹp thế này mà cậu đặt cho chúng cái tên kỳ quặc gì vậy trời...”",
-          "“Cậu không hiểu đâu, tên của các vì tinh tú mới là thứ lãng mạn nhất trần đời.”",
+          "“Cậu không hiểu đâu, tên của các vì sao mới là thứ lãng mạn nhất.”",
           "“Ối chà, dân tự nhiên kỹ thuật mà cũng biết lãng mạn cơ đấy à? Sao nào, cậu định nhặt cả dải Ngân Hà mang về nuôi luôn chắc?”"
+        ],
+        "en": [
+          "“Is this your cat?”",
+          "“Not exactly. They’re strays, but I feed them regularly, so they've gotten used to me.”",
+          "“Do they have names?”",
+          "“The black one’s Betelgeuse, and the orange one’s Europa.”",
+          "“They’re such beautiful cats. Why give them such strange names?”",
+          "“You wouldn’t understand. The names of stars are the most romantic names there are.”",
+          "“Wow, even a scientist knows romance? Planning to adopt an entire galaxy?”"
         ]
       }
     },
@@ -267,7 +332,11 @@
         ],
         "vi": [
           "“Sinh linh bé nhỏ tội nghiệp, rõ ràng xinh xắn thế này, mà cuối cùng vẫn chẳng có ai cần.”",
-          "Cô cúi đầu vuốt ve dọc sống lưng chú mèo đen, dùng đầu ngón tay cảm nhận lớp lông mềm mại và ấm áp của nó, dường như chẳng hề nhận ra trong giọng nói của chính mình đang thoáng gợn lên một nỗi bi thương trầm lắng khôn nguôi."
+          "Cô cúi đầu vuốt ve dọc sống lưng chú mèo đen, dùng đầu ngón tay cảm nhận lớp lông mềm mại và ấm áp của nó, mà chẳng hề nhận ra trong giọng nói của mình đang thoáng gợn lên chút buồn bã hờ hững."
+        ],
+        "en": [
+          "“Poor little thing. So beautiful, yet still unwanted.”",
+          "She bent down, gently caressing the black cat’s soft, warm fur, oblivious to the quiet sadness creeping into her voice."
         ]
       }
     },
@@ -283,6 +352,9 @@
         ],
         "vi": [
           "Cậu lặng thinh hồi lâu, dường như lắng nghe và hiểu được điều gì đó ẩn sau câu nói, nhưng không đáp lại. Cậu chỉ lặng lẽ đứng giữa luồng sáng, ánh mắt bình lặng và thâm trầm tựa như một tảng băng vĩnh cửu chưa từng tan chảy."
+        ],
+        "en": [
+          "He stood silently for a moment, sensing the subtle sorrow in her tone but choosing not to speak. He simply stood there, bathed in gentle sunlight, his expression calm and unreadable as ice untouched by warmth."
         ]
       }
     },
@@ -304,6 +376,12 @@
           "Cho đến ngày hôm ấy,",
           "Người đứng giữa vầng dương chan hòa,",
           "Ban cho ta lương thực cùng danh xưng của muôn vì tinh tú."
+        ],
+        "en": [
+          "Never had I encountered a god,",
+          "until that day—",
+          "he stood within the light",
+          "and bestowed on me food and the names of stars."
         ]
       }
     }

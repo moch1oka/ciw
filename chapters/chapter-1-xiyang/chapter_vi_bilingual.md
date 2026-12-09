@@ -30,7 +30,7 @@
 
 
 
-**VI**: [Sách] Bản phổ nhạc cho đàn vĩ cầm
+**VI**: [Sách] Tập bản nhạc vĩ cầm
 
 **ZH**: [书籍]小提琴谱
 
@@ -138,7 +138,7 @@
 
 ![Panel 11](./media/image11.jpg)
 
-**VI**: “Cháu đừng có nói bừa! Vi phạm chỗ nào hả! Cái chòi đó bác dựng hơn mười năm nay rồi! Cháu cứ bảo họ đến kiểm tra đi, đến mà kiểm tra! Hừ hừ... Dù sao thì trước tối mai cháu bắt buộc phải dọn đi, nếu không bác sẽ cắt điện cắt nước đấy!”
+**VI**: “Cháu đừng có nói bừa! Vi phạm chỗ nào hả! Cái mái che đó bác dựng hơn mười năm nay rồi! Cháu cứ bảo họ đến kiểm tra đi, đến mà kiểm tra! Hừ hừ... Dù sao thì trước tối mai cháu bắt buộc phải dọn đi, nếu không bác sẽ cắt điện cắt nước đấy!”
 
 **ZH**: “你瞎讲！哪里有违建！我那棚都搭了十几年了！你叫他们来查，来查！哼哼……反正你明晚前必须搬走，不然我就给你断水断电！”
 
@@ -304,7 +304,7 @@
 
 
 
-**VI**: “Trời đất ơi cái con bé ngốc này, quán bar của người ta là đàng hoàng chính quy, anh Vương sống cũng rất có tình có nghĩa, bảo sẽ tăng thù lao thêm bao nhiêu là tiền, lại còn bố trí vệ sĩ riêng cho em nữa. Mấy lần trước em hát xong, bao nhiêu khách cứ nhớ mãi không quên, anh Vương đang đợi em quay lại để giữ khách cho quán đấy. Chị nói cho mà nghe, trời phú cho em chất giọng hay ngút ngàn, mặt mũi lại xinh xắn ưa nhìn thế kia, đúng là được tổ nghề đãi cơm, em đi hát một đêm bằng chị còng lưng cả tháng trời, ngữ thô kệch chỉ biết lao động chân tay như chị có nằm mơ cũng chẳng dám bì... Ơ kìa? Sao mặt mày lại trầy xước thế kia, đã bảo em đừng có chơi mấy cái môn thể thao nguy hiểm ấy nữa rồi cơ mà!”
+**VI**: “Trời đất ơi cái con bé ngốc này, quán bar của người ta là đàng hoàng chính quy, anh Vương sống cũng rất có tình có nghĩa, bảo sẽ tăng thù lao thêm bao nhiêu là tiền, lại còn bố trí vệ sĩ riêng cho em nữa. Mấy lần trước em hát xong, bao nhiêu khách cứ nhớ mãi không quên, anh Vương đang đợi em quay lại để giữ khách cho quán đấy. Chị nói cho mà nghe, trời phú cho em chất giọng hay đến thế, mặt mũi lại xinh xắn ưa nhìn thế kia, đúng là được tổ nghề đãi cơm, em đi hát một đêm bằng chị còng lưng cả tháng trời, người chỉ biết làm việc tay chân nặng nhọc như chị có ghen tị cũng chẳng ghen tị nổi... Ơ kìa? Sao mặt mày lại trầy xước thế kia, đã bảo em đừng có chơi mấy cái môn thể thao nguy hiểm ấy nữa rồi cơ mà!”
 
 **ZH**: “啊呀月牙儿你这瓜娃子，人家正规酒吧，王老板人也挺厚道，说要再给你加多少多少的报酬，还要给你配私人保镖。前几次你去唱完，好多客人都对你念念不忘，王老板等你回去给他撑场面呢。你说你天生好嗓子，又生得一副挠人的小模样，老天爷赏饭吃，唱一晚上歌都顶的上我忙活个把月了，像我这种只能干粗活的真是羡慕都羡慕不来……咦？怎么又把脸弄花了，叫你别去玩那些危险的运动了。”
 
@@ -370,7 +370,7 @@
 
 ![Panel 34](./media/image38.jpg)
 
-**VI**: “Cậu có biết không, nhảy xuống biển là cách chết mất thể diện nhất đấy. Nước biển lạnh buốt thấu xương như dao cứa, cả quá trình đau đớn chẳng khác nào bị lăng trì. Đến khi thi thể bị sóng đánh dạt vào bờ thì đã trương phềnh to gấp đôi, con ngươi trôi mất tiêu rồi, ngay cả mẹ ruột cậu cũng chẳng nhận ra nổi đâu—”
+**VI**: “Cậu có biết không, nhảy xuống biển là cách chết mất thể diện nhất đấy. Nước biển lạnh buốt thấu xương như dao cứa, cả quá trình đau đớn chẳng khác nào bị lăng trì. Đến khi thi thể bị sóng đánh dạt vào bờ thì đã trương phềnh to gấp đôi, con ngươi trôi mất tiêu rồi, ngay cả mẹ ruột cậu cũng chẳng nhận ra nổi đâu —”
 
 **ZH**: “你知道吗，跳海是最不体面的死法，海水冰冷刺骨宛如尖刀，整个过程不亚于凌迟，等你被冲上岸的时候身体会泡的足有两倍大，眼珠子都会被冲走，连你亲妈都认不出——”
 
@@ -402,13 +402,13 @@
 
 ![Panel 38](./media/image43.jpg)
 
-**VI**: “Nguyệt Nha Nhi? Tên nghe đặc biệt thật đấy, tôi tên là Hi Dương. 'Hi' trong hy vọng, 'Dương' trong giương buồm ra khơi.”
+**VI**: “Nguyệt Nha Nhi? Tên nghe đặc biệt thật đấy, tôi tên là Hi Dương. ‘Hi’ trong hy vọng, ‘Dương’ trong giương buồm ra khơi.”
 
 **ZH**: “月牙儿？好特别的名字，我叫希扬，希望的希，扬帆的扬。”
 
 
 
-**VI**: “Hi Dương? Phụt... ha ha ha, cái tên nghe cổ lỗ sĩ thế! Sao cậu không đặt tên là Tịch Dương Hồng (Nắng Chiều Rực Rỡ) luôn đi cho hợp cảnh! Cậu cũng từ tỉnh Đông Giang tới đây à? Thế thì chúng mình cũng coi như nửa người đồng hương rồi đấy.”
+**VI**: “Hi Dương? Phụt... ha ha ha, cái tên nghe cổ lỗ sĩ thế! Sao cậu không đặt tên là Tịch Dương Hồng luôn đi cho hợp cảnh! Cậu cũng từ tỉnh Đông Giang tới đây à? Thế thì chúng mình cũng coi như nửa đồng hương rồi đấy.”
 
 **ZH**: “希扬？噗哈哈哈，好老气的名字，你怎么不叫夕阳红！多应景啊！所以你也是东江省来的？那我们也算半个老乡了。”
 
@@ -420,7 +420,7 @@
 
 
 
-**VI**: “Lên đại học tôi mới tới đây, được hai năm rồi. Cậu học cấp hai đã một thân một mình lên thành phố học trường chuyên, giờ lại còn được tuyển thẳng vào Bắc Đại. Gia đình cậu chắc hẳn tự hào về cậu lắm nhỉ.”
+**VI**: “Lên đại học tôi mới tới đây, được hai năm rồi. Cậu mới học cấp ba đã một thân một mình lên thành phố học trường chuyên, giờ lại còn được tuyển thẳng vào Bắc Đại. Gia đình cậu chắc hẳn tự hào về cậu lắm nhỉ.”
 
 **ZH**: “我是读大学才来的，两年了。你中学就一个人来外地读重点高中，还保送北大。你的家人一定很为你骄傲吧。”
 
@@ -462,13 +462,13 @@
 
 
 
-**VI**: U u u ——
+**VI**: U u u —
 
 **ZH**: 呜——
 
 
 
-**VI**: U u u ——
+**VI**: U u u —
 
 **ZH**: 呜——
 
@@ -476,19 +476,19 @@
 
 ![Panel 39](./media/image44.jpg)
 
-**VI**: “Nghe kìa, là tiếng trùng ngâm đấy.”
+**VI**: “Nghe kìa, là tiếng trùng kêu đấy.”
 
 **ZH**: “听，是虫鸣。”
 
 
 
-**VI**: “Là tiếng trùng ngâm.”
+**VI**: “Là tiếng trùng kêu.”
 
 **ZH**: “是虫鸣。”
 
 
 
-**VI**: “Nghe như tiếng trầm ngâm vậy.”
+**VI**: “Nghe như tiếng rền trầm vậy.”
 
 **ZH**: “像沉吟。”
 
@@ -520,7 +520,7 @@
 
 
 
-**VI**: “Trường Vân Trùng đã làm nhân loại đau đầu bế tắc suốt hàng ngàn năm qua, đâu phải dễ dàng đạt được tiến triển. Năm ngoái, Giáo sư Vi bên Khoa Toán của Bắc Đại đã đưa ra một giả thuyết, cho rằng sự biến đổi của các hằng số vật lý trong trường Vân Trùng thay đổi tùy theo khoảng cách tính từ tâm Vân Trùng, thậm chí ông còn lập ra một biểu thức giải tích giữa hằng số dị biến và khoảng cách — tức là Phương trình trường Vân Trùng, gây chấn động cả giới học thuật. Hiện tại nhiều dữ liệu đo được khá khớp với phương trình này, nhưng vẫn còn rất nhiều điểm dị thường chưa thể giải thích nổi. Giáo sư Bạch, người hướng dẫn của tôi, đang dốc sức kiểm chứng phương trình trường Vân Trùng của 'Vi Thần', việc này đòi hỏi lượng dữ liệu khổng lồ. Chỗ tôi đang đo đạc chính là số liệu dị biến ở vùng rìa ngoài tiếp giáp ranh giới trường Vân Trùng. Đợi đến khi thực sự tiến sâu vào trong trường lực, các thiết bị điện tử đều tê liệt thì dữ liệu sẽ cực kỳ khó thu thập, tiến triển quả thực vô cùng mong manh.”
+**VI**: “Trường Vân Trùng đã làm nhân loại đau đầu bế tắc suốt hàng ngàn năm qua, đâu phải dễ dàng đạt được tiến triển. Năm ngoái, Giáo sư Vi bên Khoa Toán của Bắc Đại đã đưa ra một giả thuyết, cho rằng sự biến đổi của các hằng số vật lý trong trường Vân Trùng thay đổi tùy theo khoảng cách tính từ tâm Vân Trùng, thậm chí ông còn lập ra một biểu thức giải tích giữa hằng số dị biến và khoảng cách — tức là Phương trình trường Vân Trùng, gây chấn động cả giới học thuật. Hiện tại nhiều dữ liệu đo được khá khớp với phương trình này, nhưng vẫn còn rất nhiều điểm dị thường chưa thể giải thích nổi. Giáo sư Bạch, người hướng dẫn của tôi, đang dốc sức kiểm chứng phương trình trường Vân Trùng của ‘Vi Thần’, việc này đòi hỏi lượng dữ liệu khổng lồ. Chỗ tôi đang đo đạc chính là số liệu dị biến ở vùng rìa ngoài tiếp giáp ranh giới trường Vân Trùng. Đợi đến khi thực sự tiến sâu vào trong trường Vân Trùng, các thiết bị điện tử đều tê liệt thì dữ liệu sẽ cực kỳ khó thu thập, tiến triển quả thực vô cùng mong manh.”
 
 **ZH**: “云虫场困扰了人类几千年，哪是这么容易取得进展的。去年北大数学系的韦教授提出了一个猜想，认为云虫场内的常量异变是根据与云虫中心距离而改变的，还给出了异变常量和距离间的解析式，也就是云虫场方程，引发了学术界的轰动。目前已有的数据很多都能对的上这个方程，但也有不少坏点解释不了。我的导师白教授致力于验证韦神的云虫场方程，需要大量的数据。我现在测量的就是云虫场外围临近边界的那部分发生异变的数据。等真正进入了云虫场，仪器失效数据就不好测了，进展真的渺茫。”
 
@@ -532,7 +532,7 @@
 
 
 
-**VI**: “Thì cũng mới chỉ là bước đi đầu tiên trong cuộc trường chinh vạn dặm thôi, nhưng ít nhất chúng ta có thể dựa vào phương trình để tái thiết kế các loại thiết bị thí nghiệm, ứng dụng ở các cự ly khác nhau so với Vân Trùng, từng bước mở chiếc hộp Pandora này ra. Quan điểm chủ lưu trong giới khoa học cho rằng Vân Trùng không phải sinh vật sống, mà chỉ là một cỗ máy cơ khí. Nhưng nền văn minh tạo ra nó chắc chắn vượt xa nhân loại chúng ta hàng triệu bậc. Siêu dẫn nhiệt độ phòng, phản ứng nhiệt hạch có thể kiểm soát, sự hủy diệt vật chất tối, truyền năng lượng bằng sóng hấp dẫn... Tất cả đều được suy đoán là đang tồn tại bên trong Vân Trùng. Chỉ cần hé mở được một góc của tảng băng chìm ấy thôi, cũng đủ để đẩy nền văn minh nhân loại tiến lên một bước dài.”
+**VI**: “Thì cũng mới chỉ là bước đi đầu tiên trong cuộc trường chinh vạn dặm thôi, nhưng ít nhất chúng ta có thể dựa vào phương trình để tái thiết kế các loại thiết bị thí nghiệm, ứng dụng ở các cự ly khác nhau so với Vân Trùng, từng bước mở chiếc hộp Pandora này ra. Quan điểm chủ lưu trong giới khoa học cho rằng Vân Trùng không phải sinh vật sống, mà chỉ là một cỗ máy cơ khí. Nhưng nền văn minh tạo ra nó chắc chắn vượt xa nhân loại chúng ta hàng triệu bậc. Siêu dẫn nhiệt độ phòng, phản ứng nhiệt hạch có thể kiểm soát, sự hủy vật chất tối, truyền năng lượng bằng sóng hấp dẫn... Tất cả đều được suy đoán là đang tồn tại bên trong Vân Trùng. Chỉ cần hé mở được một góc của tảng băng chìm ấy thôi, cũng đủ để đẩy nền văn minh nhân loại tiến lên một bước dài.”
 
 **ZH**: “也只算走出了万里长征的第一步，但至少我们可以根据方程重新设计各类实验仪器，在距云虫不同距离下使用，慢慢打开这个潘多拉魔盒。科学界主流看法认为云虫不是生物体，而只是一个机械体。但它的制造者一定远超我们人类的文明。常温超导，可控核聚变，暗物质湮灭，引力波能量传输等等都被推测在云虫内部存在。只要能揭秘其冰山一角，就足以推动人类文明往前走一大步。”
 
@@ -576,7 +576,7 @@
 
 
 
-**VI**: “Có khi là do con người chúng ta tự mình đa tình thôi. Chúng ta chẳng thể nào hiểu nổi mục đích của Vân Trùng, cũng giống như lũ sâu bọ chẳng bao giờ hiểu được suy nghĩ của con người vậy.”
+**VI**: “Có khi chỉ là con người chúng ta tự suy diễn mà thôi. Chúng ta chẳng thể nào hiểu nổi mục đích của Vân Trùng, cũng giống như lũ sâu bọ chẳng bao giờ hiểu được suy nghĩ của con người vậy.”
 
 **ZH**: “可能是我们人类自作多情了。我们没法理解云虫的目的，就像虫子没法理解我们。”
 
@@ -628,7 +628,7 @@
 
 
 
-**VI**: “Thế thì tôi đoán, bài hát mà 'người cùng hội cùng thuyền' với tôi đang nghe lúc này, chắc chắn là bài từ thế kỷ trước rồi.”
+**VI**: “Thế thì tôi đoán, bài hát mà ‘người cùng kiểu’ với tôi đang nghe lúc này, chắc chắn là bài từ thế kỷ trước rồi.”
 
 **ZH**: “那我猜，我这个同类现在听的歌，一定是上个世纪的。”
 
@@ -694,7 +694,7 @@
 
 
 
-**VI**: —— Vương Phi, ca khúc "Ám Dũng" (1997)
+**VI**: — Vương Phi, ca khúc “Ám Dũng” (1997)
 
 **ZH**: ——王菲《暗涌》（1997）
 

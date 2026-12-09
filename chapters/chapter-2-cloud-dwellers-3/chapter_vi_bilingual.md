@@ -16,13 +16,13 @@
 
 
 
-**VI**: “Không có, tôi chỉ đứng trên một đài quan sát bỏ hoang thôi. Hè năm ngoái tôi cố tình đuổi theo nó — Vân Trùng số 1 mang tên 'Bàn Cổ', men theo quỹ đạo dự báo mà đạp xe một mạch vào tận vùng Nam Tạng đấy.”
+**VI**: “Không có, tôi chỉ đứng trên một đài quan sát bỏ hoang thôi. Hè năm ngoái tôi cố tình đuổi theo nó — Vân Trùng số 1 mang tên ‘Bàn Cổ’, men theo quỹ đạo dự báo mà đạp xe một mạch vào tận vùng Nam Tạng đấy.”
 
 **ZH**: “没有，我只是站在一块废弃观测台上。去年暑假我特意去追它——一号云虫盘古，按预测轨迹一路骑行进了藏南。”
 
 
 
-**VI**: “Đạp xe xuyên Tây Tạng, lại còn rượt theo 'Bàn Cổ' để chụp ảnh... Cuộc đời cậu sống rực rỡ và phóng khoáng quá đỗi.”
+**VI**: “Đạp xe xuyên Tây Tạng, lại còn rượt theo ‘Bàn Cổ’ để chụp ảnh... Cuộc đời cậu sống rực rỡ và phóng khoáng quá đỗi.”
 
 **ZH**: “骑行西藏，还追着‘盘古’拍照片……你的人生也太精彩了吧。”
 
@@ -48,7 +48,7 @@
 
 
 
-**VI**: “Chiếc máy ảnh này thực sự rất hợp với phong cách của cậu. Có phải cậu cố tình sống như một người vừa du hành thời gian từ những năm thập niên 90 xuyên không tới đây không?”
+**VI**: “Chiếc máy ảnh này thực sự rất hợp với phong cách của cậu. Có phải cậu cố tình sống như một người xuyên không từ thập niên 90 tới đây không?”
 
 **ZH**: “这相机还真适合你。你是不是故意活得像从九十年代穿越来的？”
 
@@ -110,7 +110,7 @@
 
 ![Panel 6](./media/image6.jpg)
 
-**VI**: “Cậu chụp được... 'Người Trong Mây' rồi ư?!”
+**VI**: “Cậu chụp được... ‘Người Trong Mây’ rồi ư?!”
 
 **ZH**: “你拍到——云中人了？！”
 
@@ -132,7 +132,7 @@
 
 
 
-**VI**: “Lần đó Vân Trùng đi ngang qua sông Yarlung Tsangpo, tôi thức trắng nguyên đêm canh chừng ở bờ bên kia hẻm núi. Chụp được vào lúc năm giờ sáng đấy. Khi đó tôi cũng đã muốn tiến lại gần thêm một chút nữa. Nhưng cái nơi ấy... nó tĩnh mịch đến mức kỳ quái đến rợn người. Không có một tiếng chim hót, không một ngọn gió lay, chỉ có tiếng vo ve trầm đục lượn lờ dội thẳng vào màng nhĩ. Cậu sẽ bất giác muốn lùi bước lại, có cảm giác như đang có một đôi mắt vô hình xa lạ dán chặt nhìn chằm chằm vào mình. Kỳ dị hơn nữa là, sau khi trở về tôi phát hiện toàn bộ cuộn film đều bị phơi sáng hỏng bét, duy chỉ có đúng một tấm này là còn nguyên vẹn bình an vô sự.”
+**VI**: “Lần đó Vân Trùng đi ngang qua sông Yarlung Tsangpo, tôi thức trắng nguyên đêm canh chừng ở bờ bên kia hẻm núi. Chụp được vào lúc năm giờ sáng đấy. Khi đó tôi cũng đã muốn tiến lại gần thêm một chút nữa. Nhưng nơi đó... tĩnh mịch đến kỳ lạ. Không có một tiếng chim hót, không một ngọn gió lay, chỉ có tiếng vo ve trầm đục lượn lờ dội thẳng vào màng nhĩ. Cậu sẽ bất giác muốn lùi bước lại, có cảm giác như đang có một đôi mắt vô hình xa lạ dán chặt nhìn chằm chằm vào mình. Kỳ dị hơn nữa là, sau khi trở về tôi phát hiện toàn bộ cuộn film đều bị phơi sáng hỏng bét, duy chỉ có đúng một tấm này là còn nguyên vẹn.”
 
 **ZH**: “那次云虫经过雅鲁藏布江，我在河谷对岸守了一整晚。凌晨五点拍到的。那时候我也想再靠近一点。但那地方……安静得有点奇怪。没有鸟叫，没有风，只有低频的嗡鸣，像在耳膜里盘旋。你会不自觉地想后退，像是有一双陌生的眼睛正盯着你看。更诡异的是，我回来之后发现整卷胶片都曝光了，唯独这一张没事。”
 
@@ -146,7 +146,7 @@
 
 ![Panel 9](./media/image9.jpg)
 
-**VI**: “Tôi cũng chẳng hiểu tại sao nữa, những nơi chốn cô độc, hoang vu, không một lời hồi đáp ấy... trái lại lại khiến lòng tôi cảm thấy an yên đến lạ lùng. Tôi yêu Vân Trùng. Đồ sộ, trầm mặc, cô tịch, đứng từ trên cao dõi mắt nhìn xuống chúng sinh, nhưng chưa từng bao giờ hạ mình bước lại gần. —— Nó đẹp đến nao lòng. Tựa như một vị cổ thần đã chìm sâu vào giấc ngủ ngàn năm, để rồi khi bừng tỉnh giấc mộng mới bàng hoàng nhận ra, trên thế gian này đã chẳng còn một ai nhớ nổi tôn danh của người nữa rồi.”
+**VI**: “Tôi cũng chẳng hiểu tại sao nữa, những nơi chốn cô độc, hoang vu, không một lời hồi đáp ấy... trái lại lại khiến lòng tôi cảm thấy an yên đến lạ lùng. Tôi yêu Vân Trùng. Đồ sộ, trầm mặc, cô tịch, đứng từ trên cao dõi mắt nhìn xuống chúng sinh, nhưng chưa từng bao giờ hạ mình bước lại gần — Nó đẹp đến nao lòng. Tựa như một vị cổ thần đã chìm sâu vào giấc ngủ ngàn năm, để rồi khi bừng tỉnh giấc mộng mới bàng hoàng nhận ra, trên thế gian này đã chẳng còn ai nhớ nổi tên của ngài nữa rồi.”
 
 **ZH**: “我也不知道为什么，那些孤独、荒凉、无人回应的地方……反而让我安心。我喜欢云虫。庞大，沉默，孤独，俯瞰众生，却从不靠近。——它太美了。像一位沉睡千年的古神，梦醒时却发现，世上早已没人记得它的名字。”
 
@@ -158,7 +158,7 @@
 
 
 
-**VI**: Cô mỉm cười, nụ cười ẩn hiện chút khiêu khích thầm kín đầy ý nhị, tựa như một chú mèo tinh nghịch biết rõ mình đã lách qua mọi ranh giới của quy tắc, lười biếng liếc nhìn kẻ vẫn đang cặm cụi ngồi giải từng bài toán quy củ. Vệt nắng chiều xiên khoai hắt xuống, thắp sáng khóe mắt đang khẽ cong cong của cô.
+**VI**: Cô mỉm cười, nụ cười ẩn hiện chút khiêu khích thầm kín đầy ý nhị, tựa như một chú mèo tinh nghịch biết rõ mình đã lách qua mọi ranh giới của quy tắc, lười biếng liếc nhìn kẻ vẫn đang cặm cụi ngồi giải từng bài toán quy củ. Vệt nắng nghiêng nghiêng hắt xuống, thắp sáng khóe mắt khẽ cong lên như có như không của cô.
 
 **ZH**: 她笑了，笑里带着一点不动声色的挑衅，像一只知道自己已经绕开规则的猫，懒懒地看着还在规规矩矩做题的人。光线斜斜落下，照亮她眼尾一丝似有若无的弯。
 
@@ -202,7 +202,7 @@
 
 
 
-**VI**: “Chưa hề. Cậu là người đầu tiên được xem nó đấy. —— Thế nên, cậu có tin trên đời này thực sự có 'Người Trong Mây' không?”
+**VI**: “Chưa hề. Cậu là người đầu tiên được xem nó đấy — Thế nên, cậu có tin trên đời này thực sự có ‘Người Trong Mây’ không?”
 
 **ZH**: “没有。你是第一个看到的。——所以，你相信世界上真的有‘云中人’吗？”
 
@@ -216,13 +216,13 @@
 
 ![Panel 11](./media/image11.jpg)
 
-**VI**: “Tôi cũng nghĩ như vậy đấy. Hồi tôi đọc cuốn 'Đoạn Đại Sử', từng thấy có người giải thích cụm từ 'Người Trong Nón' chính là để chỉ Người Trong Mây. Từ thời Xuân Thu ở nước ta đã lưu truyền bài đồng dao nhắc tới 'Người Trong Mây' rồi. Còn máy ảnh cơ thì mới chỉ được phát minh ra hơn một trăm năm nay thôi. Nhưng cũng có người lại bảo, đó chẳng qua chỉ là người xưa đang miêu tả lại một hiện tượng dị tượng tự nhiên nào đó mà thôi.”
+**VI**: “Tôi cũng nghĩ như vậy đấy. Hồi tôi đọc cuốn ‘Đoạn Đại Sử’, từng thấy có người giải thích cụm từ ‘Người Trong Khối Chóp’ chính là để chỉ Người Trong Mây. Từ thời Xuân Thu ở nước ta đã lưu truyền bài đồng dao nhắc tới ‘Người Trong Mây’ rồi. Còn máy ảnh cơ thì mới chỉ được phát minh ra hơn một trăm năm nay thôi. Nhưng cũng có người lại bảo, đó chẳng qua chỉ là người xưa đang miêu tả lại một dị tượng tự nhiên nào đó mà thôi.”
 
 **ZH**: “我也觉得。我读《断代史》的时候，看到有人把‘锥中之人’解释为云中人。我国春秋时期就有关于‘云中人’的童谣。而相机这种东西，也不过才发明了一百多年。可也有人说，那只是当时的人在描述异象。”
 
 
 
-**VI**: “Phải rồi, cuối thế kỷ trước, từng có một vận động viên thể thao mạo hiểm người Bắc Âu đã dùng dù lượn nhảy đáp xuống lưng Vân Trùng. Thước phim ghi lại mang về cho thấy bề mặt của nó hoàn toàn liền mạch không tì vết, ngay cả một hạt bụi cũng chẳng cạy ra nổi. Và hoàn toàn không phát hiện bất kỳ dấu hiệu nào của sự sống.”
+**VI**: “Phải rồi, cuối thế kỷ trước, từng có một vận động viên thể thao mạo hiểm người Bắc Âu đã nhảy dù đáp xuống lưng Vân Trùng. Thước phim ghi lại mang về cho thấy bề mặt của nó hoàn toàn liền mạch không tì vết, ngay cả một hạt bụi cũng chẳng cạy ra nổi. Và hoàn toàn không phát hiện bất kỳ dấu hiệu nào của sự sống.”
 
 **ZH**: “对，上世纪末，一个北欧极限运动员用跳伞方式登陆云虫，带回的画面显示它表面完全无缝，连尘屑都撬不下来。也没发现任何生命迹象。”
 
@@ -234,7 +234,7 @@
 
 
 
-**VI**: “Người thời cổ đại nhìn thấy họ thì gọi họ là Thần linh. Người thời Trung Cổ gọi họ là 'Vân Sứ' hay 'Linh Hồn Ánh Sáng'. Còn con người thời hiện đại chúng ta, thì chỉ biết quy kết 'Người Trong Mây' chẳng qua là hiện tượng ảo ảnh quang học trong khí quyển do dị biến điện từ gây ra. Khoa học công nghệ càng tiến bộ, thì trí tưởng tượng của nhân loại dường như lại càng trở nên nghèo nàn kiệt quệ.”
+**VI**: “Người thời cổ đại nhìn thấy họ thì gọi họ là Thần linh. Người thời Trung Cổ gọi họ là ‘Vân Sứ’ hay ‘Linh Hồn Ánh Sáng’. Còn con người thời hiện đại chúng ta, thì chỉ biết quy kết ‘Người Trong Mây’ chẳng qua là hiện tượng ảo ảnh quang học trong khí quyển do dị biến điện từ gây ra. Khoa học công nghệ càng tiến bộ, thì trí tưởng tượng của nhân loại dường như lại càng trở nên nghèo nàn kiệt quệ.”
 
 **ZH**: “古代人见到他们，说是神。中世纪人叫他们‘云使’或‘光之灵’。而现代人，只会说‘云中人’不过是电磁异常引发的大气蜃景。科技越进步，我们的想象力反而越贫瘠。”
 
@@ -270,7 +270,7 @@
 
 ![Panel 14](./media/image14.jpg)
 
-**VI**: “Đây là những ghi chép về việc nhìn thấy Người Trong Mây trong các sử liệu mà tôi đã từng đánh dấu. Cậu nhìn những khu vực tập trung dày đặc các chấm đỏ này xem, sự phân bố của chúng cực kỳ thú vị — Cuối thời Chiến Quốc thời Đông Chu, giai đoạn cuối thời Đông Hán, thời kỳ La Mã chuyển từ thể chế Cộng hòa sang Đế quốc, rồi khoảng thời gian Đế quốc Maurya tan rã, thời kỳ thành Ctesiphon thất thủ dẫn đến sự diệt vong của Đế quốc Sasanian, rồi cả Thế chiến thứ Nhất và Thế chiến thứ Hai ở châu Âu nữa...”
+**VI**: “Đây là những ghi chép về việc nhìn thấy Người Trong Mây trong các sử liệu mà tôi đã từng đánh dấu. Cậu nhìn những khu vực tập trung dày đặc các chấm đỏ này xem, sự phân bố của chúng cực kỳ thú vị — Cuối thời Chiến Quốc nhà Đông Chu, giai đoạn cuối thời Đông Hán, thời kỳ La Mã chuyển từ thể chế Cộng hòa sang Đế quốc, rồi khoảng thời gian Đế quốc Maurya tan rã, thời kỳ thành Ctesiphon thất thủ dẫn đến sự diệt vong của Đế quốc Sasanian, rồi cả Thế chiến thứ Nhất và Thế chiến thứ Hai ở châu Âu nữa...”
 
 **ZH**: “这是我标注过的史料中云中人目击记录。你看这些红点密集区域，分布得很有意思——东周战国末年、东汉末期、罗马从共和国转向帝国的时期、还有孔雀帝国解体前后、泰西封被破萨珊帝国覆灭的时期，还有欧洲一战二战的时候……”
 
@@ -288,7 +288,7 @@
 
 
 
-**VI**: “Thế thì có lẽ chỉ là thiên kiến kẻ sống sót (Survivorship bias) mà thôi. Cả thời thịnh thế lẫn thời loạn thế, con người ta đều có nhiều lý do hơn để ghi chép lại những điều mà họ coi là 'thần tích'.”
+**VI**: “Thế thì có lẽ chỉ là thiên kiến kẻ sống sót mà thôi. Cả thời thịnh thế lẫn thời loạn thế, con người ta đều có nhiều lý do hơn để ghi chép lại những điều mà họ coi là ‘thần tích’.”
 
 **ZH**: “那可能只是幸存者偏差。盛世乱世，人们都更有理由把‘神迹’记下来。”
 
@@ -302,7 +302,7 @@
 
 
 
-**VI**: “Nếu như vạn sự vạn vật đều quy chụp cho hai chữ 'thiên kiến', vậy thì sử học và khoa học còn có ý nghĩa gì để tồn tại nữa chứ?”
+**VI**: “Nếu như vạn sự vạn vật đều quy chụp cho hai chữ ‘thiên kiến’, vậy thì sử học và khoa học còn có ý nghĩa gì để tồn tại nữa chứ?”
 
 **ZH**: “如果一切都归因于‘偏差’，那史学和科学还有存在的意义吗？”
 
@@ -322,7 +322,7 @@
 
 ![Panel 16](./media/image16.jpg)
 
-**VI**: “Vậy 'họ' đến là để làm chứng nhân, hay là đến để thúc đẩy tiến trình ấy?”
+**VI**: “Vậy ‘họ’ đến là để làm chứng nhân, hay là đến để thúc đẩy tiến trình ấy?”
 
 **ZH**: “那「他们」是来见证的，还是来推动的？”
 
@@ -360,19 +360,19 @@
 
 
 
-**VI**: Mạch lạc của thời gian kéo dài theo một phương thức kỳ dị, những đường nét đan chéo chằng chịt từ dưới chân lan ra khắp bốn bức tường, tựa như mạng nhện, lại tựa như kinh vĩ của số phận. Những chấm đỏ dày đặc trên giấy khẽ ánh lên tia sáng mờ ảo, ghi dấu những niên đại từng vang vọng tiếng trùng ngâm thảng thốt.
+**VI**: Mạch lạc của thời gian kéo dài theo một phương thức kỳ dị, những đường nét đan chéo chằng chịt từ dưới chân lan ra khắp bốn bức tường, tựa như mạng nhện, lại tựa như kinh vĩ của số phận. Những chấm đỏ dày đặc trên giấy khẽ ánh lên tia sáng mờ ảo, ghi dấu những niên đại từng vang vọng tiếng trùng kêu.
 
 **ZH**: 时间的脉络以奇异的方式延展，交错的线条从脚下蔓延至四壁，像蛛网，又像命运的经纬。密集的红点在纸上微微发亮，记录着那些回荡虫鸣的年代。
 
 
 
-**VI**: Trong khoảnh khắc này, hai người họ tựa như hai hạt bụi nhỏ nhoi lơ lửng giữa không trung, vướng vào tấm lưới khổng lồ của thời gian, lặng lẽ đợi chờ tiếng ngâm trầm đục kế tiếp của vị cổ thần vang vọng giữa trời đất.
+**VI**: Trong khoảnh khắc này, hai người họ tựa như hai hạt bụi nhỏ nhoi lơ lửng giữa không trung, vướng vào tấm lưới khổng lồ của thời gian, lặng lẽ đợi chờ tiếng rền trầm đục kế tiếp của vị cổ thần vang vọng giữa trời đất.
 
 **ZH**: 这一刻，他们像两粒悬空的灰尘，在时间的巨网中，等待下一次古神的低鸣。
 
 
 
-**VI**: U u trùng ngâm,
+**VI**: U u trùng minh,
 
 **ZH**: 幽幽虫鸣，
 
@@ -396,7 +396,7 @@
 
 
 
-**VI**: Ai ai trùng ngâm,
+**VI**: Ai ai trùng minh,
 
 **ZH**: 哀哀虫鸣，
 
@@ -408,18 +408,18 @@
 
 
 
-**VI**: Chùy trung chi nhân,
+**VI**: Trùy trung chi nhân,
 
 **ZH**: 锥中之人，
 
 
 
-**VI**: Tại vân chi đính.
+**VI**: Tại vân chi đỉnh.
 
 **ZH**: 在云之顶。
 
 
 
-**VI**: —— Khuyết danh thời Xuân Thu
+**VI**: — Khuyết danh thời Xuân Thu
 
 **ZH**: ——春秋 佚名

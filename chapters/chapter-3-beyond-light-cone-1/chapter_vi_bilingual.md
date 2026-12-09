@@ -10,7 +10,7 @@
 
 
 
-**VI**: Nguyệt Nha Nhi ngồi trên chiếc giường nhỏ cạnh cửa sổ, cuốn sách cũ trên tay mở đến giữa trang, đầu ngón tay còn vương lại vệt bụi ố vàng của giấy. Chú mèo Sâm Túc Tứ cuộn tròn sau lưng cô, chiếc đuôi khẽ phe phẩy, như thể cũng đang lắng nghe những tâm sự chưa thành lời trong lòng cô.
+**VI**: Nguyệt Nha Nhi ngồi trên chiếc giường nhỏ cạnh cửa sổ, cuốn sách cũ trên tay mở đến giữa trang, đầu ngón tay còn vương lại vệt bụi ố vàng của giấy. Chú mèo Sâm Tú Tứ cuộn tròn sau lưng cô, chiếc đuôi khẽ phe phẩy, như thể cũng đang lắng nghe những tâm sự chưa thành lời trong lòng cô.
 
 **ZH**: 月牙儿坐在靠窗的小床上，手里的旧书翻到中页，指尖还留着书页泛黄的灰纹。参宿四蜷在她身后，尾巴轻轻摆动，像也在听她心里的声音。
 
@@ -52,13 +52,13 @@
 
 
 
-**VI**: “Ồ? Thế cậu nói cho tôi biết xem — cuốn sách giáo khoa cấp ba nào có dạy bài 'Lạc Thần Phú' thế hả?”
+**VI**: “Ồ? Thế cậu nói cho tôi biết xem — cuốn sách giáo khoa cấp ba nào có dạy bài ‘Lạc Thần Phú’ thế hả?”
 
 **ZH**: “哦？那你告诉我——哪本高中课本里有《洛神赋》？”
 
 
 
-**VI**: Mặt cậu hơi ửng đỏ, khẽ hắng giọng một tiếng, rồi lại cúi đầu tiếp tục hí hoáy tính toán trên mặt kính. Ánh nắng chiều xiên khoai chiếu lên sau vành tai cậu, để lộ khoảnh khắc lúng túng ngượng ngùng khi vừa bị người ta nhìn thấu tâm can.
+**VI**: Mặt cậu hơi ửng đỏ, khẽ hắng giọng một tiếng, rồi lại cúi đầu tiếp tục hí hoáy tính toán trên mặt kính. Ánh nắng chiều chiếu xiên lên sau vành tai cậu, để lộ khoảnh khắc lúng túng ngượng ngùng khi vừa bị nhìn thấu.
 
 **ZH**: 他脸上微红，轻咳一声，低头继续在玻璃上演算。阳光斜照在他耳后，露出一瞬被人看穿后的局促。
 
@@ -116,7 +116,7 @@
 
 
 
-**VI**: “Nhưng có một điều có thể khẳng định chắc chắn: những biến số dị thường này tỷ lệ thuận với khoảng cách giữa chúng ta và Vân Trùng — càng tiến lại gần nó, sai số biến lượng trái lại càng thu nhỏ lại.”
+**VI**: “Nhưng có một điều có thể khẳng định chắc chắn: những biến số dị thường này tỷ lệ thuận với khoảng cách giữa chúng ta và Vân Trùng — càng tiến lại gần nó, biến số trái lại càng nhỏ đi.”
 
 **ZH**: “但有一点是确定的：这些异常和我们离云虫的距离成正比——越靠近它，变量反而越小。”
 
@@ -138,7 +138,7 @@
 
 ![Panel 5](./media/image5.jpg)
 
-**VI**: “Đúng vậy. Nếu tiến lại đủ gần, những biến lượng ấy trong công thức hoàn toàn có thể coi là đại lượng vô cùng bé và có thể bỏ qua. Khi đó, các thiết bị điện tử cơ bản được cải tiến lại có lẽ sẽ có thể hoạt động trở lại. Chỉ là —”
+**VI**: “Đúng vậy. Nếu tiến lại đủ gần, những biến số ấy trong công thức hoàn toàn có thể coi là đại lượng vô cùng bé và có thể bỏ qua. Khi đó, các thiết bị điện tử cơ bản được cải tiến lại có lẽ sẽ có thể hoạt động trở lại. Chỉ là —”
 
 **ZH**: “是的。如果靠得足够近，这些变量在公式中可以被视作无穷小量而忽略。重新改装的简单电子仪器，也许就能再次运作。只是——”
 
@@ -168,13 +168,13 @@
 
 ![Panel 8](./media/image8.jpg)
 
-**VI**: “Bà chị đây dẫn cậu đi chiêm ngưỡng Vân Trùng thực sự!”
+**VI**: “Chị đây dẫn cậu đi xem Vân Trùng thực sự!”
 
 **ZH**: “姐姐带你去看真正的云虫。”
 
 
 
-**VI**: Cô đứng sừng sững ở đó, tay xách chiếc mũ bảo hiểm còn lại, đôi chân trần giẫm lên những vệt nắng vụn vỡ rải rác trên sàn nhà, tựa như một tinh linh kiêu hãnh đang khiêu vũ trên muôn luồng ánh sáng.
+**VI**: Cô đứng sừng sững ở đó, tay xách chiếc mũ bảo hiểm còn lại, đôi chân trần giẫm lên những đốm nắng bị đồ đạc cắt vụn trên sàn, tựa như một tinh linh bước đi trên ánh sáng.
 
 **ZH**: 她就那样站在那里，手里拎着头盔，赤脚踩在被杂物切碎的光斑上，像一只踩在光上的精灵。
 
@@ -186,7 +186,7 @@
 
 
 
-**VI**: [Eo biển Rambler ｜ Tiếp giáp khu vực lõi của Vân Trùng]
+**VI**: [Eo biển Rambler | Tiếp giáp khu vực lõi của Vân Trùng]
 
 **ZH**: [蓝巴勒海峡｜临近云虫核心区域]
 
@@ -196,7 +196,7 @@
 
 ![Panel 10](./media/image11.jpg)
 
-**VI**: Tiếng gầm rú của động cơ mô tô xé toạc màn đêm trên cung đường cao tốc ven biển vắng tanh không bóng người. Nguyệt Nha Nhi khoác chiếc áo khoác tối màu, những lọn tóc bay bay trong gió luồn ra dưới vành mũ bảo hiểm, ánh mắt cô điềm tĩnh và tập trung cao độ, dường như đã từ lâu hòa làm một thể với cỗ xe kim loại lạnh lẽo.
+**VI**: Tiếng gầm rú của động cơ mô tô lao vút qua con đường vắng tanh không bóng người. Nguyệt Nha Nhi khoác chiếc áo khoác tối màu, những lọn tóc bay bay trong gió luồn ra dưới vành mũ bảo hiểm, ánh mắt cô điềm tĩnh và tập trung cao độ, dường như đã từ lâu hòa làm một thể với cỗ xe kim loại lạnh lẽo.
 
 **ZH**: 摩托的引擎声在无人的公路上疾驰而过。月牙儿穿着深色外套，头盔下的发尾在风中飞舞，目光冷静专注，仿佛早已与那冰冷的机车合为一体。
 
@@ -256,7 +256,7 @@
 
 ![Panel 13](./media/image14.jpg)
 
-**VI**: Cậu cúi đầu nhìn chăm chú vào thiết bị đo lường buộc trên cẳng tay mình — chỉ là vài bảng mạch thô sơ được hàn nối tạm bợ, trên màn hình tinh thể lỏng nhảy múa những con số phát ra ánh sáng lam nhạt. Mỗi lần dữ liệu được cập nhật, thiết bị lại phát ra tiếng kêu 'tút... tút...' đều đặn và khe khẽ. Âm thanh ấy bị tiếng gầm của động cơ đốt trong nuốt trọn, tựa như nhịp đập con tim của một sinh vật huyền bí nào đó nơi đáy biển sâu.
+**VI**: Cậu cúi đầu nhìn chăm chú vào thiết bị đo lường buộc trên cẳng tay mình — chỉ là vài bảng mạch thô sơ được hàn nối tạm bợ, trên màn hình tinh thể lỏng nhảy múa những con số phát ra ánh sáng lam nhạt. Mỗi lần dữ liệu được cập nhật, thiết bị lại phát ra tiếng kêu “tút... tút...” đều đặn và khe khẽ. Âm thanh ấy bị tiếng gầm của động cơ đốt trong nuốt trọn, tựa như nhịp đập con tim của một sinh vật huyền bí nào đó nơi đáy biển sâu.
 
 **ZH**: 他低头盯着绑在小臂上的测试仪——几块简陋的电路板焊接而成，液晶屏上跳动着浅蓝色的读数。每一次数据更新，设备都会发出规律而细碎的“嘟——嘟——”声。那声音被内燃机的轰鸣包裹着，像是某种神秘生物在深海中的心跳。
 
@@ -264,13 +264,13 @@
 
 ![Panel 14](./media/image15.jpg)
 
-**VI**: “Hóa ra…… thế giới này, lại có thể tráng lệ và đẹp đẽ đến nhường này.”
+**VI**: “Hóa ra... thế giới này, lại có thể tráng lệ và đẹp đẽ đến nhường này.”
 
 **ZH**: “原来……这个世界，是这么美的啊。”
 
 
 
-**VI**: Nguyệt Nha Nhi không đáp lại, chỉ nhẹ nhàng nhả bớt tay ga. Tiếng gió cuốn lấy câu thì thầm khẽ khàng ấy, cùng nhau bị cuốn vào vùng hoang dã mênh mông phía sau lưng.
+**VI**: Nguyệt Nha Nhi không đáp lại, chỉ khẽ nhả tay ga. Tiếng gió cuốn theo câu thì thầm ấy, cùng bị bỏ lại phía sau cây cầu dài đang dần lùi xa. Chiếc mô tô lao đi như sao băng, hướng về bóng hình treo cao nơi chân trời — đường nét của Vân Trùng đang chầm chậm hiện rõ, tựa như một vị cự thần đang ngủ say trên vòm trời.
 
 **ZH**: 月牙儿没有接话，只是轻轻松开油门。风声裹挟着那句低语，一同被甩进身后逐渐拉远的长桥。摩托如流星般飞驰而去，朝着那道高悬天际的身影——云虫的轮廓正缓缓显现，像是沉睡在天穹之上的巨神。
 
@@ -368,7 +368,7 @@
 
 
 
-**VI**: “Vừa rồi lúc thử máy tôi có phát đi một câu 'Xin chào'... Bây giờ tôi lại nhận được phản hồi trên đúng dải tần số ấy — cũng là 'Xin chào'.”
+**VI**: “Vừa rồi lúc thử máy tôi có phát đi một câu ‘Xin chào’... Bây giờ tôi lại nhận được phản hồi trên đúng dải tần số ấy — cũng là ‘Xin chào’.”
 
 **ZH**: “我刚才测试的时候发出了一句‘你好’……现在收到了同一频段的回应——也是‘你好’。”
 
@@ -412,7 +412,7 @@
 
 
 
-**VI**: ‘TÔI’. ‘LÀ’. ‘KẺ... GIEO... MẦM...’.
+**VI**: ‘TÔI’. ‘LÀ’. ‘KẺ... GIEO... MẦM’.
 
 **ZH**: ‘我’。‘是’。‘播……种……者’。
 
@@ -464,6 +464,6 @@
 
 
 
-**VI**: Nguyệt Nha Nhi đứng sững sờ trước mặt nó, ngơ ngác nhìn cấu trúc kỳ dị chưa từng thấy này, trong đáy mắt thoáng qua nỗi khiếp sợ xen lẫn hoang mang tột độ. Cô từ từ giơ tay ra, những đầu ngón tay run rẩy, chầm chậm vươn về phía khoảng không-thời gian đang sụp đổ ấy —
+**VI**: Nguyệt Nha Nhi đứng sững sờ trước mặt nó, ngơ ngác nhìn cấu trúc kỳ dị chưa từng thấy này, trong đáy mắt thoáng qua nỗi khiếp sợ xen lẫn hoang mang tột độ. Cô từ từ giơ tay ra, những đầu ngón tay run rẩy, chầm chậm vươn về phía khoảng không gian đang sụp đổ ấy —
 
 **ZH**: 月牙儿站在它面前，怔怔望着这奇异结构，眼中闪过惊惧与迷惑。她缓缓伸出手，指尖颤抖着，朝那片塌陷的空间伸去——
